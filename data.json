@@ -1,5 +1,5 @@
 {
-  "exported_at": "2026-12-16T14:49:37+01:00",
+  "exported_at": "2026-12-16T18:49:20+01:00",
   "days": [
     {
       "date": "2026-12-16",
@@ -858,102 +858,102 @@
           "time": "19/12 20h55"
         },
         {
+          "competition": "J-League",
+          "major": false,
+          "margin": 0.1424,
           "match": "Kashima - FC Machida",
-          "competition": "J-League",
-          "major": false,
           "num": "370",
-          "time": "16/12 10h55",
           "o1": 2.7,
-          "oN": 3.15,
           "o2": 2.2,
+          "oN": 3.15,
           "p1": 0.3242,
-          "pN": 0.2779,
           "p2": 0.3979,
-          "margin": 0.1424
+          "pN": 0.2779,
+          "time": "16/12 10h55"
         },
         {
-          "match": "Gamba Osaka - Kashiwa Reysol",
           "competition": "J-League",
           "major": false,
+          "margin": 0.1421,
+          "match": "Gamba Osaka - Kashiwa Reysol",
           "num": "371",
-          "time": "16/12 10h55",
           "o1": 3.35,
-          "oN": 3.4,
           "o2": 1.82,
+          "oN": 3.4,
           "p1": 0.2614,
-          "pN": 0.2575,
           "p2": 0.4811,
-          "margin": 0.1421
+          "pN": 0.2575,
+          "time": "16/12 10h55"
         },
         {
+          "competition": "D1 Afr. du Sud",
+          "major": false,
+          "margin": 0.1716,
           "match": "Richards Bay - Orlando Pir.",
-          "competition": "D1 Afr. du Sud",
-          "major": false,
           "num": "896",
-          "time": "16/12 14h25",
           "o1": 6.7,
-          "oN": 3.95,
           "o2": 1.3,
+          "oN": 3.95,
           "p1": 0.1274,
-          "pN": 0.2161,
           "p2": 0.6565,
-          "margin": 0.1716
+          "pN": 0.2161,
+          "time": "16/12 14h25"
         },
         {
-          "match": "Vianense - CD Mafra",
           "competition": "Cpe Portugal",
           "major": false,
+          "margin": 0.1589,
+          "match": "Vianense - CD Mafra",
           "num": "667",
-          "time": "16/12 14h55",
           "o1": 2.35,
-          "oN": 3.0,
           "o2": 2.5,
+          "oN": 3.0,
           "p1": 0.3672,
-          "pN": 0.2876,
           "p2": 0.3452,
-          "margin": 0.1589
+          "pN": 0.2876,
+          "time": "16/12 14h55"
         },
         {
-          "match": "Polokwane - Golden Arrows",
           "competition": "D1 Afr. du Sud",
           "major": false,
+          "margin": 0.1758,
+          "match": "Polokwane - Golden Arrows",
           "num": "897",
-          "time": "16/12 16h55",
           "o1": 2.3,
-          "oN": 2.65,
           "o2": 2.75,
+          "oN": 2.65,
           "p1": 0.3698,
-          "pN": 0.3209,
           "p2": 0.3093,
-          "margin": 0.1758
+          "pN": 0.3209,
+          "time": "16/12 16h55"
         },
         {
-          "match": "CS Maritimo - Lusitania",
           "competition": "Cpe Portugal",
           "major": false,
+          "margin": 0.1602,
+          "match": "CS Maritimo - Lusitania",
           "num": "668",
-          "time": "16/12 18h55",
           "o1": 1.75,
-          "oN": 3.3,
           "o2": 3.5,
+          "oN": 3.3,
           "p1": 0.4925,
-          "pN": 0.2612,
           "p2": 0.2463,
-          "margin": 0.1602
+          "pN": 0.2612,
+          "time": "16/12 18h55"
         },
         {
-          "match": "Jagiellonia - Pogon Szczecin",
           "competition": "D1 Pologne",
           "major": false,
+          "margin": 0.1501,
+          "match": "Jagiellonia - Pogon Szczecin",
           "num": "372",
-          "time": "16/12 19h55",
           "o1": 1.84,
-          "oN": 3.4,
           "o2": 3.2,
+          "oN": 3.4,
           "p1": 0.4726,
-          "pN": 0.2557,
           "p2": 0.2717,
-          "margin": 0.1501
+          "pN": 0.2557,
+          "time": "16/12 19h55"
         }
       ],
       "analyses": [
@@ -1153,7 +1153,7 @@
         }
       ],
       "notes": "Pas de combiné du jour : d'ici 48 h, seuls les matchs de la 6e journée de Conference League (17/12) relèvent des compétitions majeures, et les 6 sélections à au moins 60 % de probabilité (cotes 1,13 à 1,37) ne permettent pas d'atteindre une cote totale de 2,75 même à 4 sélections (maximum 2,64). Aucun match de Premier League, Liga, Serie A, Bundesliga ou Ligue 1 avant le 18/12. Cotes FDJ issues du relevé du 15/12 à 18h49, la page Parions Sport n'étant pas accessible ce matin : elles ont pu bouger.",
-      "odds_updated_at": "2026-12-16T14:49:37+01:00"
+      "odds_updated_at": "2026-12-16T18:49:20+01:00"
     },
     {
       "date": "2026-12-15",
