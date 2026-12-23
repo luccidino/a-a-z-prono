@@ -1,1 +1,2430 @@
-{"exported_at": "2026-12-23T14:49:45+01:00", "days": [{"date": "2026-12-23", "generated_at": "2026-12-23T11:04:52+01:00", "status": "pending", "pari": {"odds": 1.4, "prob": 0.64, "status": "pending", "legs": [{"match": "Ajman - Al Wasl", "competition": "D1 Emirats AU", "num": "621", "time": "23/12 16h30", "pick": "2", "label": "Victoire Al Wasl", "odds": 1.4, "prob": 0.64, "form": "Ajman : VNDNDD ; Al Wasl : NVVVV", "note": "Al Wasl 2e (23 pts en 11 matchs, +14) ; Ajman 6e, sans victoire à domicile depuis octobre"}], "why": "Al Wasl, 2e de la Pro League (7 victoires en 11 matchs, +14), a gagné 4 de ses 5 derniers matchs et se déplace chez Ajman, qui encaisse 2,4 buts par match et n'a plus gagné à domicile depuis octobre. C'est la sélection la plus probable du jour après analyse (64 %), devant Berkane, qui a fait 5 nuls en 8 matchs. Principal risque : la cote de 1,40 n'offre pas de value, et Ajman marque souvent (2 buts par match). Aucune compétition majeure ne joue aujourd'hui."}, "combo": null, "combo2": null, "alternatives": [], "matches": [{"competition": "D1 Emirats AU", "major": false, "margin": 0.161, "match": "Hatta - Dubai United FC", "num": "95", "o1": 2.9, "o2": 1.9, "oN": 3.45, "p1": 0.297, "p2": 0.4533, "pN": 0.2497, "time": "23/12 13h45"}, {"competition": "D1 Emirats AU", "major": false, "margin": 0.1624, "match": "Ittihad Kalba - Baniyas SC", "num": "94", "o1": 2.05, "o2": 2.8, "oN": 3.15, "p1": 0.4197, "p2": 0.3072, "pN": 0.2731, "time": "23/12 13h45"}, {"competition": "Coupe de Grèce", "major": false, "margin": 0.1383, "match": "Aris Salonique - Niki Volos", "num": "153", "o1": 1.1, "o2": 16.0, "oN": 6.0, "p1": 0.7987, "p2": 0.0549, "pN": 0.1464, "time": "23/12 13h55"}, {"competition": "Coupe de Grèce", "major": false, "margin": 0.1378, "match": "Kifisias AE - Kalamata", "num": "99", "o1": 1.95, "o2": 3.2, "oN": 3.2, "p1": 0.4507, "p2": 0.2746, "pN": 0.2746, "time": "23/12 15h55"}, {"competition": "Coupe de Grèce", "major": false, "margin": 0.1403, "match": "OFI Crète - Asteras T.", "num": "98", "o1": 1.95, "o2": 3.4, "oN": 3.0, "p1": 0.4497, "p2": 0.2579, "pN": 0.2923, "time": "23/12 15h55"}, {"competition": "D1 Emirats AU", "form": "Ajman : VNDNDD ; Al Wasl : NVVVV", "major": false, "margin": 0.1612, "match": "Ajman - Al Wasl", "note": "Al Wasl 2e (23 pts en 11 matchs, +14) ; Ajman 6e, sans victoire à domicile depuis octobre", "num": "621", "o1": 4.45, "o2": 1.4, "oN": 4.5, "p1": 0.1935, "p2": 0.6151, "pN": 0.1914, "q1": 0.1785, "q2": 0.6401, "qN": 0.1814, "time": "23/12 16h30"}, {"competition": "D1 Maroc", "form": "Berkane : 4V 1N 0D (5 derniers) ; Témara : 2V 2N 1D", "major": false, "margin": 0.1508, "match": "RS Berkane - Wydad Temara", "note": "Berkane invaincu en championnat mais 5 nuls en 8 matchs", "num": "697", "o1": 1.4, "o2": 6.3, "oN": 3.6, "p1": 0.6207, "p2": 0.1379, "pN": 0.2414, "q1": 0.6007, "q2": 0.1379, "qN": 0.2614, "time": "23/12 16h55"}, {"competition": "Coupe de Grèce", "major": false, "margin": 0.1423, "match": "PAOK Salonique - AEL Larissa", "num": "97", "o1": 1.08, "o2": 14.0, "oN": 6.9, "p1": 0.8106, "p2": 0.0625, "pN": 0.1269, "time": "23/12 17h55"}, {"competition": "D2 Portugal", "major": false, "margin": 0.145, "match": "Portimonense - Lusitania", "num": "88", "o1": 2.2, "o2": 2.8, "oN": 3.0, "p1": 0.397, "p2": 0.3119, "pN": 0.2911, "time": "23/12 18h55"}, {"competition": "D1 Grèce", "form": "Olympiakos : NDNNNV ; AEK : NDNVDD", "major": false, "margin": 0.1102, "match": "Olympiakos - AEK Athènes", "note": "Derby : 2 nuls lors des 2 derniers face-à-face", "num": "91", "o1": 1.82, "o2": 3.75, "oN": 3.4, "p1": 0.4949, "p2": 0.2402, "pN": 0.2649, "q1": 0.4799, "q2": 0.2252, "qN": 0.2949, "time": "23/12 18h55"}, {"competition": "D1 Maroc", "major": false, "margin": 0.1503, "match": "Maghreb de Fès - MMA Tetouan", "num": "700", "o1": 1.28, "o2": 8.4, "oN": 4.0, "p1": 0.6792, "p2": 0.1035, "pN": 0.2173, "time": "23/12 18h55"}, {"competition": "D1 Maroc", "major": false, "margin": 0.1494, "match": "ASFAR Rabat - Amal Tiznit", "num": "705", "o1": 1.23, "o2": 8.4, "oN": 4.6, "p1": 0.7073, "p2": 0.1036, "pN": 0.1891, "time": "23/12 20h55"}, {"competition": "D2 Portugal", "major": false, "margin": 0.1381, "match": "CD Tondela - Benfica B", "num": "87", "o1": 1.85, "o2": 3.25, "oN": 3.45, "p1": 0.475, "p2": 0.2704, "pN": 0.2547, "time": "23/12 21h10"}, {"competition": "D1 Emirats AU", "form": "Al Nasr : DDDDV ; Khor Fakkan : DNNDV", "major": false, "margin": 0.1804, "match": "Al Nasr (EAU) - Khor Fakkan", "note": "Al Nasr sur 4 défaites de suite, 8e avec 11 points", "num": "93", "o1": 1.4, "o2": 4.5, "oN": 4.1, "p1": 0.6051, "p2": 0.1883, "pN": 0.2066, "q1": 0.5551, "q2": 0.2083, "qN": 0.2366, "time": "24/12 13h45"}, {"competition": "D1 Emirats AU", "major": false, "margin": 0.1698, "match": "Sharjah - Al Ain", "num": "92", "o1": 3.35, "o2": 1.72, "oN": 3.45, "p1": 0.2552, "p2": 0.497, "pN": 0.2478, "time": "24/12 16h30"}, {"competition": "D1 Maroc", "major": false, "margin": 0.1623, "match": "Raja Casablanca - Wydad", "num": "746", "o1": 2.7, "o2": 2.3, "oN": 2.8, "p1": 0.3187, "p2": 0.3741, "pN": 0.3073, "time": "24/12 18h55"}, {"competition": "D1 Emirats AU", "major": false, "margin": 0.1781, "match": "Al Jazira - Al Dhafra", "num": "434", "o1": 1.14, "o2": 8.4, "oN": 5.5, "p1": 0.7446, "p2": 0.1011, "pN": 0.1543, "time": "25/12 13h45"}, {"competition": "Premier League", "major": true, "margin": 0.122, "match": "Aston Villa - Leeds Utd", "num": "109", "o1": 2.1, "o2": 3, "oN": 3.2, "p1": 0.424, "p2": 0.297, "pN": 0.279, "time": "26/12 13h25"}, {"competition": "Premier League", "major": true, "margin": 0.107, "match": "Everton - Sunderland", "num": "125", "o1": 1.75, "o2": 4.3, "oN": 3.3, "p1": 0.516, "p2": 0.21, "pN": 0.274, "time": "26/12 15h55"}, {"competition": "Premier League", "major": true, "margin": 0.112, "match": "Fulham - Brighton Hove", "num": "110", "o1": 3.6, "o2": 1.85, "oN": 3.4, "p1": 0.25, "p2": 0.486, "pN": 0.264, "time": "26/12 15h55"}, {"competition": "Premier League", "major": true, "margin": 0.109, "match": "Tottenham - Bournemouth", "num": "112", "o1": 2.1, "o2": 2.95, "oN": 3.4, "p1": 0.429, "p2": 0.306, "pN": 0.265, "time": "26/12 15h55"}, {"competition": "Premier League", "major": true, "margin": 0.113, "match": "Ipswich - Brentford", "num": "111", "o1": 4.3, "o2": 1.62, "oN": 3.8, "p1": 0.209, "p2": 0.555, "pN": 0.236, "time": "26/12 15h55"}, {"competition": "Premier League", "major": true, "margin": 0.09, "match": "Hull City - Liverpool", "num": "113", "o1": 5.1, "o2": 1.5, "oN": 4.4, "p1": 0.18, "p2": 0.612, "pN": 0.209, "time": "26/12 18h25"}, {"competition": "Premier League", "major": true, "margin": 0.105, "match": "Newcastle - Man. City", "num": "119", "o1": 3.7, "o2": 1.75, "oN": 3.8, "p1": 0.245, "p2": 0.517, "pN": 0.238, "time": "26/12 20h55"}, {"competition": "Premier League", "major": true, "margin": 0.085, "match": "Coventry - Chelsea", "num": "120", "o1": 4.4, "o2": 1.6, "oN": 4.3, "p1": 0.21, "p2": 0.576, "pN": 0.214, "time": "27/12 14h55"}, {"competition": "Premier League", "major": true, "margin": 0.113, "match": "Man. United - Nottingham F.", "num": "121", "o1": 2.05, "o2": 2.95, "oN": 3.5, "p1": 0.438, "p2": 0.305, "pN": 0.257, "time": "27/12 17h25"}, {"competition": "Premier League", "form": "Palace : NVNDD ; Arsenal : VVNNN", "major": true, "margin": 0.091, "match": "Crystal Palace - Arsenal", "note": "Palace 18e et privé de 6 joueurs ; Arsenal sans Saka", "num": "122", "o1": 6.3, "o2": 1.39, "oN": 4.7, "p1": 0.146, "p2": 0.659, "pN": 0.195, "q1": 0.126, "q2": 0.689, "qN": 0.185, "time": "27/12 19h55"}, {"competition": "Serie A", "major": true, "margin": 0.13, "match": "Cagliari - Genoa", "num": "310", "o1": 2.65, "o2": 2.45, "oN": 2.9, "p1": 0.334, "p2": 0.361, "pN": 0.305, "time": "02/01 12h25"}, {"competition": "Serie A", "major": true, "margin": 0.13, "match": "Fiorentina - Lazio Rome", "num": "309", "o1": 3.1, "o2": 1.86, "oN": 3.7, "p1": 0.285, "p2": 0.476, "pN": 0.239, "time": "02/01 14h55"}, {"competition": "Serie A", "major": true, "margin": 0.134, "match": "Torino - Venezia FC", "num": "308", "o1": 2.05, "o2": 3, "oN": 3.2, "p1": 0.43, "p2": 0.294, "pN": 0.276, "time": "02/01 14h55"}, {"competition": "Serie A", "major": true, "margin": 0.133, "match": "AS Rome - Frosinone", "num": "307", "o1": 1.29, "o2": 5.8, "oN": 5.4, "p1": 0.684, "p2": 0.152, "pN": 0.163, "time": "02/01 17h55"}, {"competition": "Serie A", "major": true, "margin": 0.129, "match": "AC Monza - Milan AC", "num": "306", "o1": 4.5, "o2": 1.59, "oN": 3.6, "p1": 0.197, "p2": 0.557, "pN": 0.246, "time": "02/01 20h40"}, {"competition": "Serie A", "major": true, "margin": 0.126, "match": "Inter Milan - Sassuolo", "num": "305", "o1": 1.16, "o2": 9.5, "oN": 6.3, "p1": 0.766, "p2": 0.093, "pN": 0.141, "time": "03/01 12h25"}, {"competition": "Serie A", "major": true, "margin": 0.129, "match": "Udinese - Atalanta", "num": "303", "o1": 3.1, "o2": 1.92, "oN": 3.5, "p1": 0.286, "p2": 0.461, "pN": 0.253, "time": "03/01 14h55"}, {"competition": "Serie A", "major": true, "margin": 0.131, "match": "Como 1907 - Lecce", "num": "304", "o1": 1.21, "o2": 8.6, "oN": 5.3, "p1": 0.73, "p2": 0.103, "pN": 0.167, "time": "03/01 14h55"}, {"competition": "Serie A", "major": true, "margin": 0.131, "match": "Parme - Naples", "num": "302", "o1": 6.4, "o2": 1.32, "oN": 4.6, "p1": 0.138, "p2": 0.67, "pN": 0.192, "time": "03/01 17h55"}, {"competition": "Serie A", "major": true, "margin": 0.129, "match": "Bologne - Juventus Turin", "num": "301", "o1": 3.5, "o2": 1.92, "oN": 3.1, "p1": 0.253, "p2": 0.461, "pN": 0.286, "time": "03/01 20h40"}], "analyses": [{"match": "Ajman - Al Wasl", "sport": "Football", "competition": "D1 Emirats AU", "num": "621", "time": "23/12 16h30", "verdict": "Al Wasl, 2e et en grande forme, est logiquement favori chez un Ajman fragile défensivement ; la victoire d'Al Wasl est le pari du jour, sans value à 1,40.", "sections": {"forme": "• Ajman (6 derniers) : 5-4 à Khor Fakkan, 1-1 United FC, 1-3 à Shabab Al Ahli, 1-1 Baniyas, 0-1 à Al Jazira, 1-3 Sharjah\n• Al Wasl (5 derniers) : 1-1 Sharjah, 4-2 Al Ittihad (LdC Asie), 2-1 à Al Wahda, 4-2 Al Dhafra, 5-1 à Tractor (LdC Asie)\n• Al Wasl : 7 victoires sur ses 9 derniers matchs (RatingBet)", "h2h": "• Les 6 dernières confrontations ont alterné nuls et victoires de l'équipe qui se déplace (RatingBet) ; scores non trouvés", "dom_ext": "• Ajman à domicile : 1-1, 1-1, 1-3 lors de ses 3 derniers matchs, sans victoire\n• Al Wasl à l'extérieur : 2-1 à Al Wahda, 5-1 à Tractor", "enjeux": "• Al Wasl 2e avec 23 points, à 1 point du leader Al Jazira (24) : il doit gagner pour rester au contact\n• Ajman 6e avec 14 points\n• Absents : aucun signalé (FotMob)", "stats": "• Ajman : 2,0 buts marqués et 2,4 encaissés par match ; les deux équipes ont marqué dans 90 % de ses matchs\n• Al Wasl : 2,45 buts marqués et 1,18 encaissé par match (RatingBet)\n• xG : non trouvé", "cotes": "• FDJ : 1 = 4,45 / N = 4,50 / 2 = 1,40 (marge 16,1 %)\n• Probabilités implicites : 19,4 % / 19,1 % / 61,5 %\n• Linebet : 4,62 / 4,40 / 1,51 (RatingBet)", "ecarts": "• Estimation : Ajman 17,9 % / nul 18,1 % / Al Wasl 64 % (+2,5 pts pour Al Wasl : 4 victoires sur 5, Ajman sans victoire à domicile depuis octobre)\n• Al Wasl : 1/0,64 ≈ 1,56 > 1,40 → pas de value (surcote)\n• Ajman et nul : pas de value"}, "value_bets": [], "sources": [{"title": "RatingBet – Ajman vs Al Wasl prediction", "url": "https://ratingbet.com/predictions/ajman-vs-al-wasl-prediction-expert-analysis-possible-lineups-december-23-2026/"}, {"title": "Sharjah24 – ADNOC League round 12", "url": "https://sharjah24.ae/en/Articles/2026/12/22/KMR15"}, {"title": "FotMob – Al Wasl", "url": "https://www.fotmob.com/teams/102111/overview/al-wasl"}, {"title": "Goal – Ajman résultats", "url": "https://www.goal.com/en-ae/team/ajman/fixtures-results/dxtxxgsz4eqiqs9c5l9qe3uf9"}]}, {"match": "RS Berkane - Wydad Temara", "sport": "Football", "competition": "D1 Maroc", "num": "697", "time": "23/12 16h55", "verdict": "Berkane, invaincu en championnat, reçoit un Témara du bas de tableau ; favori net, mais il a fait 5 nuls en 8 matchs.", "sections": {"forme": "• Berkane : 4 V, 1 N, 0 D sur ses 5 derniers matchs ; 1-0 contre Simba SC, 3-1 à Ittihad Tanger\n• Témara : 2 V, 2 N, 1 D ; dernier match 3-3 contre le FUS Rabat (Futbol24, matchendirect)", "h2h": "• Première confrontation officielle (matchendirect)", "dom_ext": "• Berkane à domicile en championnat : 2 V, 1 N, 0 D\n• Témara : 3 V, 2 N, 4 D en championnat, bilan extérieur non trouvé", "enjeux": "• Berkane 4e à 6e selon les sources, 14 points en 8 matchs, 2 matchs en retard : il peut remonter vers le haut du tableau (SNRT)\n• Témara 11e à 14e, 8 à 11 points selon les sources\n• Absents : non communiqués", "stats": "• Berkane : 10 buts marqués, 5 encaissés en 8 matchs (3 V, 5 N)\n• xG : non trouvé", "cotes": "• FDJ : 1,40 / 3,60 / 6,30 (marge 15,1 %) → 62,1 % / 24,1 % / 13,8 %\n• Betclic 1,40 / Winamax 1,43 / Unibet 1,35 / bet365 1,32 / PMU 1,33 pour Berkane", "ecarts": "• Estimation : Berkane 60,1 % (−2 pts : 5 nuls en 8 matchs de championnat), nul 26,1 %, Témara 13,8 %\n• 1/0,60 ≈ 1,67 > 1,40 → pas de value"}, "value_bets": [], "sources": [{"title": "matchendirect – RSB Berkane - Widad Témara", "url": "https://www.matchendirect.fr/live-score/rsb-berkane-widad-temara_8wz9kb47m7rxl87z7z19808b8.html"}, {"title": "Futbol24 – pronostic Berkane - Témara", "url": "https://www.futbol24.com/fr/pronostic-foot/prevision/23-12-2026-rs-berkane-ws-temara-pronostic/"}, {"title": "SNRT News – Botola 11e journée", "url": "https://snrtnews.com/fr/article/botola-pro-d1-inwi-raja-wydad-en-vedette-dune-11e-journee-aux-enjeux-multiples-164315"}]}, {"match": "Al Nasr (EAU) - Khor Fakkan", "sport": "Football", "competition": "D1 Emirats AU", "num": "93", "time": "24/12 13h45", "verdict": "Al Nasr est favori sur le papier, mais il reste sur 4 défaites de suite : la sélection est écartée du pari du jour.", "sections": {"forme": "• Al Nasr : 0-1 à Al Dhafra, 0-1 Shabab Al Ahli, 1-2 Baniyas, 0-2 Al Wasl, 4-1 United FC\n• Khor Fakkan : 4-5 Ajman, 2-2 Sharjah, 1-1 Al Jazira, 1-3 Al Wahda, 2-1 à Hatta (FotMob)", "h2h": "• Al Nasr 9 victoires, 4 nuls, 2 défaites (FotMob)", "dom_ext": "• Non trouvé en détail", "enjeux": "• Al Nasr 8e (11 points), Khor Fakkan 11e (9 points) : match du milieu de tableau\n• Khor Fakkan privé d'Abdulrahman Yousef ; aucun absent chez Al Nasr", "stats": "• Al Nasr : 1 but marqué lors de ses 4 derniers matchs\n• xG : non trouvé", "cotes": "• FDJ : 1,40 / 4,10 / 4,50 (marge 18 %) → 60,5 % / 20,7 % / 18,8 %\n• Autres bookmakers : non trouvé", "ecarts": "• Estimation : 55,5 % / 23,7 % / 20,8 % (−5 pts pour Al Nasr : 4 défaites de suite)\n• Aucune value"}, "value_bets": [], "sources": [{"title": "FotMob – Al Nasr vs Khorfakkan", "url": "https://www.fotmob.com/en-GB/matches/al-nasr-sc-vs-khorfakkan/ellw5qz"}, {"title": "Sharjah24 – ADNOC League round 12", "url": "https://sharjah24.ae/en/Articles/2026/12/22/KMR15"}]}, {"match": "Olympiakos - AEK Athènes", "sport": "Football", "competition": "D1 Grèce", "num": "91", "time": "23/12 18h55", "verdict": "Derby entre deux équipes sans victoire récente et qui font beaucoup de nuls : le nul offre une légère value.", "sections": {"forme": "• Olympiakos : 0-0 à Aris, 2-4 Milan, 0-0 Iraklis, 1-1 PAOK, 0-0 à Rennes, 3-2 à Kifisia\n• AEK : 0-0 PAOK, 0-1 à Como, 0-0 à Kalamata, 2-1 Levadiakos, 2-3 Real Madrid, 0-2 à Panathinaikos (Sports Mole, liste possiblement incomplète)", "h2h": "• AEK 1-1 Olympiakos (mai 2026), AEK 1-1 Olympiakos (févr. 2026), Olympiakos 2-0 AEK (oct. 2025), AEK 0-2 Olympiakos, Olympiakos 1-0 AEK (avr. 2025)", "dom_ext": "• Olympiakos à domicile : 0-0 Iraklis, 1-1 PAOK, 2-4 Milan\n• AEK à l'extérieur : 0-1 Como, 0-0 Kalamata, 0-2 Panathinaikos", "enjeux": "• Sommet de la 13e journée au Karaiskakis ; classement à jour non trouvé", "stats": "• Buts marqués en championnat : Olympiakos 16, AEK 23 (Sports Mole)\n• Olympiakos : 4 nuls lors de ses 6 derniers matchs\n• xG : non trouvé", "cotes": "• FDJ : 1,82 / 3,40 / 3,75 (marge 11 %) → 49,5 % / 26,5 % / 24 %", "ecarts": "• Estimation : 48 % / 29,5 % / 22,5 % (+3 pts pour le nul : 4 nuls en 6 pour Olympiakos, 3 en 6 pour AEK, 2 nuls lors des 2 derniers face-à-face)\n• Nul : 1/0,295 ≈ 3,39 < 3,40 → très légère value"}, "value_bets": [{"type": "1N2", "selection": "N°91 → N – Match nul", "justification": "Olympiakos a fait 4 nuls lors de ses 6 derniers matchs, dont 3 sur 0-0. AEK en a fait 3 sur 6, et les 2 derniers face-à-face se sont terminés sur 1-1. Avec 29,5 % estimés, la juste cote est d'environ 3,39, contre 3,40 à la FDJ.", "cote": 3.4, "prob_estimee": 0.295, "risque": "Élevé"}], "sources": [{"title": "Sports Mole – Olympiacos vs AEK Athens", "url": "https://www.sportsmole.co.uk/football/greek-superleague/olympiacos-vs-aek-athens_game_264015.html"}]}, {"match": "Crystal Palace - Arsenal", "sport": "Football", "competition": "Premier League", "num": "122", "time": "27/12 19h55", "verdict": "Le leader Arsenal va chez un Palace 18e et décimé ; favori net, mais le match a lieu dans 4 jours, hors de la fenêtre des combinés.", "sections": {"forme": "• Palace : 2-2 à Sunderland, 2-1 Man United, 3-3 à Aston Villa, 1-2 à Chelsea, 2-3 Hull\n• Arsenal : 3-2 Man United, 4-1 Bournemouth, 1-1 à Tottenham, 1-1 à Brentford, 2-2 Man City (Squawka)", "h2h": "• Non trouvé dans la source consultée", "dom_ext": "• Palace à domicile : 2-1 Man United, 2-3 Hull\n• Arsenal à l'extérieur : 1-1 à Tottenham, 1-1 à Brentford", "enjeux": "• Arsenal 1er, 37 points en 16 matchs\n• Palace 18e, 12 points, en zone de relégation\n• Palace sans Riad, Ahanor, Timber, Sarr, Mitchell et Doucouré ; Benitez, Mateta et Canvot incertains\n• Arsenal sans Saka", "stats": "• Palace : 38 buts encaissés en 16 matchs ; Arsenal : 14\n• Havertz : 6 buts sur 22 tirs\n• xG : non trouvé", "cotes": "• FDJ : 6,30 / 4,70 / 1,39 (marge 9,1 %) → 14,6 % / 19,5 % / 65,9 %\n• bet365 : environ 1,45 pour Arsenal (Squawka, 63 %)", "ecarts": "• Estimation : 12,6 % / 18,5 % / 68,9 % (+3 pts pour Arsenal : 6 absents chez Palace, 2,4 buts encaissés par match)\n• 1/0,689 ≈ 1,45 > 1,39 → pas de value"}, "value_bets": [], "sources": [{"title": "Squawka – Crystal Palace vs Arsenal preview", "url": "https://www.squawka.com/ca/news/premier-league/match-preview-crystal-palace-vs-arsenal-27-12-26-premier-league/"}]}], "excluded": [{"match": "Al Nasr (EAU) - Khor Fakkan", "reason": "Al Nasr sur 4 défaites de suite, 1 but marqué en 4 matchs"}, {"match": "Aris Salonique - Niki Volos", "reason": "Cote 2 illisible sur la page FDJ (« 216 » lu 16,00) et cote 1 trop basse (1,10)"}, {"match": "PAOK Salonique - AEL Larissa", "reason": "Cote 2 illisible sur la page FDJ (« 214 » lu 14,00) et cote 1 trop basse (1,08)"}], "notes": "Pas de combiné du jour : aucun match des 8 compétitions majeures ne se joue dans les 48 prochaines heures (trêve de Noël ; reprise de la Premier League le 26/12, de la Serie A le 02/01). Les matchs de Premier League et de Serie A relevés sont dans « matches » pour régler la page vous-même. Le pari du jour vient de la D1 des Émirats ; le principal risque est l'attaque d'Ajman, qui marque 2 buts par match.", "odds_updated_at": "2026-12-23T14:49:45+01:00"}, {"date": "2026-12-19", "generated_at": "2026-12-19T11:05:32+01:00", "status": "lost", "pari": {"legs": [{"competition": "Bundesliga", "form": "Leverkusen : VVVVV ; Francfort : invaincu depuis 8 matchs", "label": "Victoire Leverkusen", "match": "Leverkusen - Eintracht Francfort", "note": "7 succès de suite contre Francfort, privé de Koch ; Andrich et Terrier absents côté Leverkusen", "num": "145", "odds": 1.38, "pick": "1", "prob": 0.665, "time": "19/12 15h25"}], "odds": 1.38, "prob": 0.665, "status": "won", "why": "Leverkusen reste sur 5 victoires de suite en championnat, a gagné 5 de ses 6 matchs à domicile et les 7 derniers duels contre Francfort, privé de Koch. Bournemouth est estimé un peu plus haut (68 %), mais l'écart est inférieur à 2 points et la cote de Leverkusen est plus proche de 1,50. Principal risque : Francfort est invaincu depuis 8 matchs, et la cote de 1,38 n'offre pas de value. Match aujourd'hui à 15h30.", "result_note": "Leverkusen 4-1 Francfort ✓"}, "combo": {"odds": 2.8, "prob": 0.274, "legs": [{"match": "Leverkusen - Eintracht Francfort", "competition": "Bundesliga", "num": "145", "time": "19/12 15h25", "pick": "1", "label": "Victoire Leverkusen", "odds": 1.38, "prob": 0.665, "form": "Leverkusen : VVVVV ; Francfort : invaincu depuis 8 matchs", "note": "7 succès de suite contre Francfort, privé de Koch ; Andrich et Terrier absents côté Leverkusen"}, {"match": "Augsburg - Paderborn", "competition": "Bundesliga", "num": "144", "time": "19/12 15h25", "pick": "1", "label": "Victoire Augsburg", "odds": 1.48, "prob": 0.605, "form": "Augsburg : DVVVV ; Paderborn : DDVDN", "note": "Paderborn sans victoire à l’extérieur (2 buts marqués en 6 matchs) ; Matsima et Mounié incertains côté Augsburg"}, {"match": "Bournemouth - Coventry", "competition": "Premier League", "num": "101", "time": "19/12 15h55", "pick": "1", "label": "Victoire Bournemouth", "odds": 1.37, "prob": 0.68, "form": "Bournemouth : DDNVV ; Coventry : DDVDV", "note": "Coventry sort d’un 0-6, sans Awoniyi, Wright ni Eccles ; Bournemouth muet lors de ses 2 derniers matchs à domicile"}]}, "combo2": {"legs": [{"competition": "Liga", "form": "Séville : NNVVD ; Santander : 1 N et 1 D en championnat", "label": "Victoire FC Séville", "match": "FC Séville - Santander", "note": "Santander privé de 5 joueurs ; Séville a fait tourner ses 11 titulaires en Coupe mardi", "num": "115", "odds": 1.49, "pick": "1", "prob": 0.6, "time": "19/12 13h55"}, {"competition": "Liga", "form": "La Corogne : VNVVD ; Real : VVVNV", "label": "Victoire Real Madrid", "match": "La Corogne - Real Madrid", "note": "10 succès de suite du Real dans ce duel ; La Corogne battue 2 fois en 8 matchs à domicile", "num": "123", "odds": 1.18, "pick": "2", "prob": 0.76, "time": "20/12 20h55"}, {"competition": "Premier League", "form": "Brighton : NVNDN ; Ipswich : DDDND", "label": "Victoire Brighton", "match": "Brighton Hove - Ipswich", "note": "Ipswich : 9 matchs de championnat sans victoire ; Brighton a joué jeudi à Athènes", "num": "110", "odds": 1.26, "pick": "1", "prob": 0.71, "time": "20/12 14h55"}, {"competition": "Premier League", "form": "Arsenal : VNNNN ; Man. United : DVDDD", "label": "Victoire Arsenal", "match": "Arsenal - Man. United", "note": "United 19e et sans victoire à l’extérieur ; Arsenal : 1 victoire sur 5, sans Saka", "num": "113", "odds": 1.32, "pick": "1", "prob": 0.67, "time": "20/12 17h25"}], "odds": 2.92, "prob": 0.217, "status": "won", "result_note": "Séville 4-0 Santander ✓, Real Madrid 3-0 à La Corogne ✓, Brighton bat Ipswich ✓, Arsenal 3-2 Man United ✓"}, "alternatives": [{"odds": 2.82, "prob": 0.271, "legs": [{"match": "Leverkusen - Eintracht Francfort", "competition": "Bundesliga", "num": "145", "time": "19/12 15h25", "pick": "1", "label": "Victoire Leverkusen", "odds": 1.38, "prob": 0.665, "form": "Leverkusen : VVVVV ; Francfort : invaincu depuis 8 matchs", "note": "7 succès de suite contre Francfort, privé de Koch ; Andrich et Terrier absents côté Leverkusen"}, {"match": "FC Séville - Santander", "competition": "Liga", "num": "115", "time": "19/12 13h55", "pick": "1", "label": "Victoire FC Séville", "odds": 1.49, "prob": 0.6, "form": "Séville : NNVVD ; Santander : 1 N et 1 D en championnat", "note": "Santander privé de 5 joueurs ; Séville a fait tourner ses 11 titulaires en Coupe mardi"}, {"match": "Bournemouth - Coventry", "competition": "Premier League", "num": "101", "time": "19/12 15h55", "pick": "1", "label": "Victoire Bournemouth", "odds": 1.37, "prob": 0.68, "form": "Bournemouth : DDNVV ; Coventry : DDVDV", "note": "Coventry sort d’un 0-6, sans Awoniyi, Wright ni Eccles ; Bournemouth muet lors de ses 2 derniers matchs à domicile"}]}, {"odds": 2.78, "prob": 0.258, "legs": [{"match": "Augsburg - Paderborn", "competition": "Bundesliga", "num": "144", "time": "19/12 15h25", "pick": "1", "label": "Victoire Augsburg", "odds": 1.48, "prob": 0.605, "form": "Augsburg : DVVVV ; Paderborn : DDVDN", "note": "Paderborn sans victoire à l’extérieur (2 buts marqués en 6 matchs) ; Matsima et Mounié incertains côté Augsburg"}, {"match": "FC Séville - Santander", "competition": "Liga", "num": "115", "time": "19/12 13h55", "pick": "1", "label": "Victoire FC Séville", "odds": 1.49, "prob": 0.6, "form": "Séville : NNVVD ; Santander : 1 N et 1 D en championnat", "note": "Santander privé de 5 joueurs ; Séville a fait tourner ses 11 titulaires en Coupe mardi"}, {"match": "Brighton Hove - Ipswich", "competition": "Premier League", "num": "110", "time": "20/12 14h55", "pick": "1", "label": "Victoire Brighton", "odds": 1.26, "prob": 0.71, "form": "Brighton : NVNDN ; Ipswich : DDDND", "note": "Ipswich : 9 matchs de championnat sans victoire ; Brighton a joué jeudi à Athènes"}]}], "notes": "Combiné n°1 : la combinaison à la probabilité estimée la plus haute (environ 27 %), trois matchs joués cet après-midi ; il perd donc près de trois fois sur quatre. Combiné n°2 : aucun match en commun, mais quatre sélections étalées jusqu'à dimanche soir et une probabilité plus basse (environ 22 %) ; à valider avant 13h55 aujourd'hui (Séville). Le pari du jour Leverkusen figure aussi dans le n°1, et les alternatives partagent des matchs avec les deux combinés. Cotes FDJ relevées ce matin, sauf Liga (hors Barcelone et Osasuna) et Ligue 1, relevées le 18/12 à 14h50, et Bochum : à vérifier au guichet. Certains petits championnats n'ont pas pu être relevés.", "odds_updated_at": "2026-12-19T14:50:09+01:00", "result_note": "Leverkusen 4-1 Francfort ✓, Augsburg 3-2 Paderborn ✓, Bournemouth 1-1 Coventry ✗"}, {"date": "2026-12-18", "generated_at": "2026-12-18T11:00:44+01:00", "status": "lost", "pari": {"legs": [{"competition": "Premier League", "form": "Bournemouth : DDNVV ; Coventry : DDVDV", "label": "Victoire Bournemouth", "match": "Bournemouth - Coventry", "note": "Coventry : 6 défaites en 7 déplacements ; Bournemouth muet lors de ses 2 derniers matchs à domicile", "num": "101", "odds": 1.35, "pick": "1", "prob": 0.68, "time": "19/12 15h55"}], "odds": 1.35, "prob": 0.68, "status": "lost", "why": "Coventry a perdu 6 de ses 7 déplacements en championnat, a encaissé 33 buts en 15 matchs et sort d'un 0-6 contre Aston Villa. C'est le candidat le plus probable parmi les matchs analysés (68 %), mais la cote de 1,35 n'offre pas de value. Principal risque : Bournemouth n'a pas marqué lors de ses 2 derniers matchs de championnat à domicile. Match samedi à 16h.", "result_note": "Bournemouth 1-1 Coventry ✗"}, "combo": {"odds": 2.81, "prob": 0.237, "legs": [{"match": "Lecce - Inter Milan", "competition": "Serie A", "num": "128", "time": "18/12 20h40", "pick": "2", "label": "Victoire Inter Milan", "odds": 1.25, "prob": 0.73, "form": "Lecce : DVDDN ; Inter : 2 nuls récents (3-3, 4-4)", "note": "Lecce : 6 défaites en 7 matchs à domicile ; Çalhanoğlu et Zielinski absents côté Inter"}, {"match": "Leverkusen - Eintracht Francfort", "competition": "Bundesliga", "num": "145", "time": "19/12 15h25", "pick": "1", "label": "Victoire Leverkusen", "odds": 1.4, "prob": 0.65, "form": "Leverkusen : VVVVV ; Francfort : NVNVN", "note": "5 victoires de suite en championnat pour Leverkusen, mais Francfort invaincu depuis 8 matchs"}, {"match": "Bournemouth - Coventry", "competition": "Premier League", "num": "101", "time": "19/12 15h55", "pick": "1", "label": "Victoire Bournemouth", "odds": 1.35, "prob": 0.68, "form": "Bournemouth : DDNVV ; Coventry : DDVDV", "note": "Coventry : 6 défaites en 7 déplacements ; Bournemouth muet lors de ses 2 derniers matchs à domicile"}, {"match": "Man. City - Hull City", "competition": "Premier League", "num": "107", "time": "19/12 15h55", "pick": "1", "label": "Victoire Manchester City", "odds": 1.19, "prob": 0.735, "form": "City : NNVNN ; Hull : VVNVV", "note": "City : 4 nuls sur 5 ; Hull 6e et invaincu sur 5 matchs, mais privé de McBurnie (7 buts)"}]}, "combo2": null, "alternatives": [{"odds": 2.77, "prob": 0.232, "legs": [{"match": "Lecce - Inter Milan", "competition": "Serie A", "num": "128", "time": "18/12 20h40", "pick": "2", "label": "Victoire Inter Milan", "odds": 1.25, "prob": 0.73, "form": "Lecce : DVDDN ; Inter : 2 nuls récents (3-3, 4-4)", "note": "Lecce : 6 défaites en 7 matchs à domicile ; Çalhanoğlu et Zielinski absents côté Inter"}, {"match": "Bayern Munich - Werder Brême", "competition": "Bundesliga", "num": "141", "time": "18/12 20h25", "pick": "1", "label": "Victoire Bayern Munich", "odds": 1.31, "prob": 0.71, "form": "Bayern : DDVVN ; Brême : DDNVD", "note": "Bayern sans Kane, Musiala, Neuer, Laimer ni Kimmich (suspendu) ; Brême aussi très diminué"}, {"match": "FC Séville - Santander", "competition": "Liga", "num": "115", "time": "19/12 13h55", "pick": "1", "label": "Victoire FC Séville", "odds": 1.42, "prob": 0.61, "form": "Séville : NNVVD ; Santander : ND?DV", "note": "Séville invaincu depuis 4 matchs ; Santander a 5 blessés"}, {"match": "Man. City - Hull City", "competition": "Premier League", "num": "107", "time": "19/12 15h55", "pick": "1", "label": "Victoire Manchester City", "odds": 1.19, "prob": 0.735, "form": "City : NNVNN ; Hull : VVNVV", "note": "City : 4 nuls sur 5 ; Hull 6e et invaincu sur 5 matchs, mais privé de McBurnie (7 buts)"}]}, {"odds": 2.95, "prob": 0.231, "legs": [{"match": "Bayern Munich - Werder Brême", "competition": "Bundesliga", "num": "141", "time": "18/12 20h25", "pick": "1", "label": "Victoire Bayern Munich", "odds": 1.31, "prob": 0.71, "form": "Bayern : DDVVN ; Brême : DDNVD", "note": "Bayern sans Kane, Musiala, Neuer, Laimer ni Kimmich (suspendu) ; Brême aussi très diminué"}, {"match": "Leverkusen - Eintracht Francfort", "competition": "Bundesliga", "num": "145", "time": "19/12 15h25", "pick": "1", "label": "Victoire Leverkusen", "odds": 1.4, "prob": 0.65, "form": "Leverkusen : VVVVV ; Francfort : NVNVN", "note": "5 victoires de suite en championnat pour Leverkusen, mais Francfort invaincu depuis 8 matchs"}, {"match": "Bournemouth - Coventry", "competition": "Premier League", "num": "101", "time": "19/12 15h55", "pick": "1", "label": "Victoire Bournemouth", "odds": 1.35, "prob": 0.68, "form": "Bournemouth : DDNVV ; Coventry : DDVDV", "note": "Coventry : 6 défaites en 7 déplacements ; Bournemouth muet lors de ses 2 derniers matchs à domicile"}, {"match": "Man. City - Hull City", "competition": "Premier League", "num": "107", "time": "19/12 15h55", "pick": "1", "label": "Victoire Manchester City", "odds": 1.19, "prob": 0.735, "form": "City : NNVNN ; Hull : VVNVV", "note": "City : 4 nuls sur 5 ; Hull 6e et invaincu sur 5 matchs, mais privé de McBurnie (7 buts)"}]}], "notes": "Combiné n°1 : la combinaison à la probabilité estimée la plus haute, soit environ 24 % : il perd donc environ trois fois sur quatre, et sa cote est inférieure à la cote juste. Pas de combiné n°2 : seules 6 sélections des compétitions majeures atteignent 60 % avant dimanche matin, et les 2 restantes ne donnent pas une cote de 2,75. Les alternatives partagent des matchs avec le n°1 : ne les jouez pas ensemble sur un même ticket. Risques principaux : Manchester City (4 nuls sur 5) et le pari du jour Bournemouth, présent aussi dans le combiné. Cotes FDJ relevées ce matin, sauf la Liga (17/12 au matin) et une partie de la Coupe de France (17/12 au soir) : à vérifier au guichet.", "result_note": "Inter 5-1 à Lecce ✓, Leverkusen 4-1 Francfort ✓, Bournemouth 1-1 Coventry ✗, Man City 2-1 Hull ✓"}, {"date": "2026-12-17", "generated_at": "2026-12-17T11:08:12+01:00", "status": "void", "pari": {"legs": [{"competition": "Conference League", "form": "Jablonec : DVNND sur 5 matchs (1,0 but marqué / 1,2 encaissé), 2 victoires sur 7 en championnat, 0-2 à Trabzonspor en C4 ; Iberia : DVDND (0,6 / 1,2), 0-1 contre l'Étoile Rouge", "label": "Victoire Jablonec", "match": "FK Jablonec - Iberia 1999", "note": "23e de la phase de ligue ; Iberia, juste derrière, doit gagner", "num": "25", "odds": 1.37, "pick": "1", "prob": 0.62, "time": "17/12 20h55"}], "odds": 1.37, "prob": 0.62, "status": "won", "why": "Jablonec reçoit à 20h55 un Iberia 1999 qui ne marque que 0,6 but par match sur ses 5 derniers et a perdu 0-1 à domicile contre l'Étoile Rouge ; implicite FDJ 65,1 %, estimée à 62 % (Ratingbet : ~68 %). Ajax-Getafe (65 %), un peu plus probable, n'est pas repris car c'est déjà le pari du jour du 16/12, en attente ce soir. Principal risque : Jablonec irrégulier (2 victoires sur 7 en championnat) et un nul qui peut l'arranger. Cotes du relevé FDJ du 16/12 à 18h49 : vérifie la cote au guichet.", "result_note": "Jablonec 1-0 Iberia 1999 ✓"}, "combo": null, "combo2": null, "alternatives": [], "notes": "Pas de combiné du jour : d'ici 48 h, seuls les matchs de la 6e journée de Conference League (17/12, 20h55) relèvent des compétitions majeures, et les 6 sélections à au moins 60 % (cotes 1,13 à 1,37) plafonnent à une cote totale de 2,64 à 4 sélections, sous le minimum de 2,75. Les matchs de Premier League, Liga, Serie A, Bundesliga et Ligue 1 du week-end n'apparaissent pas encore dans le relevé FDJ. La page Parions Sport n'étant pas accessible ce matin, les cotes viennent du relevé du 16/12 à 18h49 : elles ont pu bouger. Attention : dernière journée de phase de ligue, plusieurs équipes jouent à quitte ou double.", "odds_updated_at": "2026-12-17T18:49:41+01:00", "result_note": "Pas de combiné ce jour-là"}, {"date": "2026-12-16", "generated_at": "2026-12-16T11:03:54+01:00", "status": "void", "pari": {"legs": [{"competition": "Conference League", "form": "Ajax : VDVVN (2-1 Cambuur, 0-2 St-Trond, 4-0 Utrecht, 5-2 Den Bosch, 1-1 Feyenoord) ; Getafe : DVDDN (0-2 R. Sociedad, 4-1 Escaldes, 0-3 Valence, 0-1 Real Ávila, 0-0 Espanyol)", "label": "Victoire Ajax", "match": "Ajax - Getafe", "note": "Ajax privé de 8 joueurs (Blind, Berghuis, ter Stegen…) ; Getafe 1 seul match avec but sur ses 9 derniers", "num": "528", "odds": 1.36, "pick": "1", "prob": 0.65, "time": "17/12 20h55"}], "odds": 1.36, "prob": 0.65, "status": "lost", "why": "Ajax (10e, 9 pts) reçoit un Getafe (25e) qui n'a marqué que dans 1 de ses 9 derniers matchs officiels et reste sur 3 défaites en 5 matchs ; Ajax a inscrit 16 buts sur ses 6 derniers matchs et peut viser le top 8. Principal risque : 8 absents à l'Ajax et un Getafe obligé de gagner, très difficile à manœuvrer sous Bordalás. Cotes FDJ relevées le 15/12 à 18h49 (page FDJ inaccessible ce matin) : vérifie la cote au guichet.", "result_note": "Ajax 1-2 Getafe ✗"}, "combo": null, "combo2": null, "alternatives": [], "notes": "Pas de combiné du jour : d'ici 48 h, seuls les matchs de la 6e journée de Conference League (17/12) relèvent des compétitions majeures, et les 6 sélections à au moins 60 % de probabilité (cotes 1,13 à 1,37) ne permettent pas d'atteindre une cote totale de 2,75 même à 4 sélections (maximum 2,64). Aucun match de Premier League, Liga, Serie A, Bundesliga ou Ligue 1 avant le 18/12. Cotes FDJ issues du relevé du 15/12 à 18h49, la page Parions Sport n'étant pas accessible ce matin : elles ont pu bouger.", "odds_updated_at": "2026-12-16T18:49:20+01:00", "result_note": "Pas de combiné ce jour-là"}, {"date": "2026-12-15", "generated_at": "2026-12-15T10:09:23+00:00", "status": "void", "pari": {"legs": [{"competition": "Copa del Rey", "form": "Castellón : V 4-1 à Córdoba (13/12), V 2-0 c. Almería ; Albacete : N 3-3 c. Almería (11/12)", "label": "Victoire Castellón", "match": "Castellon - Albacete", "note": "Castellón leader de Segunda (43 pts, 6 buts encaissés en 18 j.) ; rotation de Coupe possible", "num": "847", "odds": 1.44, "pick": "1", "prob": 0.63, "time": "16/12 18h55"}], "odds": 1.44, "prob": 0.63, "status": "won", "why": "Castellón, leader de Segunda (43 pts, 34 buts marqués, 6 encaissés en 18 journées) et vainqueur 4-1 à Córdoba samedi, reçoit un Albacete en difficulté au classement ; 7 clean sheets sur ses 8 derniers matchs à domicile. Aucune sélection du jour (mardi) ne résiste à l'analyse : Séville et Bologne alignent des équipes remaniées. Principal risque : rotation de Coupe et pari 1N2 réglé à 90 minutes (prolongation non comptée).", "result_note": "Castellón 3-1 Albacete ✓"}, "combo": null, "combo2": null, "alternatives": [], "notes": "Pas de combiné conseillé : aucun match des 8 compétitions majeures ne se joue avant jeudi (Liga, Serie A, Premier League, Bundesliga et Ligue 1 font place aux coupes nationales mardi et mercredi). Les matchs de Conference League du jeudi 17/12 (20h55) sont listés mais sortent de la fenêtre de 48 heures. Les autres candidats au pari du jour (Séville, Bologne) sont fragilisés par la rotation de Coupe ; attention, en Coupe le 1N2 se règle à 90 minutes.", "odds_updated_at": "2026-12-15T18:49:18+01:00", "result_note": "Aucun combiné proposé ce jour"}, {"date": "2026-12-14", "generated_at": "2026-12-14T10:57:51+01:00", "status": "void", "pari": {"legs": [{"competition": "Serie A", "form": "Juventus : V-N-V-D-V en Serie A (4-0 Udinese, 3-0 subi à Côme) ; Monza : D-D-V-D-V, 5 défaites de suite à l'extérieur", "label": "Victoire Juventus", "match": "Juventus Turin - Monza", "note": "Juve sans Locatelli, K. Thuram, Kolo Muani (suspendu) ; Yildiz incertain", "num": "167", "odds": 1.34, "pick": "1", "prob": 0.7, "time": "14/12 20h40"}], "odds": 1.34, "prob": 0.7, "status": "lost", "why": "La Juventus reçoit un Monza qui a perdu ses 5 derniers déplacements (1 seul point pris à l'extérieur) et qu'elle a battu 4 fois de suite 2-0. Aucune sélection n'entrait dans la fourchette 1,35-1,65 ce lundi : pari élargi à 1,34 (≈ 70 % estimé). Principal risque : Juve privée de Locatelli, K. Thuram et Kolo Muani, et Varela (12 buts) en forme côté Monza. Cote relevée le 13/12 à 14h50, à revérifier au guichet.", "result_note": "Juventus 1-2 Monza ✗"}, "combo": null, "combo2": null, "alternatives": [], "notes": "Pas de combiné aujourd'hui : seuls 4 matchs des compétitions majeures se jouent ce lundi (et aucun avant jeudi) et une seule sélection (Juventus, 1,34) dépasse 60 % de probabilité, ce qui ne permet aucune combinaison à cote ≈ 3. La page FDJ point de vente n'était pas accessible ce matin : cotes et N° relevés le 13/12 à 14h50, à revérifier au guichet. Aucun value bet repéré à la FDJ.", "odds_updated_at": "2026-12-14T14:49:48+01:00", "result_note": "Pas de combiné ce jour-là"}, {"date": "2026-12-13", "generated_at": "2026-12-13T11:04:17+01:00", "status": "void", "pari": {"legs": [{"competition": "Premier League", "form": "Arsenal : D-N-N-N-N (2-4 Real Madrid C1, 1-1 Tottenham, 1-1 Brentford, 2-2 Man City, 1-1 Dortmund) ; Bournemouth : D-D-N-V (2-3 Plzeň, 0-2 Hull, 0-0 Brighton, 2-1 Fulham)", "label": "Victoire Arsenal", "match": "Arsenal - Bournemouth", "note": "Arsenal sans victoire depuis 6 matchs mais 16 pts/18 à domicile ; Saka absent", "num": "134", "odds": 1.51, "pick": "1", "prob": 0.57, "time": "13/12 14h55"}], "odds": 1.51, "prob": 0.57, "status": "won", "why": "Arsenal, leader de Premier League (31 pts), a pris 16 points sur 18 à l'Emirates et reçoit un Bournemouth qui reste sur 3 matchs sans victoire et a joué jeudi en Europa League (2-3 à Plzeň). Principal risque : Arsenal n'a plus gagné depuis 6 matchs (4 nuls en PL), Saka est absent et Bournemouth a gagné 3 des 4 dernières confrontations. Cote relevée le 12/12 à 14h50, à revérifier.", "result_note": "Arsenal 4-1 Bournemouth ✓"}, "combo": null, "combo2": null, "alternatives": [], "notes": "Pas de combiné conseillé aujourd'hui : la seule combinaison à cote ≈ 3 avec les compétitions majeures (Inter, Juventus, Atlético, Real Sociedad : 2,92) reposait sur l'Atlético, privé de 4 attaquants et sur 2 défaites, et sur une Real Sociedad sur 4 défaites de suite. Sans elles, Inter × Juventus (1,57) est trop court pour un combiné. La page FDJ n'était pas accessible ce matin : les cotes sont celles relevées le 12/12 à 14h50, à revérifier au guichet.", "odds_updated_at": "2026-12-13T14:50:08+01:00", "result_note": "Pas de combiné conseillé"}, {"date": "2026-12-12", "generated_at": "2026-12-12T11:03:34+01:00", "status": "lost", "pari": {"legs": [{"competition": "Ligue 1", "form": "PSG : V-V-V-N-V (10 victoires de suite en L1, 1-1 à Aston Villa en C1) ; Paris FC : V-V-V-D-N (0-1 à Brest, 0-0 vs Le Mans)", "label": "Victoire Paris SG", "match": "Paris SG - Paris FC", "note": "Paris FC muet sur ses 2 derniers matchs ; PSG a joué la C1 mardi", "num": "103", "odds": 1.35, "pick": "1", "prob": 0.66, "time": "12/12 17h10"}], "odds": 1.35, "prob": 0.66, "status": "won", "why": "Le PSG, leader (32 pts, 10 victoires de suite en Ligue 1), reçoit un Paris FC 3e mais muet lors de ses 2 derniers matchs et irrégulier à l'extérieur (2V-1N-3D). Cote FDJ 1,35 (≈ 67 % implicite), estimation 66 %. Principal risque : le Paris FC a battu le PSG 2 fois sur les 3 derbys de 2025-26 et le PSG sort d'un match de C1 mardi. Aucun pari n'est sûr.", "result_note": "PSG 2-0 Paris FC ✓"}, "combo": {"odds": 2.91, "prob": 0.169, "legs": [{"match": "Paris SG - Paris FC", "competition": "Ligue 1", "num": "103", "time": "12/12 17h10", "pick": "1", "label": "Victoire Paris SG", "odds": 1.35, "prob": 0.66, "form": "PSG : V-V-V-N-V (10 victoires de suite en L1, 1-1 à Aston Villa en C1) ; Paris FC : V-V-V-D-N (0-1 à Brest, 0-0 vs Le Mans)", "note": "Paris FC muet sur ses 2 derniers matchs ; PSG a joué la C1 mardi"}, {"match": "Dortmund - Augsbourg", "competition": "Bundesliga", "num": "172", "time": "12/12 15h25", "pick": "1", "label": "Victoire Dortmund", "odds": 1.38, "prob": 0.59, "form": "Dortmund : D-L-L-W-W (dont 2-1 vs Inter en C1) ; Augsbourg : 4 victoires de suite", "note": "Dortmund : nombreuses absences (Kobel, Can, Sabitzer, Anton, Beier…)"}, {"match": "Stuttgart - Union Berlin", "competition": "Bundesliga", "num": "174", "time": "12/12 15h25", "pick": "1", "label": "Victoire Stuttgart", "odds": 1.26, "prob": 0.64, "form": "Stuttgart : D-D-V-N-D (défaites à Elversberg et vs Lille) ; Union : 5 défaites de suite", "note": "Union : 6 absents ; Stuttgart a encaissé dans 11 de ses 12 derniers matchs à domicile"}, {"match": "Atlético Madrid - Valence", "competition": "Liga", "num": "125", "time": "13/12 13h55", "pick": "1", "label": "Victoire Atlético Madrid", "odds": 1.24, "prob": 0.68, "form": "Atlético : 3e, 34 pts (11V-1N-4D) ; Valence : 15e, 16 pts, invaincu en 4 matchs de Liga", "note": "Atlético sans Lookman, Sørloth, Romero ; Coupe du Roi 3 jours après (rotation)"}]}, "combo2": null, "alternatives": [], "notes": "Page FDJ point de vente inaccessible ce matin : cotes et N° relevés le 11/12 à 18h49, à vérifier au point de vente. Une seule combinaison respecte les règles après exclusion du Betis (8 absents) : PSG, Dortmund, Stuttgart, Atlético (cote 2,91, ≈ 17 %) ; Dortmund (nombreux absents) et Stuttgart (2 défaites de suite) en sont les maillons faibles. Pas de combiné n°2 : il ne reste pas assez de favoris des compétitions majeures hors des matchs du n°1.", "odds_updated_at": "2026-12-12T14:50:35+01:00", "result_note": "PSG 2-0 Paris FC ✓, Dortmund 4-2 Augsbourg ✓, Stuttgart 2-1 Union Berlin ✓, Atlético 2-2 Valence ✗"}, {"date": "2026-12-11", "generated_at": "2026-12-11T11:03:08+01:00", "status": "lost", "pari": {"legs": [{"competition": "Ligue 1", "form": "PSG : 10 V de suite en L1, 1-1 à Aston Villa (C1) ; Paris FC : D 0-1 Brest, N 0-0 Le Mans", "label": "Victoire Paris SG", "match": "Paris SG - Paris FC", "note": "PSG sans Kvaratskhelia, Doué (blessés) ; Paris FC 3e mais muet sur ses 2 derniers matchs", "num": "103", "odds": 1.35, "pick": "1", "prob": 0.66, "time": "12/12 17h10"}], "odds": 1.35, "prob": 0.66, "status": "won", "why": "Le PSG, leader avec 10 victoires de suite en Ligue 1, reçoit un Paris FC muet lors de ses deux derniers matchs (0-1 à Brest, 0-0 contre Le Mans) ; les autres bookmakers le cotent 1,38 à 1,45. Principal risque : absences de Kvaratskhelia et Doué, fatigue après Aston Villa (C1) et un Paris FC 3e qui a battu le PSG 2 fois sur 3 la saison dernière. Aucun match du jour même n'entrait dans la fourchette de cote ; cote FDJ relevée le 10/12, à vérifier au point de vente.", "result_note": "PSG 2-0 Paris FC ✓"}, "combo": {"odds": 3.05, "prob": 0.175, "legs": [{"match": "Paris SG - Paris FC", "competition": "Ligue 1", "num": "103", "time": "12/12 17h10", "pick": "1", "label": "Victoire Paris SG", "odds": 1.35, "prob": 0.66, "form": "PSG : 10 V de suite en L1, 1-1 à Aston Villa (C1) ; Paris FC : D 0-1 Brest, N 0-0 Le Mans", "note": "PSG sans Kvaratskhelia, Doué (blessés) ; Paris FC 3e mais muet sur ses 2 derniers matchs"}, {"match": "Dortmund - Augsbourg", "competition": "Bundesliga", "num": "172", "time": "12/12 15h25", "pick": "1", "label": "Victoire Dortmund", "odds": 1.38, "prob": 0.61, "form": "BVB (L1) : V-N-V-V-D-V, 1-0 Schalke, 2-1 Inter (C1) ; Augsbourg : 4 V de suite dont 2-0 Cologne", "note": "BVB sans Kobel ni Emre Can ; Augsbourg en série de 4 victoires"}, {"match": "Stuttgart - Union Berlin", "competition": "Bundesliga", "num": "174", "time": "12/12 15h25", "pick": "1", "label": "Victoire Stuttgart", "odds": 1.26, "prob": 0.65, "form": "Stuttgart : 4-2 Leverkusen, 1-0 Brême, 0-0 Schalke, 2-2 Francfort, 2-5 Elversberg ; Union : 1-1, 0-2, 1-5, 1-2, 1-2", "note": "Stuttgart sans Chabot, 2 défaites de suite en C1 ; Union 8 matchs sans victoire, 6 absents"}, {"match": "Betis Séville - Racing Santander", "competition": "Liga", "num": "124", "time": "12/12 20h55", "pick": "1", "label": "Victoire Betis", "odds": 1.3, "prob": 0.67, "form": "Betis : V-D-V-V-N (0-0 Côme jeudi) ; Racing : V-V-V-D-D (1-2 La Corogne)", "note": "Betis 4e (30 pts) vs Racing 10e (20 pts, 33 buts encaissés)"}]}, "combo2": null, "alternatives": [], "odds_updated_at": "2026-12-11T18:49:20+01:00", "notes": "Page FDJ point de vente inaccessible aujourd'hui : les cotes et N° sont ceux relevés le 10/12 à 14h49, à vérifier au point de vente. Une seule combinaison respecte les règles (4 favoris, 12/12) : sa probabilité estimée reste faible (≈ 17 %). Aucun combiné n°2 possible sans match commun. Principal risque : fatigue européenne de Dortmund, Stuttgart et du Betis.", "result_note": "PSG 2-0 Paris FC ✓, Dortmund 4-2 Augsbourg ✓, Stuttgart 2-1 Union Berlin ✓, Betis 1-1 Racing Santander ✗"}, {"date": "2026-12-10", "generated_at": "2026-12-10T11:10:19+01:00", "status": "won", "pari": {"legs": [{"competition": "Europa League", "form": "Ararat : N-V-D-V-D (0-0 Pyunik, 4-0, 0-2 Salzbourg) ; NEC : V-D-V-D-V (3-0 Sparta)", "label": "Victoire NEC Nimègue", "match": "Ararat Armenia - NEC Nimègue", "note": "Ararat dernier d'EL (0 pt, 4-16) ; NEC 8e (10 pts) doit gagner pour le top 8", "num": "62", "odds": 1.39, "pick": "2", "prob": 0.674, "time": "10/12 18h40"}], "odds": 1.39, "prob": 0.674, "status": "won", "why": "NEC (8e d'EL, 10 pts) a besoin de gagner chez la lanterne rouge Ararat (0 pt, 16 buts encaissés en 5 matchs). bet365 et Betcity cotent NEC entre 1,41 et 1,45, ce qui va dans le même sens que la FDJ. Principal risque : NEC est irrégulier (2 défaites sur ses 5 derniers matchs).", "result_note": "Ararat Armenia 2-3 NEC Nimègue ✓"}, "combo": {"odds": 2.93, "prob": 0.231, "legs": [{"match": "Ararat Armenia - NEC Nimègue", "competition": "Europa League", "num": "62", "time": "10/12 18h40", "pick": "2", "label": "Victoire NEC Nimègue", "odds": 1.39, "prob": 0.674, "form": "Ararat : N-V-D-V-D (0-0 Pyunik, 4-0, 0-2 Salzbourg) ; NEC : V-D-V-D-V (3-0 Sparta)", "note": "Ararat dernier d'EL (0 pt, 4-16) ; NEC 8e (10 pts) doit gagner pour le top 8"}, {"match": "Lincoln FC - Midtjylland", "competition": "Conference League", "num": "75", "time": "10/12 18h40", "pick": "2", "label": "Victoire Midtjylland", "odds": 1.21, "prob": 0.739, "form": "Lincoln : D-V-D-D en C4 ; Midtjylland : V-N-V-V-N (9 bp/3 bc)", "note": "Midtjylland 25e (4 pts), match vital pour les barrages"}, {"match": "AZ Alkmaar - Sturm Graz", "competition": "Europa League", "num": "64", "time": "10/12 18h40", "pick": "1", "label": "Victoire AZ Alkmaar", "odds": 1.32, "prob": 0.676, "form": "AZ : D-N-V-V-V (15 bp/9 bc) ; Sturm : V-D-D-D-D (6 bp/10 bc)", "note": "Sturm 0,2 pt/match à l'extérieur ; AZ 10e (9 pts) vise le top 8"}, {"match": "Iberia 1999 - Etoile Rouge", "competition": "Conference League", "num": "77", "time": "10/12 18h40", "pick": "2", "label": "Victoire Etoile Rouge", "odds": 1.32, "prob": 0.687, "form": "Iberia : D-N-V-V-N (4 bp/7 bc) ; Etoile Rouge : V-V-V-N-V (10 bp/1 bc)", "note": "Iberia vient de perdre le titre géorgien"}]}, "combo2": {"legs": [{"competition": "Europa League", "form": "Leverkusen : V-D(a.p.)-V-V-V, 15 bp/6 bc ; Besiktas : V-N-V-V-V, 16 bp/6 bc", "label": "Victoire Leverkusen", "match": "Leverkusen - Besiktas", "note": "Leverkusen sans Andrich, déplacement à Brême dimanche ; Besiktas sans Vlahovic, Murillo, Agbadou (selon buli-tipphilfe)", "num": "54", "odds": 1.35, "pick": "1", "prob": 0.634, "time": "10/12 20h55"}, {"competition": "Conference League", "form": "Hearts : données contradictoires selon les sources ; Borac : V-N-V-D-V", "label": "Victoire Hearts", "match": "Hearts - Borac Banja Luka", "note": "Hearts 33e (1 pt, 3 défaites européennes d'affilée) ; Borac 26e (3 pts)", "num": "68", "odds": 1.36, "pick": "1", "prob": 0.629, "time": "10/12 20h55"}, {"competition": "Europa League", "form": "Beer Sheva : V-N-D-D-D (3 bp/8 bc) ; Juventus : V-V-D-V-V (14 bp/5 bc)", "label": "Victoire Juventus Turin", "match": "Hapoël Beer Sheva - Juventus Turin", "note": "Terrain neutre (Bucarest) ; Juve sans Yildiz, K. Thuram, Locatelli, Cabal", "num": "61", "odds": 1.21, "pick": "2", "prob": 0.727, "time": "10/12 18h40"}, {"competition": "Conference League", "form": "Trabzonspor : V-V-V-V-D, 9 victoires de rang en Süper Lig ; Jablonec : V-V-V-D-D", "label": "Victoire Trabzonspor", "match": "Trabzonspor - FK Jablonec", "note": "Trabzonspor sans Djú (5 buts en C4) et 4 autres blessés, déplacement à Fenerbahçe dimanche", "num": "72", "odds": 1.32, "pick": "1", "prob": 0.637, "time": "10/12 18h40"}], "odds": 2.93, "prob": 0.185, "status": "won", "result_note": "Leverkusen 4-0 Besiktas ✓, Hearts 1-0 Borac ✓, Beer Sheva 1-5 Juventus ✓, Trabzonspor 2-0 Jablonec ✓"}, "alternatives": [{"odds": 2.77, "prob": 0.228, "legs": [{"match": "Ararat Armenia - NEC Nimègue", "competition": "Europa League", "num": "62", "time": "10/12 18h40", "pick": "2", "label": "Victoire NEC Nimègue", "odds": 1.39, "prob": 0.674, "form": "Ararat : N-V-D-V-D (0-0 Pyunik, 4-0, 0-2 Salzbourg) ; NEC : V-D-V-D-V (3-0 Sparta)", "note": "Ararat dernier d'EL (0 pt, 4-16) ; NEC 8e (10 pts) doit gagner pour le top 8"}, {"match": "Hearts - Borac Banja Luka", "competition": "Conference League", "num": "68", "time": "10/12 20h55", "pick": "1", "label": "Victoire Hearts", "odds": 1.36, "prob": 0.629, "form": "Hearts : données contradictoires selon les sources ; Borac : V-N-V-D-V", "note": "Hearts 33e (1 pt, 3 défaites européennes d'affilée) ; Borac 26e (3 pts)"}, {"match": "Hapoël Beer Sheva - Juventus Turin", "competition": "Europa League", "num": "61", "time": "10/12 18h40", "pick": "2", "label": "Victoire Juventus Turin", "odds": 1.21, "prob": 0.727, "form": "Beer Sheva : V-N-D-D-D (3 bp/8 bc) ; Juventus : V-V-D-V-V (14 bp/5 bc)", "note": "Terrain neutre (Bucarest) ; Juve sans Yildiz, K. Thuram, Locatelli, Cabal"}, {"match": "Lincoln FC - Midtjylland", "competition": "Conference League", "num": "75", "time": "10/12 18h40", "pick": "2", "label": "Victoire Midtjylland", "odds": 1.21, "prob": 0.739, "form": "Lincoln : D-V-D-D en C4 ; Midtjylland : V-N-V-V-N (9 bp/3 bc)", "note": "Midtjylland 25e (4 pts), match vital pour les barrages"}]}, {"odds": 2.93, "prob": 0.228, "legs": [{"match": "Ararat Armenia - NEC Nimègue", "competition": "Europa League", "num": "62", "time": "10/12 18h40", "pick": "2", "label": "Victoire NEC Nimègue", "odds": 1.39, "prob": 0.674, "form": "Ararat : N-V-D-V-D (0-0 Pyunik, 4-0, 0-2 Salzbourg) ; NEC : V-D-V-D-V (3-0 Sparta)", "note": "Ararat dernier d'EL (0 pt, 4-16) ; NEC 8e (10 pts) doit gagner pour le top 8"}, {"match": "Hapoël Beer Sheva - Juventus Turin", "competition": "Europa League", "num": "61", "time": "10/12 18h40", "pick": "2", "label": "Victoire Juventus Turin", "odds": 1.21, "prob": 0.727, "form": "Beer Sheva : V-N-D-D-D (3 bp/8 bc) ; Juventus : V-V-D-V-V (14 bp/5 bc)", "note": "Terrain neutre (Bucarest) ; Juve sans Yildiz, K. Thuram, Locatelli, Cabal"}, {"match": "AZ Alkmaar - Sturm Graz", "competition": "Europa League", "num": "64", "time": "10/12 18h40", "pick": "1", "label": "Victoire AZ Alkmaar", "odds": 1.32, "prob": 0.676, "form": "AZ : D-N-V-V-V (15 bp/9 bc) ; Sturm : V-D-D-D-D (6 bp/10 bc)", "note": "Sturm 0,2 pt/match à l'extérieur ; AZ 10e (9 pts) vise le top 8"}, {"match": "Iberia 1999 - Etoile Rouge", "competition": "Conference League", "num": "77", "time": "10/12 18h40", "pick": "2", "label": "Victoire Etoile Rouge", "odds": 1.32, "prob": 0.687, "form": "Iberia : D-N-V-V-N (4 bp/7 bc) ; Etoile Rouge : V-V-V-N-V (10 bp/1 bc)", "note": "Iberia vient de perdre le titre géorgien"}]}], "notes": "Les combinés se limitent aux matchs d'Europa League et de Conference League de ce soir, car le reste des grands championnats commence après la fenêtre de 48 h. Le n°1 réunit les 4 sélections à la meilleure probabilité estimée. Le n°2 n'a aucun match en commun avec lui : il est un peu moins probable, à cause de Trabzonspor (5 absents) et de Hearts (forme incertaine). Getafe, Brighton et l'Atalanta sont écartés : crise offensive, adversaire leader, absences.", "odds_updated_at": "2026-12-10T14:49:49+01:00", "result_note": "Ararat 2-3 NEC ✓, Lincoln 0-4 Midtjylland ✓, AZ 1-0 Sturm Graz ✓, Iberia 1999 0-1 Etoile Rouge ✓"}, {"date": "2026-12-09", "generated_at": "2026-12-09T10:52:20+01:00", "status": "lost", "pari": {"legs": [{"competition": "Ligue des champions", "form": "Liverpool : V-V-N-V-D (dernier : 0-3 à Chelsea) ; Porto : invaincu sur 5 (V-N-V-V-N)", "label": "Victoire Liverpool", "match": "Liverpool - FC Porto", "note": "Liverpool sans Gakpo, Gravenberch, Ekitike, Leoni ; Porto sans Smalling, V. Sousa", "num": "12", "odds": 1.41, "pick": "1", "prob": 0.62, "time": "09/12 20h55"}], "odds": 1.41, "prob": 0.62, "status": "lost", "why": "Liverpool a gagné 16 de ses 17 derniers matchs européens à Anfield et Porto n'a jamais gagné en Angleterre (7 V, 3 N en 10 confrontations). Principal risque : Liverpool privé de Gakpo, Gravenberch et Ekitike, sort d'un 0-3 à Chelsea face à un Porto invaincu sur 5.", "result_note": "Liverpool 1-2 Porto ✗"}, "combo": {"odds": 2.92, "prob": 0.234, "legs": [{"match": "Liverpool - FC Porto", "competition": "Ligue des champions", "num": "12", "time": "09/12 20h55", "pick": "1", "label": "Victoire Liverpool", "odds": 1.41, "prob": 0.62, "form": "Liverpool : V-V-N-V-D (dernier : 0-3 à Chelsea) ; Porto : invaincu sur 5 (V-N-V-V-N)", "note": "Liverpool sans Gakpo, Gravenberch, Ekitike, Leoni ; Porto sans Smalling, V. Sousa"}, {"match": "Leverkusen - Besiktas", "competition": "Europa League", "num": "54", "time": "10/12 20h55", "pick": "1", "label": "Victoire Leverkusen", "odds": 1.42, "prob": 0.63, "form": "Leverkusen : 4 V sur 5 (2-1 à Dortmund, 2-0 à Zagreb, 3-1 Gladbach, 4-5 a.p. Leipzig en Coupe) ; Besiktas : 4 V sur 5 (6-2 Samsunspor, 1-1 Galatasaray)", "note": "Leverkusen sans Andrich ; Vlahovic remplacé par précaution"}, {"match": "NK Celje - Olympiakos", "competition": "Europa League", "num": "59", "time": "10/12 18h40", "pick": "2", "label": "Victoire Olympiakos", "odds": 1.46, "prob": 0.6, "form": "Non trouvé (aucune source de forme détaillée accessible)", "note": "Données de forme introuvables : probabilité = probabilité implicite"}]}, "combo2": null, "alternatives": [{"odds": 3.44, "prob": 0.183, "legs": [{"match": "Liverpool - FC Porto", "competition": "Ligue des champions", "num": "12", "time": "09/12 20h55", "pick": "1", "label": "Victoire Liverpool", "odds": 1.41, "prob": 0.62, "form": "Liverpool : V-V-N-V-D (dernier : 0-3 à Chelsea) ; Porto : invaincu sur 5 (V-N-V-V-N)", "note": "Liverpool sans Gakpo, Gravenberch, Ekitike, Leoni ; Porto sans Smalling, V. Sousa"}, {"match": "Leverkusen - Besiktas", "competition": "Europa League", "num": "54", "time": "10/12 20h55", "pick": "1", "label": "Victoire Leverkusen", "odds": 1.42, "prob": 0.63, "form": "Leverkusen : 4 V sur 5 (2-1 à Dortmund, 2-0 à Zagreb, 3-1 Gladbach, 4-5 a.p. Leipzig en Coupe) ; Besiktas : 4 V sur 5 (6-2 Samsunspor, 1-1 Galatasaray)", "note": "Leverkusen sans Andrich ; Vlahovic remplacé par précaution"}, {"match": "AZ Alkmaar - Sturm Graz", "competition": "Europa League", "num": "64", "time": "10/12 18h40", "pick": "1", "label": "Victoire AZ Alkmaar", "odds": 1.32, "prob": 0.67, "form": "AZ : 1-2 PSV, 1-1 Zwolle, 4-2 au Sparta Prague ; Sturm : 1-0 Austria Vienne, 1-2 WSG Tirol, 1-3 à Hoffenheim", "note": "AZ 10e (9 pts, 11-6) ; Sturm 31e (4 pts, 4-9)"}, {"match": "Ararat Armenia - NEC Nimègue", "competition": "Europa League", "num": "62", "time": "10/12 18h40", "pick": "2", "label": "Victoire NEC Nimègue", "odds": 1.3, "prob": 0.7, "form": "Ararat : 5 défaites de rang en EL (0-2 Salzbourg, 2-3 Torreense, 0-4 AZ, 1-3 Jagiellonia) ; NEC : 3-0 au Sparta Rotterdam, 0-1 Twente, 3-1 Rennes", "note": "Ararat dernier (0 pt, 4-16) ; NEC 8e (10 pts)"}]}], "notes": "Combiné n°1 : Liverpool (ce soir), Leverkusen et Olympiakos (jeudi), cote 2,92 ; la sélection Olympiakos repose seulement sur la probabilité implicite, faute de données de forme trouvées. Pas de combiné n°2 : une fois Hearts, Brighton, Trabzonspor et Juventus écartés, aucune combinaison sans match commun n'atteint la cote de 2,75. L'alternative à 4 matchs (avec AZ et NEC) est plus risquée.", "result_note": "Liverpool 1-2 Porto ✗, Leverkusen 4-0 Besiktas ✓, Celje 1-1 Olympiakos ✗"}, {"alternatives": [], "combo": null, "combo2": null, "date": "2026-12-08", "generated_at": "2026-12-08T16:33:12+00:00", "notes": "Toujours pas de combiné conseillé (relevé de 17h30) : dans les 48 h, seules quatre sélections des compétitions majeures dépassent 60 % entre 1,12 et 2,10 (Villarreal 1,12, Bayern 1,13, Roma 1,45, Liverpool 1,41) et même les quatre ensemble ne font que 2,59, sous le minimum de 2,75. L'Europa League et la Conference League (10/12 à 18h40) restent hors de la fenêtre de 48 h. Vous pouvez régler la cote et la probabilité minimum dans la page pour générer un combiné à partir des matchs relevés.", "odds_updated_at": "2026-12-08T16:33:12+00:00", "pari": {"legs": [{"competition": "Ligue des champions", "form": "Roma : DVNVV ; Sporting : VDNVV", "label": "Victoire AS Rome", "match": "AS Rome - Sporting", "note": "Roma sans Pellegrini, Wesley ni Rensch ; 5 victoires de suite à domicile", "num": "81", "odds": 1.45, "pick": "1", "prob": 0.62, "time": "08/12 20h55"}], "odds": 1.45, "prob": 0.62, "status": "lost", "why": "La Roma a gagné ses 5 derniers matchs à domicile (3 buts marqués en moyenne) et doit gagner pour revenir dans le top 24, alors que le Sporting a perdu 2-0 à Porto et joue sans Ioannidis. Principal risque : un Sporting solide à l'extérieur (4 matchs sans défaite sur 5) et une Roma privée de Pellegrini et Wesley. Cote remontée à 1,45 à 17h30 (proba implicite 62 %) : la Roma n'a gagné qu'un de ses 5 matchs de Ligue des champions (25e), d'où une estimation ramenée à 62 %.", "result_note": "AS Rome 0-0 Sporting ✗"}, "status": "void", "_id": "2026-12-08"}, {"_id": "2026-12-07", "alternatives": [], "combo": null, "combo2": null, "date": "2026-12-07", "generated_at": "2026-12-07T15:55:00+01:00", "notes": "Pas de combiné : seules deux sélections des compétitions majeures à jouer dans les 48 h remplissent les critères (Séville 1,37 et AS Rome 1,38), et leur produit (1,89) reste loin de la fourchette 2,75-3,45. Les matchs de C1 du 9/12 sont hors de la fenêtre de 48 h. Matchs du jour commencés avant 15h55 non relevés. Pas de combiné n°2 non plus : sans autre sélection éligible que Séville et l'AS Rome, aucune combinaison distincte n'atteint 2,75.", "pari": {"legs": [{"competition": "LaLiga", "form": "Séville : N N V (L) puis V 8-1 (Coupe) ; Malaga : D D D D (L)", "label": "Victoire Séville", "match": "Séville FC - Malaga", "note": "Malaga lanterne rouge (0 victoire en 14 journées), sans Dotor, Garrido, Lobete, Ochoa", "num": "181", "odds": 1.37, "pick": "1", "prob": 0.69, "time": "07/12 20h55"}], "odds": 1.37, "prob": 0.69, "result_note": "Séville 6-1 Malaga ✓", "status": "won", "why": "Séville (5e) reçoit Malaga, dernier sans victoire en 14 journées, sur 4 défaites de suite et privé de 4 joueurs. Séville a battu Malaga lors de ses 4 dernières réceptions. Principal risque : Séville n'a gagné qu'un de ses 3 derniers matchs de Liga à domicile, et la cote FDJ est inférieure à la cote juste estimée (≈ 1,45)."}, "status": "void", "result_note": "Pas de combiné ce jour-là"}, {"_id": "2026-11-28", "alternatives": [], "combo": null, "date": "2026-11-28", "generated_at": "2026-11-28T10:51:38+01:00", "notes": "Pas de combiné aujourd'hui : la page FDJ ne montre ce matin que 16 matchs (tous validés avant 12h, liste probablement tronquée), dont 5 encore ouverts. Une seule issue dépasse 60 % de probabilité (Dynamo Kiev, 72,9 %), mais à 1,09, sous la cote minimum de 1,12 : aucune combinaison possible. Pari du jour : Zorya à 1,52, la cote la plus proche de 1,50 avec la meilleure espérance estimée.", "odds_updated_at": "2026-11-28T14:44:34+01:00", "pari": {"legs": [{"competition": "D1 Ukraine", "form": "Obolon : D 2-4, V 3-1 (amical), N 3-3, D 0-2, D 0-3 ; Zorya : D 0-1, D 1-3 (amical), D 1-2, V, N 1-1", "label": "Victoire Zorya Lugansk", "match": "Obolon Kiev - Zorya Lugansk", "note": "Obolon sans victoire en 4 matchs de championnat, match délocalisé à Kovalivka", "num": "238", "odds": 1.52, "pick": "2", "prob": 0.55, "time": "28/11 11h55"}], "odds": 1.52, "prob": 0.55, "result_note": "Obolon Kiev 0-0 Zorya Lugansk ✗", "status": "lost", "why": "Obolon n'a pas gagné depuis 4 matchs de championnat (0,7 but marqué et 2,1 encaissés par match sur 10) et n'a jamais battu Zorya en 6 duels de Premier League (3 victoires Zorya, 3 nuls) ; son match à domicile est déplacé à Kovalivka. Probabilité implicite FDJ 51,8 %, estimée à 55 %. Principal risque : Zorya reste sur 2 défaites en championnat (0-1 à Karpaty, 1-2 contre LNZ) et le dernier duel a fini 3-3."}, "result_note": "Pas de combiné ce jour-là", "status": "void"}, {"_id": "2026-11-27", "alternatives": [], "combo": null, "date": "2026-11-27", "generated_at": "2026-11-27T10:53:34+01:00", "notes": "Pas de combiné aujourd'hui : seules 3 sélections FDJ dépassent 60 % de probabilité (Hapoel TA 1,25, Batumi 1,28, IMT 1,30) et leur produit maximum (2,08) n'atteint pas 2,75. Le programme FDJ du jour ne compte que des championnats secondaires, avec des marges d'environ 26 % : aucun value bet. Le pari du jour (Cluj à 1,36) reste exposé au bon bilan de Sepsi dans les confrontations directes.", "odds_updated_at": "2026-11-27T18:44:22+01:00", "pari": {"legs": [{"competition": "D1 Roumanie", "form": "Cluj : VNVVV ; Sepsi : DVDND", "label": "Victoire Universitatea Cluj", "match": "Universitatea Cluj - ACS Sepsi", "note": "Sepsi : 0,9 but marqué / 2,1 encaissés par match sur 10 matchs", "num": "652", "odds": 1.36, "pick": "1", "prob": 0.62, "time": "27/11 16h25"}], "odds": 1.36, "prob": 0.62, "result_note": "Universitatea Cluj 0-1 Sepsi ✗ (but de Doru Andrei 60e)", "status": "lost", "why": "Universitatea Cluj reste sur 7 victoires en 10 matchs (2,3 buts/match) et reçoit Sepsi, qui a perdu 6 de ses 10 derniers matchs et n'a gagné aucun de ses derniers déplacements (2,1 buts encaissés/match). Probabilité implicite FDJ 58,4 %, estimée à 62 %. Principal risque : Sepsi n'a perdu qu'1 des 5 derniers duels contre Cluj (dont 1-0 en juillet). La cote de 1,36 est sous l'objectif de 1,50 : aucune autre sélection proche de 1,50 n'atteint une probabilité comparable."}, "result_note": "Pas de combiné ce jour-là", "status": "void"}, {"_id": "2026-11-26", "alternatives": [], "combo": null, "date": "2026-11-26", "generated_at": "2026-11-26T09:51:53.625184+00:00", "notes": "Pas de combiné aujourd'hui : la seule combinaison dans la fourchette de cote 2,75-3,45 passait par Getafe, écarté après analyse. Sans Getafe, les favoris à plus de 60 % (Besiktas 1,12, OM 1,27, USG 1,24, Benfica 1,32) donnent au maximum une cote de 2,33. Tous les matchs se jouent à 18h45 ; marges FDJ élevées (environ 17 %), aucune value détectée.", "odds_updated_at": "2026-11-26T18:44:23+01:00", "pari": {"legs": [{"competition": "Europa League", "form": "Zagreb : VDVVV ; Leverkusen : DVDVV", "label": "Victoire Leverkusen", "match": "Dinamo Zagreb - Leverkusen", "note": "Leverkusen sans Boniface, Terrier, Oermann ; Tella, Kofane, Diaby, Maza incertains", "num": "62", "odds": 1.52, "pick": "2", "prob": 0.58, "time": "26/11 18h40"}], "odds": 1.52, "prob": 0.58, "result_note": "Dinamo Zagreb 0-2 Leverkusen ✓", "status": "won", "why": "Leverkusen (5e de Bundesliga) reste sur 2 victoires (4-0 contre Paderborn, 2-1 à Köln) et affiche 2,4 pts/match à l'extérieur ; la proba implicite FDJ est de 56 %, le modèle xGenius donne 64 %. Principal risque : Dinamo très solide à domicile (2,4 pts/match) et une liste d'absents/incertains longue côté Leverkusen, avec rotation possible avant la Bundesliga."}, "result_note": "Pas de combiné ce jour-là", "status": "void"}, {"_id": "2026-11-25", "alternatives": [], "combo": null, "date": "2026-11-25", "generated_at": "2026-11-25T11:05:00+01:00", "notes": "Pas de combiné aujourd'hui : seules 2 sélections (Kharkiv à 1,28, Olimpi Rustavi à 1,23) atteignent 60 % de probabilité, et leur produit (1,57) ne permet aucune combinaison entre 2,75 et 3,45. La page FDJ n'affiche que 15 matchs jusqu'à 19h55 (les affiches de LDC de 20h55 n'y figurent pas). Les marges FDJ (16 à 27 %) empêchent tout value bet sur le 1N2.", "odds_updated_at": "2026-11-25T18:44:04+01:00", "pari": {"legs": [{"competition": "D1 Serbie", "form": "Radnicki Nis : 2V 3D sur 5 (5-7) ; Zeleznicar : 4V 1N (12-4)", "label": "Victoire Zeleznicar Pancevo", "match": "Radnicki Nis - FK Zeleznicar", "note": "Zeleznicar 3e (32 pts), Radnicki 13e (11 pts)", "num": "857", "odds": 1.58, "pick": "2", "prob": 0.55, "time": "25/11 12h55"}], "odds": 1.58, "prob": 0.55, "result_note": "Radnicki Nis 0-2 Zeleznicar ✓", "status": "won", "why": "Zeleznicar Pancevo (3e, 32 pts, 4V 1N sur ses 5 derniers, 4V 1N à l'extérieur) affronte Radnicki Nis, 13e avec 10 défaites en 15 matchs et 0,73 but marqué par match. Cote FDJ 1,58 (marge du marché élevée, ~26 %), donc pas de value. Principal risque : bilan H2H équilibré (2V-1N-2V sur 5) et match à l'extérieur."}, "result_note": "Pas de combiné ce jour-là", "status": "void"}, {"_id": "2026-11-24", "alternatives": [{"legs": [{"competition": "Ligue des champions", "form": "Bodø : D V D V V (dernier : 3-4 à Naples) ; LASK : V V V V V selon Football Whispers (Sports Mole cite une défaite 1-3 vs Salzbourg)", "label": "Victoire Bodø/Glimt", "match": "Bodø/Glimt - Lask Linz", "note": "Bodø sans Evjen (croisés) ; LASK sur 9 matchs à 3 buts ou plus", "num": "28", "odds": 1.36, "pick": "1", "prob": 0.59, "time": "24/11 18h40"}, {"competition": "Ligue des champions", "form": "Leipzig : V 5-1, (amical 4-5), V 5-2, D 2-3, V 2-0 ; Lens : N 1-1, D 1-2, D 1-9, D 0-1, V 2-1", "label": "Victoire Leipzig", "match": "RB Leipzig - Lens", "note": "Lens a encaissé 16 buts en 4 matchs de C1 ; Édouard et Ivanović probablement absents", "num": "3", "odds": 1.26, "pick": "1", "prob": 0.7, "time": "24/11 20h55"}, {"competition": "Ligue des champions", "form": "Arsenal (10 derniers) : VVVNVNVVVN, dernier 2-2 Newcastle ; Dortmund : DLDWWWDWWW, dernier 1-0 Gladbach", "label": "Victoire Arsenal", "match": "Arsenal - Dortmund", "note": "Arsenal sans Saka ni Zubimendi ; Dortmund privé de 6 joueurs dont Guirassy", "num": "10", "odds": 1.26, "pick": "1", "prob": 0.67, "time": "24/11 20h55"}, {"competition": "Ligue des champions", "form": "Inter : V 2-1 Fiorentina, V 2-0 Venise, D 1-3 Milan, V 2-0 Côme, N 4-4 Atalanta ; Stuttgart : D 2-3, V 1-0, V 4-2, V 1-0, N 0-0", "label": "Victoire Inter", "match": "Inter Milan - Stuttgart", "note": "Inter sans Calhanoglu ; Stuttgart sans Stiller, Jaquez, Sauer", "num": "15", "odds": 1.3, "pick": "1", "prob": 0.64, "time": "25/11 20h55"}], "odds": 2.81, "prob": 0.177}, {"legs": [{"competition": "Ligue des champions", "form": "Bodø : D V D V V (dernier : 3-4 à Naples) ; LASK : V V V V V selon Football Whispers (Sports Mole cite une défaite 1-3 vs Salzbourg)", "label": "Victoire Bodø/Glimt", "match": "Bodø/Glimt - Lask Linz", "note": "Bodø sans Evjen (croisés) ; LASK sur 9 matchs à 3 buts ou plus", "num": "28", "odds": 1.36, "pick": "1", "prob": 0.59, "time": "24/11 18h40"}, {"competition": "Ligue des champions", "form": "Arsenal (10 derniers) : VVVNVNVVVN, dernier 2-2 Newcastle ; Dortmund : DLDWWWDWWW, dernier 1-0 Gladbach", "label": "Victoire Arsenal", "match": "Arsenal - Dortmund", "note": "Arsenal sans Saka ni Zubimendi ; Dortmund privé de 6 joueurs dont Guirassy", "num": "10", "odds": 1.26, "pick": "1", "prob": 0.67, "time": "24/11 20h55"}, {"competition": "Ligue des champions", "form": "Inter : V 2-1 Fiorentina, V 2-0 Venise, D 1-3 Milan, V 2-0 Côme, N 4-4 Atalanta ; Stuttgart : D 2-3, V 1-0, V 4-2, V 1-0, N 0-0", "label": "Victoire Inter", "match": "Inter Milan - Stuttgart", "note": "Inter sans Calhanoglu ; Stuttgart sans Stiller, Jaquez, Sauer", "num": "15", "odds": 1.3, "pick": "1", "prob": 0.64, "time": "25/11 20h55"}, {"competition": "Ligue des champions", "form": "PSG : 12 victoires de suite (dernière 3-2 à Nice) ; Rome : V 5-1 à Parme, invaincue en Serie A (9V-3N)", "label": "Victoire PSG", "match": "Paris SG - AS Rome", "note": "PSG sans Doué (croisés) ni Kvaratskhelia", "num": "1", "odds": 1.26, "pick": "1", "prob": 0.7, "time": "25/11 20h55"}], "odds": 2.81, "prob": 0.177}], "combo": {"legs": [{"competition": "Ligue des champions", "form": "Bodø : D V D V V (dernier : 3-4 à Naples) ; LASK : V V V V V selon Football Whispers (Sports Mole cite une défaite 1-3 vs Salzbourg)", "label": "Victoire Bodø/Glimt", "match": "Bodø/Glimt - Lask Linz", "note": "Bodø sans Evjen (croisés) ; LASK sur 9 matchs à 3 buts ou plus", "num": "28", "odds": 1.36, "pick": "1", "prob": 0.59, "time": "24/11 18h40"}, {"competition": "Ligue des champions", "form": "Leipzig : V 5-1, (amical 4-5), V 5-2, D 2-3, V 2-0 ; Lens : N 1-1, D 1-2, D 1-9, D 0-1, V 2-1", "label": "Victoire Leipzig", "match": "RB Leipzig - Lens", "note": "Lens a encaissé 16 buts en 4 matchs de C1 ; Édouard et Ivanović probablement absents", "num": "3", "odds": 1.26, "pick": "1", "prob": 0.7, "time": "24/11 20h55"}, {"competition": "Ligue des champions", "form": "Inter : V 2-1 Fiorentina, V 2-0 Venise, D 1-3 Milan, V 2-0 Côme, N 4-4 Atalanta ; Stuttgart : D 2-3, V 1-0, V 4-2, V 1-0, N 0-0", "label": "Victoire Inter", "match": "Inter Milan - Stuttgart", "note": "Inter sans Calhanoglu ; Stuttgart sans Stiller, Jaquez, Sauer", "num": "15", "odds": 1.3, "pick": "1", "prob": 0.64, "time": "25/11 20h55"}, {"competition": "Ligue des champions", "form": "PSG : 12 victoires de suite (dernière 3-2 à Nice) ; Rome : V 5-1 à Parme, invaincue en Serie A (9V-3N)", "label": "Victoire PSG", "match": "Paris SG - AS Rome", "note": "PSG sans Doué (croisés) ni Kvaratskhelia", "num": "1", "odds": 1.26, "pick": "1", "prob": 0.7, "time": "25/11 20h55"}], "odds": 2.81, "prob": 0.185}, "date": "2026-11-24", "generated_at": "2026-11-24T10:52:56+01:00", "notes": "Combiné de 4 favoris de Ligue des champions (cote 2,81) : c'est la combinaison la plus probable parmi les matchs analysés, mais sa probabilité estimée reste faible (≈ 18 %). Deux sélections se jouent mercredi 25/11 (Inter, PSG) : le combiné ne sera réglé que jeudi. Risques principaux : l'attaque peu prolifique de Bodø, l'Inter privé de Calhanoglu. Aucun value bet détecté : toutes les cotes FDJ des favoris sont inférieures à leur cote juste estimée.", "odds_updated_at": "2026-11-24T18:45:07+01:00", "pari": {"legs": [{"competition": "Ligue des champions", "form": "Bodø : D V D V V (dernier : 3-4 à Naples) ; LASK : V V V V V selon Football Whispers (Sports Mole cite une défaite 1-3 vs Salzbourg)", "label": "Victoire Bodø/Glimt", "match": "Bodø/Glimt - Lask Linz", "note": "Bodø sans Evjen (croisés) ; LASK sur 9 matchs à 3 buts ou plus", "num": "28", "odds": 1.36, "pick": "1", "prob": 0.59, "time": "24/11 18h40"}], "odds": 1.36, "prob": 0.59, "result_note": "Bodø/Glimt 1-0 LASK ✓", "status": "won", "why": "Bodø/Glimt est invaincu à domicile en C1 cette saison (1-0 contre Dortmund, 0-0 contre Lille) et n'a perdu qu'un match sur ses 15 derniers. C'est le meilleur candidat du jour dans la fourchette (probabilité estimée 59 %). Principal risque : LASK, sur une série de 9 matchs à 3 buts ou plus, alors que Bodø n'a marqué que 4 buts en C1 ; Sports Mole prédit un nul 1-1."}, "result_note": "Bodø/Glimt 1-0 LASK ✓, Leipzig 3-1 Lens ✓, Inter 2-0 Stuttgart ✓, PSG 2-2 Rome ✗", "status": "lost"}, {"_id": "2026-11-23", "alternatives": [], "combo": null, "date": "2026-11-23", "generated_at": "2026-11-23T10:51:24+01:00", "notes": "Pas de combiné aujourd'hui : une seule sélection (Nantes à 1,40) atteint 60 % de probabilité implicite avec une cote entre 1,12 et 2,10, donc aucune combinaison de 2 à 4 matchs n'est possible. La liste FDJ lue semble incomplète (« Afficher plus »), et deux matchs ont été écartés pour cotes illisibles.", "odds_updated_at": "2026-11-23T18:44:33+01:00", "pari": {"legs": [{"competition": "D1 Slovénie", "form": "Koper : D V V V D (3-3, 5-0, 4-0, 2-1, 1-1) ; Aluminij : détail récent non trouvé", "label": "Victoire Koper", "match": "FC Koper - Aluminij", "note": "Koper leader de Prva Liga (29 pts en 15 matchs) ; 5 victoires sur les 6 derniers face-à-face", "num": "291", "odds": 1.35, "pick": "1", "prob": 0.61, "time": "23/11 17h25"}], "odds": 1.35, "prob": 0.61, "result_note": "Koper 2-0 Aluminij ✓", "status": "won", "why": "Koper, leader de Prva Liga (29 pts, 8V-5N-2D), reçoit Aluminij qu'il a battu 5 fois lors des 6 derniers face-à-face, dont 4-1 et 1-0 à domicile. Probabilité estimée 61 % contre 64 % pour Nantes avant analyse, mais Nantes n'a gagné qu'1 match sur 6 à domicile. Principal risque : Koper a concédé 2 nuls lors de ses 5 derniers matchs et le lieu du match est indiqué de façon contradictoire selon les sources."}, "result_note": "Pas de combiné ce jour-là", "status": "void"}, {"_id": "2026-11-22", "alternatives": [], "combo": null, "date": "2026-11-22", "generated_at": "2026-11-22T10:51:51+01:00", "notes": "Pas de combiné ce matin : seules deux sélections dépassent 60 % (Dynamo Kiev 1,14 et Juventus 1,25), et leur produit (1,43) n'atteint pas la cote de 2,75. La page FDJ n'affichait que des matchs validés au plus tard à 13h25, d'où une liste réduite. Alternatives proches du pari du jour : Hertha à 1,36 (57 %) et Dynamo + Juventus à 1,43 (47 %).", "odds_updated_at": "2026-11-22T20:41:41+01:00", "pari": {"legs": [{"competition": "D1 Azerbaïdjan", "form": "Araz : dernier, 4 pts (détail des 5 derniers non trouvé) ; Neftçi : 2e, 24 pts (détail non trouvé)", "label": "Victoire Neftçi", "match": "Araz Nakhchivan - Neftçi PFK", "note": "Écart de 20 points au classement ; Breno Almeyda 9 buts pour Neftçi", "num": "165", "odds": 1.45, "pick": "2", "prob": 0.57, "time": "22/11 11h25"}], "odds": 1.45, "prob": 0.57, "result_note": "Araz 1-3 Neftçi ✓", "status": "won", "why": "Neftçi, 2e avec 24 points, affronte le dernier Araz-Naxçıvan (4 points). À probabilité estimée égale avec Hertha (57 %), sa cote de 1,45 est la plus proche de 1,50. Principal risque : la forme récente et les absences n'ont pas été trouvées. Match à 11h30, validation à 11h25."}, "result_note": "Pas de combiné ce jour-là", "status": "void"}, {"_id": "2026-11-21", "alternatives": [], "combo": null, "date": "2026-11-21", "generated_at": "2026-11-21T10:51:20+01:00", "notes": "Pas de combiné : seules 2 issues (Man City 1.25 et Southampton 1.23) atteignent 60 % de probabilité implicite, pour une cote totale de 1.54, loin de la fourchette 2.75–3.45. La page FDJ ne proposait que 17 matchs, tous ce samedi avant 13h40. Aucun value bet : les marges FDJ (13 à 26 %) laissent toutes les cotes sous 1/probabilité estimée.", "odds_updated_at": "2026-11-21T18:44:59+01:00", "pari": {"legs": [{"competition": "D1 Bosnie", "form": "BSK : VNNVN (dont coupe 3-3) ; Zrinjski : NVVVV", "label": "Victoire Zrinjski Mostar", "match": "BSK Banja Luka - Zrinjski Mostar", "note": "Zrinjski leader (34 pts, 31-7), 5V-1D à l'extérieur", "num": "212", "odds": 1.38, "pick": "2", "prob": 0.615, "time": "21/11 12h55"}], "odds": 1.38, "prob": 0.615, "result_note": "BSK Banja Luka 1-2 Zrinjski Mostar ✓", "status": "won", "why": "Zrinjski, leader (11V-1N-1D, 31-7) et 5V-1D à l'extérieur (19-4), n'a encaissé qu'un but en 5 matchs, face à un BSK 5e qui encaisse à chaque match. Meilleure probabilité estimée des candidats (61,5 %), devant Wolfsburg (60 %). Risque : championnat moins documenté (absents non trouvés) et cote sans value."}, "result_note": "Pas de combiné ce jour-là", "status": "void"}, {"_id": "2026-11-20", "alternatives": [], "combo": null, "date": "2026-11-20", "generated_at": "2026-11-20T10:52:57+01:00", "notes": "Aucun combiné conforme : la FDJ n'affiche ce matin que 18 matchs (tous avant 18h, liste probablement tronquée), et une fois les 3 matchs japonais clos à 10h55 retirés, les sélections restantes à 60 % et plus (Shakhtar 1.12, Shabab 1.26, Sabah 1.26, Ind. Del Valle 1.32) ne donnent au mieux qu'une cote de 2,35. Les marges FDJ (25 à 27 %) suppriment toute value sur les favoris analysés. Pari du jour : Botosani, seul candidat solide entre 1,35 et 1,65.", "odds_updated_at": "2026-11-20T18:44:07+01:00", "pari": {"legs": [{"competition": "D1 Roumanie", "form": "Botosani : NDDDV ; Voluntari : DDDDD", "label": "Victoire Botosani", "match": "FC Botosani - FC Voluntari", "note": "Voluntari : 7 défaites de suite, 0 point en 7 déplacements", "num": "933", "odds": 1.46, "pick": "1", "prob": 0.58, "time": "20/11 16h25"}], "odds": 1.46, "prob": 0.58, "result_note": "Botosani 3-3 Voluntari ✗", "status": "lost", "why": "Sélection seule la plus probable selon l'analyse parmi les cotes entre 1,35 et 1,65. Voluntari (15e) reste sur 7 défaites de suite et n'a pris aucun point en 7 déplacements ; Botosani n'a perdu qu'1 de ses 10 derniers matchs à domicile. Risque : Botosani n'a gagné qu'1 de ses 5 derniers matchs et les duels récents finissent souvent en nul (5 sur 10)."}, "result_note": "Pas de combiné ce jour-là", "status": "void"}, {"_id": "2026-11-19", "alternatives": [], "combo": null, "date": "2026-11-19", "generated_at": "2026-11-19T10:51:19+01:00", "notes": "Aucun combiné conforme aujourd'hui : sur 17 matchs cotés, une seule sélection atteint 60 % de probabilité réelle avec une cote entre 1,12 et 2,10 (MC Alger 1,28, 62 %), donc aucune combinaison de 2 à 4 matchs n'est possible. Les marges FDJ sont très élevées (15 à 27 %), ce qui supprime toute value sur les favoris analysés (Lyon F, Vasco, Kashima, Kashiwa). Les favoris les plus nets (Al Wasl 1,02, Al Ain 1,04, Bayern F 1,03) sont hors fourchette de cote.", "odds_updated_at": "2026-11-19T18:44:29+01:00", "pari": {"legs": [{"competition": "D1 Brésil", "form": "Vasco : VVDVD ; Internacional : VDVDN", "label": "Victoire Vasco", "match": "Vasco De Gama - Internacional", "note": "Inter privé d'Alan Patrick, Sanabria, Rochet et Maripán (suspendu)", "num": "196", "odds": 1.38, "pick": "1", "prob": 0.605, "time": "19/11 23h25"}], "odds": 1.38, "prob": 0.605, "result_note": "Vasco 2-1 Internacional ✓", "status": "won", "why": "Sélection la plus probable encore ouverte ce soir parmi les matchs analysés (cote la plus proche de 1,50). Vasco a pris 27 pts en 17 matchs à domicile ; l'Internacional, 16e, n'a pris qu'1 point lors de ses 4 derniers déplacements et compte 7 blessés + 1 suspendu. Risque : l'Inter a gagné 6 des 9 derniers duels."}, "result_note": "Pas de combiné ce jour-là", "status": "void"}, {"_id": "2026-11-18", "alternatives": [], "combo": null, "date": "2026-11-18", "generated_at": "2026-11-18T10:52:19+01:00", "notes": "Aucun combiné conforme aujourd'hui : seules 5 sélections atteignent 60 % de probabilité réelle avec une cote entre 1,12 et 2,10 (City F 1,17, Chelsea F 1,24, Juventus F 1,17, Remo 1,30, MC Alger 1,25), et leur meilleure combinaison à 4 ne dépasse pas une cote de 2,36. Les marges FDJ du jour sont très élevées (14 à 27 %), ce qui supprime toute value sur les favoris analysés. Flamengo (1,08) et Real Madrid F (1,11) sont les favoris les plus solides, mais hors fourchette de cote.", "odds_updated_at": "2026-11-18T18:44:45+01:00", "result_note": "Aucun combiné proposé ce jour (pas de combinaison conforme).", "status": "void"}, {"_id": "2026-11-17", "alternatives": [], "combo": null, "date": "2026-11-17", "generated_at": "2026-11-17T10:49:43+01:00", "markets_updated_at": "2026-11-17T20:12:54+01:00", "notes": "Seules 3 sélections remplissent les critères (Dominique 1,23 ; Portugal 1,33 au pays de Galles ; Salvador 1,17). Même toutes les trois combinées, la cote totale n'atteint que 1,91, loin de la fourchette 2,75–3,45 : aucun combiné conforme n'existe aujourd'hui, donc pas de combiné proposé. Journée internationale dominée par des matchs serrés de Ligue des nations où aucun favori ne dépasse 60 % de probabilité réelle.", "odds_updated_at": "2026-11-17T21:27:03+01:00", "result_note": "Aucun combiné proposé ce jour (pas de combinaison conforme).", "status": "void"}]}
+{
+  "exported_at": "2026-12-23T18:49:34+01:00",
+  "days": [
+    {
+      "date": "2026-12-23",
+      "generated_at": "2026-12-23T11:04:52+01:00",
+      "status": "pending",
+      "pari": {
+        "odds": 1.4,
+        "prob": 0.64,
+        "status": "pending",
+        "legs": [
+          {
+            "match": "Ajman - Al Wasl",
+            "competition": "D1 Emirats AU",
+            "num": "621",
+            "time": "23/12 16h30",
+            "pick": "2",
+            "label": "Victoire Al Wasl",
+            "odds": 1.4,
+            "prob": 0.64,
+            "form": "Ajman : VNDNDD ; Al Wasl : NVVVV",
+            "note": "Al Wasl 2e (23 pts en 11 matchs, +14) ; Ajman 6e, sans victoire à domicile depuis octobre"
+          }
+        ],
+        "why": "Al Wasl, 2e de la Pro League (7 victoires en 11 matchs, +14), a gagné 4 de ses 5 derniers matchs et se déplace chez Ajman, qui encaisse 2,4 buts par match et n'a plus gagné à domicile depuis octobre. C'est la sélection la plus probable du jour après analyse (64 %), devant Berkane, qui a fait 5 nuls en 8 matchs. Principal risque : la cote de 1,40 n'offre pas de value, et Ajman marque souvent (2 buts par match). Aucune compétition majeure ne joue aujourd'hui."
+      },
+      "combo": null,
+      "combo2": null,
+      "alternatives": [],
+      "matches": [
+        {
+          "competition": "D1 Emirats AU",
+          "major": false,
+          "margin": 0.161,
+          "match": "Hatta - Dubai United FC",
+          "num": "95",
+          "o1": 2.9,
+          "o2": 1.9,
+          "oN": 3.45,
+          "p1": 0.297,
+          "p2": 0.4533,
+          "pN": 0.2497,
+          "time": "23/12 13h45"
+        },
+        {
+          "competition": "D1 Emirats AU",
+          "major": false,
+          "margin": 0.1624,
+          "match": "Ittihad Kalba - Baniyas SC",
+          "num": "94",
+          "o1": 2.05,
+          "o2": 2.8,
+          "oN": 3.15,
+          "p1": 0.4197,
+          "p2": 0.3072,
+          "pN": 0.2731,
+          "time": "23/12 13h45"
+        },
+        {
+          "competition": "Coupe de Grèce",
+          "major": false,
+          "margin": 0.1383,
+          "match": "Aris Salonique - Niki Volos",
+          "num": "153",
+          "o1": 1.1,
+          "o2": 16.0,
+          "oN": 6.0,
+          "p1": 0.7987,
+          "p2": 0.0549,
+          "pN": 0.1464,
+          "time": "23/12 13h55"
+        },
+        {
+          "competition": "Coupe de Grèce",
+          "major": false,
+          "margin": 0.1378,
+          "match": "Kifisias AE - Kalamata",
+          "num": "99",
+          "o1": 1.95,
+          "o2": 3.2,
+          "oN": 3.2,
+          "p1": 0.4507,
+          "p2": 0.2746,
+          "pN": 0.2746,
+          "time": "23/12 15h55"
+        },
+        {
+          "competition": "Coupe de Grèce",
+          "major": false,
+          "margin": 0.1403,
+          "match": "OFI Crète - Asteras T.",
+          "num": "98",
+          "o1": 1.95,
+          "o2": 3.4,
+          "oN": 3.0,
+          "p1": 0.4497,
+          "p2": 0.2579,
+          "pN": 0.2923,
+          "time": "23/12 15h55"
+        },
+        {
+          "competition": "D1 Emirats AU",
+          "form": "Ajman : VNDNDD ; Al Wasl : NVVVV",
+          "major": false,
+          "margin": 0.1612,
+          "match": "Ajman - Al Wasl",
+          "note": "Al Wasl 2e (23 pts en 11 matchs, +14) ; Ajman 6e, sans victoire à domicile depuis octobre",
+          "num": "621",
+          "o1": 4.45,
+          "o2": 1.4,
+          "oN": 4.5,
+          "p1": 0.1935,
+          "p2": 0.6151,
+          "pN": 0.1914,
+          "q1": 0.1785,
+          "q2": 0.6401,
+          "qN": 0.1814,
+          "time": "23/12 16h30"
+        },
+        {
+          "competition": "D1 Maroc",
+          "form": "Berkane : 4V 1N 0D (5 derniers) ; Témara : 2V 2N 1D",
+          "major": false,
+          "margin": 0.1508,
+          "match": "RS Berkane - Wydad Temara",
+          "note": "Berkane invaincu en championnat mais 5 nuls en 8 matchs",
+          "num": "697",
+          "o1": 1.4,
+          "o2": 6.3,
+          "oN": 3.6,
+          "p1": 0.6207,
+          "p2": 0.1379,
+          "pN": 0.2414,
+          "q1": 0.6007,
+          "q2": 0.1379,
+          "qN": 0.2614,
+          "time": "23/12 16h55"
+        },
+        {
+          "competition": "Coupe de Grèce",
+          "major": false,
+          "margin": 0.1423,
+          "match": "PAOK Salonique - AEL Larissa",
+          "num": "97",
+          "o1": 1.08,
+          "o2": 14.0,
+          "oN": 6.9,
+          "p1": 0.8106,
+          "p2": 0.0625,
+          "pN": 0.1269,
+          "time": "23/12 17h55"
+        },
+        {
+          "competition": "D2 Portugal",
+          "major": false,
+          "margin": 0.145,
+          "match": "Portimonense - Lusitania",
+          "num": "88",
+          "o1": 2.2,
+          "o2": 2.8,
+          "oN": 3.0,
+          "p1": 0.397,
+          "p2": 0.3119,
+          "pN": 0.2911,
+          "time": "23/12 18h55"
+        },
+        {
+          "competition": "D1 Grèce",
+          "form": "Olympiakos : NDNNNV ; AEK : NDNVDD",
+          "major": false,
+          "margin": 0.1102,
+          "match": "Olympiakos - AEK Athènes",
+          "note": "Derby : 2 nuls lors des 2 derniers face-à-face",
+          "num": "91",
+          "o1": 1.82,
+          "o2": 3.75,
+          "oN": 3.4,
+          "p1": 0.4949,
+          "p2": 0.2402,
+          "pN": 0.2649,
+          "q1": 0.4799,
+          "q2": 0.2252,
+          "qN": 0.2949,
+          "time": "23/12 18h55"
+        },
+        {
+          "competition": "D1 Maroc",
+          "major": false,
+          "margin": 0.1503,
+          "match": "Maghreb de Fès - MMA Tetouan",
+          "num": "700",
+          "o1": 1.28,
+          "o2": 8.4,
+          "oN": 4.0,
+          "p1": 0.6792,
+          "p2": 0.1035,
+          "pN": 0.2173,
+          "time": "23/12 18h55"
+        },
+        {
+          "competition": "D1 Maroc",
+          "major": false,
+          "margin": 0.1494,
+          "match": "ASFAR Rabat - Amal Tiznit",
+          "num": "705",
+          "o1": 1.23,
+          "o2": 8.4,
+          "oN": 4.6,
+          "p1": 0.7073,
+          "p2": 0.1036,
+          "pN": 0.1891,
+          "time": "23/12 20h55"
+        },
+        {
+          "competition": "D2 Portugal",
+          "major": false,
+          "margin": 0.1381,
+          "match": "CD Tondela - Benfica B",
+          "num": "87",
+          "o1": 1.85,
+          "o2": 3.25,
+          "oN": 3.45,
+          "p1": 0.475,
+          "p2": 0.2704,
+          "pN": 0.2547,
+          "time": "23/12 21h10"
+        },
+        {
+          "competition": "D1 Emirats AU",
+          "form": "Al Nasr : DDDDV ; Khor Fakkan : DNNDV",
+          "major": false,
+          "margin": 0.1804,
+          "match": "Al Nasr (EAU) - Khor Fakkan",
+          "note": "Al Nasr sur 4 défaites de suite, 8e avec 11 points",
+          "num": "93",
+          "o1": 1.4,
+          "o2": 4.5,
+          "oN": 4.1,
+          "p1": 0.6051,
+          "p2": 0.1883,
+          "pN": 0.2066,
+          "q1": 0.5551,
+          "q2": 0.2083,
+          "qN": 0.2366,
+          "time": "24/12 13h45"
+        },
+        {
+          "competition": "D1 Emirats AU",
+          "major": false,
+          "margin": 0.1698,
+          "match": "Sharjah - Al Ain",
+          "num": "92",
+          "o1": 3.35,
+          "o2": 1.72,
+          "oN": 3.45,
+          "p1": 0.2552,
+          "p2": 0.497,
+          "pN": 0.2478,
+          "time": "24/12 16h30"
+        },
+        {
+          "competition": "D1 Maroc",
+          "major": false,
+          "margin": 0.1623,
+          "match": "Raja Casablanca - Wydad",
+          "num": "746",
+          "o1": 2.7,
+          "o2": 2.3,
+          "oN": 2.8,
+          "p1": 0.3187,
+          "p2": 0.3741,
+          "pN": 0.3073,
+          "time": "24/12 18h55"
+        },
+        {
+          "competition": "D1 Emirats AU",
+          "major": false,
+          "margin": 0.1781,
+          "match": "Al Jazira - Al Dhafra",
+          "num": "434",
+          "o1": 1.14,
+          "o2": 8.4,
+          "oN": 5.5,
+          "p1": 0.7446,
+          "p2": 0.1011,
+          "pN": 0.1543,
+          "time": "25/12 13h45"
+        },
+        {
+          "competition": "Premier League",
+          "major": true,
+          "margin": 0.122,
+          "match": "Aston Villa - Leeds Utd",
+          "num": "109",
+          "o1": 2.1,
+          "o2": 3,
+          "oN": 3.2,
+          "p1": 0.424,
+          "p2": 0.297,
+          "pN": 0.279,
+          "time": "26/12 13h25"
+        },
+        {
+          "competition": "Premier League",
+          "major": true,
+          "margin": 0.107,
+          "match": "Everton - Sunderland",
+          "num": "125",
+          "o1": 1.75,
+          "o2": 4.3,
+          "oN": 3.3,
+          "p1": 0.516,
+          "p2": 0.21,
+          "pN": 0.274,
+          "time": "26/12 15h55"
+        },
+        {
+          "competition": "Premier League",
+          "major": true,
+          "margin": 0.112,
+          "match": "Fulham - Brighton Hove",
+          "num": "110",
+          "o1": 3.6,
+          "o2": 1.85,
+          "oN": 3.4,
+          "p1": 0.25,
+          "p2": 0.486,
+          "pN": 0.264,
+          "time": "26/12 15h55"
+        },
+        {
+          "competition": "Premier League",
+          "major": true,
+          "margin": 0.109,
+          "match": "Tottenham - Bournemouth",
+          "num": "112",
+          "o1": 2.1,
+          "o2": 2.95,
+          "oN": 3.4,
+          "p1": 0.429,
+          "p2": 0.306,
+          "pN": 0.265,
+          "time": "26/12 15h55"
+        },
+        {
+          "competition": "Premier League",
+          "major": true,
+          "margin": 0.113,
+          "match": "Ipswich - Brentford",
+          "num": "111",
+          "o1": 4.3,
+          "o2": 1.62,
+          "oN": 3.8,
+          "p1": 0.209,
+          "p2": 0.555,
+          "pN": 0.236,
+          "time": "26/12 15h55"
+        },
+        {
+          "competition": "Premier League",
+          "major": true,
+          "margin": 0.09,
+          "match": "Hull City - Liverpool",
+          "num": "113",
+          "o1": 5.1,
+          "o2": 1.5,
+          "oN": 4.4,
+          "p1": 0.18,
+          "p2": 0.612,
+          "pN": 0.209,
+          "time": "26/12 18h25"
+        },
+        {
+          "competition": "Premier League",
+          "major": true,
+          "margin": 0.105,
+          "match": "Newcastle - Man. City",
+          "num": "119",
+          "o1": 3.7,
+          "o2": 1.75,
+          "oN": 3.8,
+          "p1": 0.245,
+          "p2": 0.517,
+          "pN": 0.238,
+          "time": "26/12 20h55"
+        },
+        {
+          "competition": "Premier League",
+          "major": true,
+          "margin": 0.085,
+          "match": "Coventry - Chelsea",
+          "num": "120",
+          "o1": 4.4,
+          "o2": 1.6,
+          "oN": 4.3,
+          "p1": 0.21,
+          "p2": 0.576,
+          "pN": 0.214,
+          "time": "27/12 14h55"
+        },
+        {
+          "competition": "Premier League",
+          "major": true,
+          "margin": 0.113,
+          "match": "Man. United - Nottingham F.",
+          "num": "121",
+          "o1": 2.05,
+          "o2": 2.95,
+          "oN": 3.5,
+          "p1": 0.438,
+          "p2": 0.305,
+          "pN": 0.257,
+          "time": "27/12 17h25"
+        },
+        {
+          "competition": "Premier League",
+          "form": "Palace : NVNDD ; Arsenal : VVNNN",
+          "major": true,
+          "margin": 0.091,
+          "match": "Crystal Palace - Arsenal",
+          "note": "Palace 18e et privé de 6 joueurs ; Arsenal sans Saka",
+          "num": "122",
+          "o1": 6.3,
+          "o2": 1.39,
+          "oN": 4.7,
+          "p1": 0.146,
+          "p2": 0.659,
+          "pN": 0.195,
+          "q1": 0.126,
+          "q2": 0.689,
+          "qN": 0.185,
+          "time": "27/12 19h55"
+        },
+        {
+          "competition": "Serie A",
+          "major": true,
+          "margin": 0.13,
+          "match": "Cagliari - Genoa",
+          "num": "310",
+          "o1": 2.65,
+          "o2": 2.45,
+          "oN": 2.9,
+          "p1": 0.334,
+          "p2": 0.361,
+          "pN": 0.305,
+          "time": "02/01 12h25"
+        },
+        {
+          "competition": "Serie A",
+          "major": true,
+          "margin": 0.13,
+          "match": "Fiorentina - Lazio Rome",
+          "num": "309",
+          "o1": 3.1,
+          "o2": 1.86,
+          "oN": 3.7,
+          "p1": 0.285,
+          "p2": 0.476,
+          "pN": 0.239,
+          "time": "02/01 14h55"
+        },
+        {
+          "competition": "Serie A",
+          "major": true,
+          "margin": 0.134,
+          "match": "Torino - Venezia FC",
+          "num": "308",
+          "o1": 2.05,
+          "o2": 3,
+          "oN": 3.2,
+          "p1": 0.43,
+          "p2": 0.294,
+          "pN": 0.276,
+          "time": "02/01 14h55"
+        },
+        {
+          "competition": "Serie A",
+          "major": true,
+          "margin": 0.133,
+          "match": "AS Rome - Frosinone",
+          "num": "307",
+          "o1": 1.29,
+          "o2": 5.8,
+          "oN": 5.4,
+          "p1": 0.684,
+          "p2": 0.152,
+          "pN": 0.163,
+          "time": "02/01 17h55"
+        },
+        {
+          "competition": "Serie A",
+          "major": true,
+          "margin": 0.129,
+          "match": "AC Monza - Milan AC",
+          "num": "306",
+          "o1": 4.5,
+          "o2": 1.59,
+          "oN": 3.6,
+          "p1": 0.197,
+          "p2": 0.557,
+          "pN": 0.246,
+          "time": "02/01 20h40"
+        },
+        {
+          "competition": "Serie A",
+          "major": true,
+          "margin": 0.126,
+          "match": "Inter Milan - Sassuolo",
+          "num": "305",
+          "o1": 1.16,
+          "o2": 9.5,
+          "oN": 6.3,
+          "p1": 0.766,
+          "p2": 0.093,
+          "pN": 0.141,
+          "time": "03/01 12h25"
+        },
+        {
+          "competition": "Serie A",
+          "major": true,
+          "margin": 0.129,
+          "match": "Udinese - Atalanta",
+          "num": "303",
+          "o1": 3.1,
+          "o2": 1.92,
+          "oN": 3.5,
+          "p1": 0.286,
+          "p2": 0.461,
+          "pN": 0.253,
+          "time": "03/01 14h55"
+        },
+        {
+          "competition": "Serie A",
+          "major": true,
+          "margin": 0.131,
+          "match": "Como 1907 - Lecce",
+          "num": "304",
+          "o1": 1.21,
+          "o2": 8.6,
+          "oN": 5.3,
+          "p1": 0.73,
+          "p2": 0.103,
+          "pN": 0.167,
+          "time": "03/01 14h55"
+        },
+        {
+          "competition": "Serie A",
+          "major": true,
+          "margin": 0.131,
+          "match": "Parme - Naples",
+          "num": "302",
+          "o1": 6.4,
+          "o2": 1.32,
+          "oN": 4.6,
+          "p1": 0.138,
+          "p2": 0.67,
+          "pN": 0.192,
+          "time": "03/01 17h55"
+        },
+        {
+          "competition": "Serie A",
+          "major": true,
+          "margin": 0.129,
+          "match": "Bologne - Juventus Turin",
+          "num": "301",
+          "o1": 3.5,
+          "o2": 1.92,
+          "oN": 3.1,
+          "p1": 0.253,
+          "p2": 0.461,
+          "pN": 0.286,
+          "time": "03/01 20h40"
+        }
+      ],
+      "analyses": [
+        {
+          "match": "Ajman - Al Wasl",
+          "sport": "Football",
+          "competition": "D1 Emirats AU",
+          "num": "621",
+          "time": "23/12 16h30",
+          "verdict": "Al Wasl, 2e et en grande forme, est logiquement favori chez un Ajman fragile défensivement ; la victoire d'Al Wasl est le pari du jour, sans value à 1,40.",
+          "sections": {
+            "forme": "• Ajman (6 derniers) : 5-4 à Khor Fakkan, 1-1 United FC, 1-3 à Shabab Al Ahli, 1-1 Baniyas, 0-1 à Al Jazira, 1-3 Sharjah\n• Al Wasl (5 derniers) : 1-1 Sharjah, 4-2 Al Ittihad (LdC Asie), 2-1 à Al Wahda, 4-2 Al Dhafra, 5-1 à Tractor (LdC Asie)\n• Al Wasl : 7 victoires sur ses 9 derniers matchs (RatingBet)",
+            "h2h": "• Les 6 dernières confrontations ont alterné nuls et victoires de l'équipe qui se déplace (RatingBet) ; scores non trouvés",
+            "dom_ext": "• Ajman à domicile : 1-1, 1-1, 1-3 lors de ses 3 derniers matchs, sans victoire\n• Al Wasl à l'extérieur : 2-1 à Al Wahda, 5-1 à Tractor",
+            "enjeux": "• Al Wasl 2e avec 23 points, à 1 point du leader Al Jazira (24) : il doit gagner pour rester au contact\n• Ajman 6e avec 14 points\n• Absents : aucun signalé (FotMob)",
+            "stats": "• Ajman : 2,0 buts marqués et 2,4 encaissés par match ; les deux équipes ont marqué dans 90 % de ses matchs\n• Al Wasl : 2,45 buts marqués et 1,18 encaissé par match (RatingBet)\n• xG : non trouvé",
+            "cotes": "• FDJ : 1 = 4,45 / N = 4,50 / 2 = 1,40 (marge 16,1 %)\n• Probabilités implicites : 19,4 % / 19,1 % / 61,5 %\n• Linebet : 4,62 / 4,40 / 1,51 (RatingBet)",
+            "ecarts": "• Estimation : Ajman 17,9 % / nul 18,1 % / Al Wasl 64 % (+2,5 pts pour Al Wasl : 4 victoires sur 5, Ajman sans victoire à domicile depuis octobre)\n• Al Wasl : 1/0,64 ≈ 1,56 > 1,40 → pas de value (surcote)\n• Ajman et nul : pas de value"
+          },
+          "value_bets": [],
+          "sources": [
+            {
+              "title": "RatingBet – Ajman vs Al Wasl prediction",
+              "url": "https://ratingbet.com/predictions/ajman-vs-al-wasl-prediction-expert-analysis-possible-lineups-december-23-2026/"
+            },
+            {
+              "title": "Sharjah24 – ADNOC League round 12",
+              "url": "https://sharjah24.ae/en/Articles/2026/12/22/KMR15"
+            },
+            {
+              "title": "FotMob – Al Wasl",
+              "url": "https://www.fotmob.com/teams/102111/overview/al-wasl"
+            },
+            {
+              "title": "Goal – Ajman résultats",
+              "url": "https://www.goal.com/en-ae/team/ajman/fixtures-results/dxtxxgsz4eqiqs9c5l9qe3uf9"
+            }
+          ]
+        },
+        {
+          "match": "RS Berkane - Wydad Temara",
+          "sport": "Football",
+          "competition": "D1 Maroc",
+          "num": "697",
+          "time": "23/12 16h55",
+          "verdict": "Berkane, invaincu en championnat, reçoit un Témara du bas de tableau ; favori net, mais il a fait 5 nuls en 8 matchs.",
+          "sections": {
+            "forme": "• Berkane : 4 V, 1 N, 0 D sur ses 5 derniers matchs ; 1-0 contre Simba SC, 3-1 à Ittihad Tanger\n• Témara : 2 V, 2 N, 1 D ; dernier match 3-3 contre le FUS Rabat (Futbol24, matchendirect)",
+            "h2h": "• Première confrontation officielle (matchendirect)",
+            "dom_ext": "• Berkane à domicile en championnat : 2 V, 1 N, 0 D\n• Témara : 3 V, 2 N, 4 D en championnat, bilan extérieur non trouvé",
+            "enjeux": "• Berkane 4e à 6e selon les sources, 14 points en 8 matchs, 2 matchs en retard : il peut remonter vers le haut du tableau (SNRT)\n• Témara 11e à 14e, 8 à 11 points selon les sources\n• Absents : non communiqués",
+            "stats": "• Berkane : 10 buts marqués, 5 encaissés en 8 matchs (3 V, 5 N)\n• xG : non trouvé",
+            "cotes": "• FDJ : 1,40 / 3,60 / 6,30 (marge 15,1 %) → 62,1 % / 24,1 % / 13,8 %\n• Betclic 1,40 / Winamax 1,43 / Unibet 1,35 / bet365 1,32 / PMU 1,33 pour Berkane",
+            "ecarts": "• Estimation : Berkane 60,1 % (−2 pts : 5 nuls en 8 matchs de championnat), nul 26,1 %, Témara 13,8 %\n• 1/0,60 ≈ 1,67 > 1,40 → pas de value"
+          },
+          "value_bets": [],
+          "sources": [
+            {
+              "title": "matchendirect – RSB Berkane - Widad Témara",
+              "url": "https://www.matchendirect.fr/live-score/rsb-berkane-widad-temara_8wz9kb47m7rxl87z7z19808b8.html"
+            },
+            {
+              "title": "Futbol24 – pronostic Berkane - Témara",
+              "url": "https://www.futbol24.com/fr/pronostic-foot/prevision/23-12-2026-rs-berkane-ws-temara-pronostic/"
+            },
+            {
+              "title": "SNRT News – Botola 11e journée",
+              "url": "https://snrtnews.com/fr/article/botola-pro-d1-inwi-raja-wydad-en-vedette-dune-11e-journee-aux-enjeux-multiples-164315"
+            }
+          ]
+        },
+        {
+          "match": "Al Nasr (EAU) - Khor Fakkan",
+          "sport": "Football",
+          "competition": "D1 Emirats AU",
+          "num": "93",
+          "time": "24/12 13h45",
+          "verdict": "Al Nasr est favori sur le papier, mais il reste sur 4 défaites de suite : la sélection est écartée du pari du jour.",
+          "sections": {
+            "forme": "• Al Nasr : 0-1 à Al Dhafra, 0-1 Shabab Al Ahli, 1-2 Baniyas, 0-2 Al Wasl, 4-1 United FC\n• Khor Fakkan : 4-5 Ajman, 2-2 Sharjah, 1-1 Al Jazira, 1-3 Al Wahda, 2-1 à Hatta (FotMob)",
+            "h2h": "• Al Nasr 9 victoires, 4 nuls, 2 défaites (FotMob)",
+            "dom_ext": "• Non trouvé en détail",
+            "enjeux": "• Al Nasr 8e (11 points), Khor Fakkan 11e (9 points) : match du milieu de tableau\n• Khor Fakkan privé d'Abdulrahman Yousef ; aucun absent chez Al Nasr",
+            "stats": "• Al Nasr : 1 but marqué lors de ses 4 derniers matchs\n• xG : non trouvé",
+            "cotes": "• FDJ : 1,40 / 4,10 / 4,50 (marge 18 %) → 60,5 % / 20,7 % / 18,8 %\n• Autres bookmakers : non trouvé",
+            "ecarts": "• Estimation : 55,5 % / 23,7 % / 20,8 % (−5 pts pour Al Nasr : 4 défaites de suite)\n• Aucune value"
+          },
+          "value_bets": [],
+          "sources": [
+            {
+              "title": "FotMob – Al Nasr vs Khorfakkan",
+              "url": "https://www.fotmob.com/en-GB/matches/al-nasr-sc-vs-khorfakkan/ellw5qz"
+            },
+            {
+              "title": "Sharjah24 – ADNOC League round 12",
+              "url": "https://sharjah24.ae/en/Articles/2026/12/22/KMR15"
+            }
+          ]
+        },
+        {
+          "match": "Olympiakos - AEK Athènes",
+          "sport": "Football",
+          "competition": "D1 Grèce",
+          "num": "91",
+          "time": "23/12 18h55",
+          "verdict": "Derby entre deux équipes sans victoire récente et qui font beaucoup de nuls : le nul offre une légère value.",
+          "sections": {
+            "forme": "• Olympiakos : 0-0 à Aris, 2-4 Milan, 0-0 Iraklis, 1-1 PAOK, 0-0 à Rennes, 3-2 à Kifisia\n• AEK : 0-0 PAOK, 0-1 à Como, 0-0 à Kalamata, 2-1 Levadiakos, 2-3 Real Madrid, 0-2 à Panathinaikos (Sports Mole, liste possiblement incomplète)",
+            "h2h": "• AEK 1-1 Olympiakos (mai 2026), AEK 1-1 Olympiakos (févr. 2026), Olympiakos 2-0 AEK (oct. 2025), AEK 0-2 Olympiakos, Olympiakos 1-0 AEK (avr. 2025)",
+            "dom_ext": "• Olympiakos à domicile : 0-0 Iraklis, 1-1 PAOK, 2-4 Milan\n• AEK à l'extérieur : 0-1 Como, 0-0 Kalamata, 0-2 Panathinaikos",
+            "enjeux": "• Sommet de la 13e journée au Karaiskakis ; classement à jour non trouvé",
+            "stats": "• Buts marqués en championnat : Olympiakos 16, AEK 23 (Sports Mole)\n• Olympiakos : 4 nuls lors de ses 6 derniers matchs\n• xG : non trouvé",
+            "cotes": "• FDJ : 1,82 / 3,40 / 3,75 (marge 11 %) → 49,5 % / 26,5 % / 24 %",
+            "ecarts": "• Estimation : 48 % / 29,5 % / 22,5 % (+3 pts pour le nul : 4 nuls en 6 pour Olympiakos, 3 en 6 pour AEK, 2 nuls lors des 2 derniers face-à-face)\n• Nul : 1/0,295 ≈ 3,39 < 3,40 → très légère value"
+          },
+          "value_bets": [
+            {
+              "type": "1N2",
+              "selection": "N°91 → N – Match nul",
+              "justification": "Olympiakos a fait 4 nuls lors de ses 6 derniers matchs, dont 3 sur 0-0. AEK en a fait 3 sur 6, et les 2 derniers face-à-face se sont terminés sur 1-1. Avec 29,5 % estimés, la juste cote est d'environ 3,39, contre 3,40 à la FDJ.",
+              "cote": 3.4,
+              "prob_estimee": 0.295,
+              "risque": "Élevé"
+            }
+          ],
+          "sources": [
+            {
+              "title": "Sports Mole – Olympiacos vs AEK Athens",
+              "url": "https://www.sportsmole.co.uk/football/greek-superleague/olympiacos-vs-aek-athens_game_264015.html"
+            }
+          ]
+        },
+        {
+          "match": "Crystal Palace - Arsenal",
+          "sport": "Football",
+          "competition": "Premier League",
+          "num": "122",
+          "time": "27/12 19h55",
+          "verdict": "Le leader Arsenal va chez un Palace 18e et décimé ; favori net, mais le match a lieu dans 4 jours, hors de la fenêtre des combinés.",
+          "sections": {
+            "forme": "• Palace : 2-2 à Sunderland, 2-1 Man United, 3-3 à Aston Villa, 1-2 à Chelsea, 2-3 Hull\n• Arsenal : 3-2 Man United, 4-1 Bournemouth, 1-1 à Tottenham, 1-1 à Brentford, 2-2 Man City (Squawka)",
+            "h2h": "• Non trouvé dans la source consultée",
+            "dom_ext": "• Palace à domicile : 2-1 Man United, 2-3 Hull\n• Arsenal à l'extérieur : 1-1 à Tottenham, 1-1 à Brentford",
+            "enjeux": "• Arsenal 1er, 37 points en 16 matchs\n• Palace 18e, 12 points, en zone de relégation\n• Palace sans Riad, Ahanor, Timber, Sarr, Mitchell et Doucouré ; Benitez, Mateta et Canvot incertains\n• Arsenal sans Saka",
+            "stats": "• Palace : 38 buts encaissés en 16 matchs ; Arsenal : 14\n• Havertz : 6 buts sur 22 tirs\n• xG : non trouvé",
+            "cotes": "• FDJ : 6,30 / 4,70 / 1,39 (marge 9,1 %) → 14,6 % / 19,5 % / 65,9 %\n• bet365 : environ 1,45 pour Arsenal (Squawka, 63 %)",
+            "ecarts": "• Estimation : 12,6 % / 18,5 % / 68,9 % (+3 pts pour Arsenal : 6 absents chez Palace, 2,4 buts encaissés par match)\n• 1/0,689 ≈ 1,45 > 1,39 → pas de value"
+          },
+          "value_bets": [],
+          "sources": [
+            {
+              "title": "Squawka – Crystal Palace vs Arsenal preview",
+              "url": "https://www.squawka.com/ca/news/premier-league/match-preview-crystal-palace-vs-arsenal-27-12-26-premier-league/"
+            }
+          ]
+        }
+      ],
+      "excluded": [
+        {
+          "match": "Al Nasr (EAU) - Khor Fakkan",
+          "reason": "Al Nasr sur 4 défaites de suite, 1 but marqué en 4 matchs"
+        },
+        {
+          "match": "Aris Salonique - Niki Volos",
+          "reason": "Cote 2 illisible sur la page FDJ (« 216 » lu 16,00) et cote 1 trop basse (1,10)"
+        },
+        {
+          "match": "PAOK Salonique - AEL Larissa",
+          "reason": "Cote 2 illisible sur la page FDJ (« 214 » lu 14,00) et cote 1 trop basse (1,08)"
+        }
+      ],
+      "notes": "Pas de combiné du jour : aucun match des 8 compétitions majeures ne se joue dans les 48 prochaines heures (trêve de Noël ; reprise de la Premier League le 26/12, de la Serie A le 02/01). Les matchs de Premier League et de Serie A relevés sont dans « matches » pour régler la page vous-même. Le pari du jour vient de la D1 des Émirats ; le principal risque est l'attaque d'Ajman, qui marque 2 buts par match.",
+      "odds_updated_at": "2026-12-23T18:49:34+01:00"
+    },
+    {
+      "date": "2026-12-19",
+      "generated_at": "2026-12-19T11:05:32+01:00",
+      "status": "lost",
+      "pari": {
+        "legs": [
+          {
+            "competition": "Bundesliga",
+            "form": "Leverkusen : VVVVV ; Francfort : invaincu depuis 8 matchs",
+            "label": "Victoire Leverkusen",
+            "match": "Leverkusen - Eintracht Francfort",
+            "note": "7 succès de suite contre Francfort, privé de Koch ; Andrich et Terrier absents côté Leverkusen",
+            "num": "145",
+            "odds": 1.38,
+            "pick": "1",
+            "prob": 0.665,
+            "time": "19/12 15h25"
+          }
+        ],
+        "odds": 1.38,
+        "prob": 0.665,
+        "status": "won",
+        "why": "Leverkusen reste sur 5 victoires de suite en championnat, a gagné 5 de ses 6 matchs à domicile et les 7 derniers duels contre Francfort, privé de Koch. Bournemouth est estimé un peu plus haut (68 %), mais l'écart est inférieur à 2 points et la cote de Leverkusen est plus proche de 1,50. Principal risque : Francfort est invaincu depuis 8 matchs, et la cote de 1,38 n'offre pas de value. Match aujourd'hui à 15h30.",
+        "result_note": "Leverkusen 4-1 Francfort ✓"
+      },
+      "combo": {
+        "odds": 2.8,
+        "prob": 0.274,
+        "legs": [
+          {
+            "match": "Leverkusen - Eintracht Francfort",
+            "competition": "Bundesliga",
+            "num": "145",
+            "time": "19/12 15h25",
+            "pick": "1",
+            "label": "Victoire Leverkusen",
+            "odds": 1.38,
+            "prob": 0.665,
+            "form": "Leverkusen : VVVVV ; Francfort : invaincu depuis 8 matchs",
+            "note": "7 succès de suite contre Francfort, privé de Koch ; Andrich et Terrier absents côté Leverkusen"
+          },
+          {
+            "match": "Augsburg - Paderborn",
+            "competition": "Bundesliga",
+            "num": "144",
+            "time": "19/12 15h25",
+            "pick": "1",
+            "label": "Victoire Augsburg",
+            "odds": 1.48,
+            "prob": 0.605,
+            "form": "Augsburg : DVVVV ; Paderborn : DDVDN",
+            "note": "Paderborn sans victoire à l’extérieur (2 buts marqués en 6 matchs) ; Matsima et Mounié incertains côté Augsburg"
+          },
+          {
+            "match": "Bournemouth - Coventry",
+            "competition": "Premier League",
+            "num": "101",
+            "time": "19/12 15h55",
+            "pick": "1",
+            "label": "Victoire Bournemouth",
+            "odds": 1.37,
+            "prob": 0.68,
+            "form": "Bournemouth : DDNVV ; Coventry : DDVDV",
+            "note": "Coventry sort d’un 0-6, sans Awoniyi, Wright ni Eccles ; Bournemouth muet lors de ses 2 derniers matchs à domicile"
+          }
+        ]
+      },
+      "combo2": {
+        "legs": [
+          {
+            "competition": "Liga",
+            "form": "Séville : NNVVD ; Santander : 1 N et 1 D en championnat",
+            "label": "Victoire FC Séville",
+            "match": "FC Séville - Santander",
+            "note": "Santander privé de 5 joueurs ; Séville a fait tourner ses 11 titulaires en Coupe mardi",
+            "num": "115",
+            "odds": 1.49,
+            "pick": "1",
+            "prob": 0.6,
+            "time": "19/12 13h55"
+          },
+          {
+            "competition": "Liga",
+            "form": "La Corogne : VNVVD ; Real : VVVNV",
+            "label": "Victoire Real Madrid",
+            "match": "La Corogne - Real Madrid",
+            "note": "10 succès de suite du Real dans ce duel ; La Corogne battue 2 fois en 8 matchs à domicile",
+            "num": "123",
+            "odds": 1.18,
+            "pick": "2",
+            "prob": 0.76,
+            "time": "20/12 20h55"
+          },
+          {
+            "competition": "Premier League",
+            "form": "Brighton : NVNDN ; Ipswich : DDDND",
+            "label": "Victoire Brighton",
+            "match": "Brighton Hove - Ipswich",
+            "note": "Ipswich : 9 matchs de championnat sans victoire ; Brighton a joué jeudi à Athènes",
+            "num": "110",
+            "odds": 1.26,
+            "pick": "1",
+            "prob": 0.71,
+            "time": "20/12 14h55"
+          },
+          {
+            "competition": "Premier League",
+            "form": "Arsenal : VNNNN ; Man. United : DVDDD",
+            "label": "Victoire Arsenal",
+            "match": "Arsenal - Man. United",
+            "note": "United 19e et sans victoire à l’extérieur ; Arsenal : 1 victoire sur 5, sans Saka",
+            "num": "113",
+            "odds": 1.32,
+            "pick": "1",
+            "prob": 0.67,
+            "time": "20/12 17h25"
+          }
+        ],
+        "odds": 2.92,
+        "prob": 0.217,
+        "status": "won",
+        "result_note": "Séville 4-0 Santander ✓, Real Madrid 3-0 à La Corogne ✓, Brighton bat Ipswich ✓, Arsenal 3-2 Man United ✓"
+      },
+      "alternatives": [
+        {
+          "odds": 2.82,
+          "prob": 0.271,
+          "legs": [
+            {
+              "match": "Leverkusen - Eintracht Francfort",
+              "competition": "Bundesliga",
+              "num": "145",
+              "time": "19/12 15h25",
+              "pick": "1",
+              "label": "Victoire Leverkusen",
+              "odds": 1.38,
+              "prob": 0.665,
+              "form": "Leverkusen : VVVVV ; Francfort : invaincu depuis 8 matchs",
+              "note": "7 succès de suite contre Francfort, privé de Koch ; Andrich et Terrier absents côté Leverkusen"
+            },
+            {
+              "match": "FC Séville - Santander",
+              "competition": "Liga",
+              "num": "115",
+              "time": "19/12 13h55",
+              "pick": "1",
+              "label": "Victoire FC Séville",
+              "odds": 1.49,
+              "prob": 0.6,
+              "form": "Séville : NNVVD ; Santander : 1 N et 1 D en championnat",
+              "note": "Santander privé de 5 joueurs ; Séville a fait tourner ses 11 titulaires en Coupe mardi"
+            },
+            {
+              "match": "Bournemouth - Coventry",
+              "competition": "Premier League",
+              "num": "101",
+              "time": "19/12 15h55",
+              "pick": "1",
+              "label": "Victoire Bournemouth",
+              "odds": 1.37,
+              "prob": 0.68,
+              "form": "Bournemouth : DDNVV ; Coventry : DDVDV",
+              "note": "Coventry sort d’un 0-6, sans Awoniyi, Wright ni Eccles ; Bournemouth muet lors de ses 2 derniers matchs à domicile"
+            }
+          ]
+        },
+        {
+          "odds": 2.78,
+          "prob": 0.258,
+          "legs": [
+            {
+              "match": "Augsburg - Paderborn",
+              "competition": "Bundesliga",
+              "num": "144",
+              "time": "19/12 15h25",
+              "pick": "1",
+              "label": "Victoire Augsburg",
+              "odds": 1.48,
+              "prob": 0.605,
+              "form": "Augsburg : DVVVV ; Paderborn : DDVDN",
+              "note": "Paderborn sans victoire à l’extérieur (2 buts marqués en 6 matchs) ; Matsima et Mounié incertains côté Augsburg"
+            },
+            {
+              "match": "FC Séville - Santander",
+              "competition": "Liga",
+              "num": "115",
+              "time": "19/12 13h55",
+              "pick": "1",
+              "label": "Victoire FC Séville",
+              "odds": 1.49,
+              "prob": 0.6,
+              "form": "Séville : NNVVD ; Santander : 1 N et 1 D en championnat",
+              "note": "Santander privé de 5 joueurs ; Séville a fait tourner ses 11 titulaires en Coupe mardi"
+            },
+            {
+              "match": "Brighton Hove - Ipswich",
+              "competition": "Premier League",
+              "num": "110",
+              "time": "20/12 14h55",
+              "pick": "1",
+              "label": "Victoire Brighton",
+              "odds": 1.26,
+              "prob": 0.71,
+              "form": "Brighton : NVNDN ; Ipswich : DDDND",
+              "note": "Ipswich : 9 matchs de championnat sans victoire ; Brighton a joué jeudi à Athènes"
+            }
+          ]
+        }
+      ],
+      "notes": "Combiné n°1 : la combinaison à la probabilité estimée la plus haute (environ 27 %), trois matchs joués cet après-midi ; il perd donc près de trois fois sur quatre. Combiné n°2 : aucun match en commun, mais quatre sélections étalées jusqu'à dimanche soir et une probabilité plus basse (environ 22 %) ; à valider avant 13h55 aujourd'hui (Séville). Le pari du jour Leverkusen figure aussi dans le n°1, et les alternatives partagent des matchs avec les deux combinés. Cotes FDJ relevées ce matin, sauf Liga (hors Barcelone et Osasuna) et Ligue 1, relevées le 18/12 à 14h50, et Bochum : à vérifier au guichet. Certains petits championnats n'ont pas pu être relevés.",
+      "odds_updated_at": "2026-12-19T14:50:09+01:00",
+      "result_note": "Leverkusen 4-1 Francfort ✓, Augsburg 3-2 Paderborn ✓, Bournemouth 1-1 Coventry ✗"
+    },
+    {
+      "date": "2026-12-18",
+      "generated_at": "2026-12-18T11:00:44+01:00",
+      "status": "lost",
+      "pari": {
+        "legs": [
+          {
+            "competition": "Premier League",
+            "form": "Bournemouth : DDNVV ; Coventry : DDVDV",
+            "label": "Victoire Bournemouth",
+            "match": "Bournemouth - Coventry",
+            "note": "Coventry : 6 défaites en 7 déplacements ; Bournemouth muet lors de ses 2 derniers matchs à domicile",
+            "num": "101",
+            "odds": 1.35,
+            "pick": "1",
+            "prob": 0.68,
+            "time": "19/12 15h55"
+          }
+        ],
+        "odds": 1.35,
+        "prob": 0.68,
+        "status": "lost",
+        "why": "Coventry a perdu 6 de ses 7 déplacements en championnat, a encaissé 33 buts en 15 matchs et sort d'un 0-6 contre Aston Villa. C'est le candidat le plus probable parmi les matchs analysés (68 %), mais la cote de 1,35 n'offre pas de value. Principal risque : Bournemouth n'a pas marqué lors de ses 2 derniers matchs de championnat à domicile. Match samedi à 16h.",
+        "result_note": "Bournemouth 1-1 Coventry ✗"
+      },
+      "combo": {
+        "odds": 2.81,
+        "prob": 0.237,
+        "legs": [
+          {
+            "match": "Lecce - Inter Milan",
+            "competition": "Serie A",
+            "num": "128",
+            "time": "18/12 20h40",
+            "pick": "2",
+            "label": "Victoire Inter Milan",
+            "odds": 1.25,
+            "prob": 0.73,
+            "form": "Lecce : DVDDN ; Inter : 2 nuls récents (3-3, 4-4)",
+            "note": "Lecce : 6 défaites en 7 matchs à domicile ; Çalhanoğlu et Zielinski absents côté Inter"
+          },
+          {
+            "match": "Leverkusen - Eintracht Francfort",
+            "competition": "Bundesliga",
+            "num": "145",
+            "time": "19/12 15h25",
+            "pick": "1",
+            "label": "Victoire Leverkusen",
+            "odds": 1.4,
+            "prob": 0.65,
+            "form": "Leverkusen : VVVVV ; Francfort : NVNVN",
+            "note": "5 victoires de suite en championnat pour Leverkusen, mais Francfort invaincu depuis 8 matchs"
+          },
+          {
+            "match": "Bournemouth - Coventry",
+            "competition": "Premier League",
+            "num": "101",
+            "time": "19/12 15h55",
+            "pick": "1",
+            "label": "Victoire Bournemouth",
+            "odds": 1.35,
+            "prob": 0.68,
+            "form": "Bournemouth : DDNVV ; Coventry : DDVDV",
+            "note": "Coventry : 6 défaites en 7 déplacements ; Bournemouth muet lors de ses 2 derniers matchs à domicile"
+          },
+          {
+            "match": "Man. City - Hull City",
+            "competition": "Premier League",
+            "num": "107",
+            "time": "19/12 15h55",
+            "pick": "1",
+            "label": "Victoire Manchester City",
+            "odds": 1.19,
+            "prob": 0.735,
+            "form": "City : NNVNN ; Hull : VVNVV",
+            "note": "City : 4 nuls sur 5 ; Hull 6e et invaincu sur 5 matchs, mais privé de McBurnie (7 buts)"
+          }
+        ]
+      },
+      "combo2": null,
+      "alternatives": [
+        {
+          "odds": 2.77,
+          "prob": 0.232,
+          "legs": [
+            {
+              "match": "Lecce - Inter Milan",
+              "competition": "Serie A",
+              "num": "128",
+              "time": "18/12 20h40",
+              "pick": "2",
+              "label": "Victoire Inter Milan",
+              "odds": 1.25,
+              "prob": 0.73,
+              "form": "Lecce : DVDDN ; Inter : 2 nuls récents (3-3, 4-4)",
+              "note": "Lecce : 6 défaites en 7 matchs à domicile ; Çalhanoğlu et Zielinski absents côté Inter"
+            },
+            {
+              "match": "Bayern Munich - Werder Brême",
+              "competition": "Bundesliga",
+              "num": "141",
+              "time": "18/12 20h25",
+              "pick": "1",
+              "label": "Victoire Bayern Munich",
+              "odds": 1.31,
+              "prob": 0.71,
+              "form": "Bayern : DDVVN ; Brême : DDNVD",
+              "note": "Bayern sans Kane, Musiala, Neuer, Laimer ni Kimmich (suspendu) ; Brême aussi très diminué"
+            },
+            {
+              "match": "FC Séville - Santander",
+              "competition": "Liga",
+              "num": "115",
+              "time": "19/12 13h55",
+              "pick": "1",
+              "label": "Victoire FC Séville",
+              "odds": 1.42,
+              "prob": 0.61,
+              "form": "Séville : NNVVD ; Santander : ND?DV",
+              "note": "Séville invaincu depuis 4 matchs ; Santander a 5 blessés"
+            },
+            {
+              "match": "Man. City - Hull City",
+              "competition": "Premier League",
+              "num": "107",
+              "time": "19/12 15h55",
+              "pick": "1",
+              "label": "Victoire Manchester City",
+              "odds": 1.19,
+              "prob": 0.735,
+              "form": "City : NNVNN ; Hull : VVNVV",
+              "note": "City : 4 nuls sur 5 ; Hull 6e et invaincu sur 5 matchs, mais privé de McBurnie (7 buts)"
+            }
+          ]
+        },
+        {
+          "odds": 2.95,
+          "prob": 0.231,
+          "legs": [
+            {
+              "match": "Bayern Munich - Werder Brême",
+              "competition": "Bundesliga",
+              "num": "141",
+              "time": "18/12 20h25",
+              "pick": "1",
+              "label": "Victoire Bayern Munich",
+              "odds": 1.31,
+              "prob": 0.71,
+              "form": "Bayern : DDVVN ; Brême : DDNVD",
+              "note": "Bayern sans Kane, Musiala, Neuer, Laimer ni Kimmich (suspendu) ; Brême aussi très diminué"
+            },
+            {
+              "match": "Leverkusen - Eintracht Francfort",
+              "competition": "Bundesliga",
+              "num": "145",
+              "time": "19/12 15h25",
+              "pick": "1",
+              "label": "Victoire Leverkusen",
+              "odds": 1.4,
+              "prob": 0.65,
+              "form": "Leverkusen : VVVVV ; Francfort : NVNVN",
+              "note": "5 victoires de suite en championnat pour Leverkusen, mais Francfort invaincu depuis 8 matchs"
+            },
+            {
+              "match": "Bournemouth - Coventry",
+              "competition": "Premier League",
+              "num": "101",
+              "time": "19/12 15h55",
+              "pick": "1",
+              "label": "Victoire Bournemouth",
+              "odds": 1.35,
+              "prob": 0.68,
+              "form": "Bournemouth : DDNVV ; Coventry : DDVDV",
+              "note": "Coventry : 6 défaites en 7 déplacements ; Bournemouth muet lors de ses 2 derniers matchs à domicile"
+            },
+            {
+              "match": "Man. City - Hull City",
+              "competition": "Premier League",
+              "num": "107",
+              "time": "19/12 15h55",
+              "pick": "1",
+              "label": "Victoire Manchester City",
+              "odds": 1.19,
+              "prob": 0.735,
+              "form": "City : NNVNN ; Hull : VVNVV",
+              "note": "City : 4 nuls sur 5 ; Hull 6e et invaincu sur 5 matchs, mais privé de McBurnie (7 buts)"
+            }
+          ]
+        }
+      ],
+      "notes": "Combiné n°1 : la combinaison à la probabilité estimée la plus haute, soit environ 24 % : il perd donc environ trois fois sur quatre, et sa cote est inférieure à la cote juste. Pas de combiné n°2 : seules 6 sélections des compétitions majeures atteignent 60 % avant dimanche matin, et les 2 restantes ne donnent pas une cote de 2,75. Les alternatives partagent des matchs avec le n°1 : ne les jouez pas ensemble sur un même ticket. Risques principaux : Manchester City (4 nuls sur 5) et le pari du jour Bournemouth, présent aussi dans le combiné. Cotes FDJ relevées ce matin, sauf la Liga (17/12 au matin) et une partie de la Coupe de France (17/12 au soir) : à vérifier au guichet.",
+      "result_note": "Inter 5-1 à Lecce ✓, Leverkusen 4-1 Francfort ✓, Bournemouth 1-1 Coventry ✗, Man City 2-1 Hull ✓"
+    },
+    {
+      "date": "2026-12-17",
+      "generated_at": "2026-12-17T11:08:12+01:00",
+      "status": "void",
+      "pari": {
+        "legs": [
+          {
+            "competition": "Conference League",
+            "form": "Jablonec : DVNND sur 5 matchs (1,0 but marqué / 1,2 encaissé), 2 victoires sur 7 en championnat, 0-2 à Trabzonspor en C4 ; Iberia : DVDND (0,6 / 1,2), 0-1 contre l'Étoile Rouge",
+            "label": "Victoire Jablonec",
+            "match": "FK Jablonec - Iberia 1999",
+            "note": "23e de la phase de ligue ; Iberia, juste derrière, doit gagner",
+            "num": "25",
+            "odds": 1.37,
+            "pick": "1",
+            "prob": 0.62,
+            "time": "17/12 20h55"
+          }
+        ],
+        "odds": 1.37,
+        "prob": 0.62,
+        "status": "won",
+        "why": "Jablonec reçoit à 20h55 un Iberia 1999 qui ne marque que 0,6 but par match sur ses 5 derniers et a perdu 0-1 à domicile contre l'Étoile Rouge ; implicite FDJ 65,1 %, estimée à 62 % (Ratingbet : ~68 %). Ajax-Getafe (65 %), un peu plus probable, n'est pas repris car c'est déjà le pari du jour du 16/12, en attente ce soir. Principal risque : Jablonec irrégulier (2 victoires sur 7 en championnat) et un nul qui peut l'arranger. Cotes du relevé FDJ du 16/12 à 18h49 : vérifie la cote au guichet.",
+        "result_note": "Jablonec 1-0 Iberia 1999 ✓"
+      },
+      "combo": null,
+      "combo2": null,
+      "alternatives": [],
+      "notes": "Pas de combiné du jour : d'ici 48 h, seuls les matchs de la 6e journée de Conference League (17/12, 20h55) relèvent des compétitions majeures, et les 6 sélections à au moins 60 % (cotes 1,13 à 1,37) plafonnent à une cote totale de 2,64 à 4 sélections, sous le minimum de 2,75. Les matchs de Premier League, Liga, Serie A, Bundesliga et Ligue 1 du week-end n'apparaissent pas encore dans le relevé FDJ. La page Parions Sport n'étant pas accessible ce matin, les cotes viennent du relevé du 16/12 à 18h49 : elles ont pu bouger. Attention : dernière journée de phase de ligue, plusieurs équipes jouent à quitte ou double.",
+      "odds_updated_at": "2026-12-17T18:49:41+01:00",
+      "result_note": "Pas de combiné ce jour-là"
+    },
+    {
+      "date": "2026-12-16",
+      "generated_at": "2026-12-16T11:03:54+01:00",
+      "status": "void",
+      "pari": {
+        "legs": [
+          {
+            "competition": "Conference League",
+            "form": "Ajax : VDVVN (2-1 Cambuur, 0-2 St-Trond, 4-0 Utrecht, 5-2 Den Bosch, 1-1 Feyenoord) ; Getafe : DVDDN (0-2 R. Sociedad, 4-1 Escaldes, 0-3 Valence, 0-1 Real Ávila, 0-0 Espanyol)",
+            "label": "Victoire Ajax",
+            "match": "Ajax - Getafe",
+            "note": "Ajax privé de 8 joueurs (Blind, Berghuis, ter Stegen…) ; Getafe 1 seul match avec but sur ses 9 derniers",
+            "num": "528",
+            "odds": 1.36,
+            "pick": "1",
+            "prob": 0.65,
+            "time": "17/12 20h55"
+          }
+        ],
+        "odds": 1.36,
+        "prob": 0.65,
+        "status": "lost",
+        "why": "Ajax (10e, 9 pts) reçoit un Getafe (25e) qui n'a marqué que dans 1 de ses 9 derniers matchs officiels et reste sur 3 défaites en 5 matchs ; Ajax a inscrit 16 buts sur ses 6 derniers matchs et peut viser le top 8. Principal risque : 8 absents à l'Ajax et un Getafe obligé de gagner, très difficile à manœuvrer sous Bordalás. Cotes FDJ relevées le 15/12 à 18h49 (page FDJ inaccessible ce matin) : vérifie la cote au guichet.",
+        "result_note": "Ajax 1-2 Getafe ✗"
+      },
+      "combo": null,
+      "combo2": null,
+      "alternatives": [],
+      "notes": "Pas de combiné du jour : d'ici 48 h, seuls les matchs de la 6e journée de Conference League (17/12) relèvent des compétitions majeures, et les 6 sélections à au moins 60 % de probabilité (cotes 1,13 à 1,37) ne permettent pas d'atteindre une cote totale de 2,75 même à 4 sélections (maximum 2,64). Aucun match de Premier League, Liga, Serie A, Bundesliga ou Ligue 1 avant le 18/12. Cotes FDJ issues du relevé du 15/12 à 18h49, la page Parions Sport n'étant pas accessible ce matin : elles ont pu bouger.",
+      "odds_updated_at": "2026-12-16T18:49:20+01:00",
+      "result_note": "Pas de combiné ce jour-là"
+    },
+    {
+      "date": "2026-12-15",
+      "generated_at": "2026-12-15T10:09:23+00:00",
+      "status": "void",
+      "pari": {
+        "legs": [
+          {
+            "competition": "Copa del Rey",
+            "form": "Castellón : V 4-1 à Córdoba (13/12), V 2-0 c. Almería ; Albacete : N 3-3 c. Almería (11/12)",
+            "label": "Victoire Castellón",
+            "match": "Castellon - Albacete",
+            "note": "Castellón leader de Segunda (43 pts, 6 buts encaissés en 18 j.) ; rotation de Coupe possible",
+            "num": "847",
+            "odds": 1.44,
+            "pick": "1",
+            "prob": 0.63,
+            "time": "16/12 18h55"
+          }
+        ],
+        "odds": 1.44,
+        "prob": 0.63,
+        "status": "won",
+        "why": "Castellón, leader de Segunda (43 pts, 34 buts marqués, 6 encaissés en 18 journées) et vainqueur 4-1 à Córdoba samedi, reçoit un Albacete en difficulté au classement ; 7 clean sheets sur ses 8 derniers matchs à domicile. Aucune sélection du jour (mardi) ne résiste à l'analyse : Séville et Bologne alignent des équipes remaniées. Principal risque : rotation de Coupe et pari 1N2 réglé à 90 minutes (prolongation non comptée).",
+        "result_note": "Castellón 3-1 Albacete ✓"
+      },
+      "combo": null,
+      "combo2": null,
+      "alternatives": [],
+      "notes": "Pas de combiné conseillé : aucun match des 8 compétitions majeures ne se joue avant jeudi (Liga, Serie A, Premier League, Bundesliga et Ligue 1 font place aux coupes nationales mardi et mercredi). Les matchs de Conference League du jeudi 17/12 (20h55) sont listés mais sortent de la fenêtre de 48 heures. Les autres candidats au pari du jour (Séville, Bologne) sont fragilisés par la rotation de Coupe ; attention, en Coupe le 1N2 se règle à 90 minutes.",
+      "odds_updated_at": "2026-12-15T18:49:18+01:00",
+      "result_note": "Aucun combiné proposé ce jour"
+    },
+    {
+      "date": "2026-12-14",
+      "generated_at": "2026-12-14T10:57:51+01:00",
+      "status": "void",
+      "pari": {
+        "legs": [
+          {
+            "competition": "Serie A",
+            "form": "Juventus : V-N-V-D-V en Serie A (4-0 Udinese, 3-0 subi à Côme) ; Monza : D-D-V-D-V, 5 défaites de suite à l'extérieur",
+            "label": "Victoire Juventus",
+            "match": "Juventus Turin - Monza",
+            "note": "Juve sans Locatelli, K. Thuram, Kolo Muani (suspendu) ; Yildiz incertain",
+            "num": "167",
+            "odds": 1.34,
+            "pick": "1",
+            "prob": 0.7,
+            "time": "14/12 20h40"
+          }
+        ],
+        "odds": 1.34,
+        "prob": 0.7,
+        "status": "lost",
+        "why": "La Juventus reçoit un Monza qui a perdu ses 5 derniers déplacements (1 seul point pris à l'extérieur) et qu'elle a battu 4 fois de suite 2-0. Aucune sélection n'entrait dans la fourchette 1,35-1,65 ce lundi : pari élargi à 1,34 (≈ 70 % estimé). Principal risque : Juve privée de Locatelli, K. Thuram et Kolo Muani, et Varela (12 buts) en forme côté Monza. Cote relevée le 13/12 à 14h50, à revérifier au guichet.",
+        "result_note": "Juventus 1-2 Monza ✗"
+      },
+      "combo": null,
+      "combo2": null,
+      "alternatives": [],
+      "notes": "Pas de combiné aujourd'hui : seuls 4 matchs des compétitions majeures se jouent ce lundi (et aucun avant jeudi) et une seule sélection (Juventus, 1,34) dépasse 60 % de probabilité, ce qui ne permet aucune combinaison à cote ≈ 3. La page FDJ point de vente n'était pas accessible ce matin : cotes et N° relevés le 13/12 à 14h50, à revérifier au guichet. Aucun value bet repéré à la FDJ.",
+      "odds_updated_at": "2026-12-14T14:49:48+01:00",
+      "result_note": "Pas de combiné ce jour-là"
+    },
+    {
+      "date": "2026-12-13",
+      "generated_at": "2026-12-13T11:04:17+01:00",
+      "status": "void",
+      "pari": {
+        "legs": [
+          {
+            "competition": "Premier League",
+            "form": "Arsenal : D-N-N-N-N (2-4 Real Madrid C1, 1-1 Tottenham, 1-1 Brentford, 2-2 Man City, 1-1 Dortmund) ; Bournemouth : D-D-N-V (2-3 Plzeň, 0-2 Hull, 0-0 Brighton, 2-1 Fulham)",
+            "label": "Victoire Arsenal",
+            "match": "Arsenal - Bournemouth",
+            "note": "Arsenal sans victoire depuis 6 matchs mais 16 pts/18 à domicile ; Saka absent",
+            "num": "134",
+            "odds": 1.51,
+            "pick": "1",
+            "prob": 0.57,
+            "time": "13/12 14h55"
+          }
+        ],
+        "odds": 1.51,
+        "prob": 0.57,
+        "status": "won",
+        "why": "Arsenal, leader de Premier League (31 pts), a pris 16 points sur 18 à l'Emirates et reçoit un Bournemouth qui reste sur 3 matchs sans victoire et a joué jeudi en Europa League (2-3 à Plzeň). Principal risque : Arsenal n'a plus gagné depuis 6 matchs (4 nuls en PL), Saka est absent et Bournemouth a gagné 3 des 4 dernières confrontations. Cote relevée le 12/12 à 14h50, à revérifier.",
+        "result_note": "Arsenal 4-1 Bournemouth ✓"
+      },
+      "combo": null,
+      "combo2": null,
+      "alternatives": [],
+      "notes": "Pas de combiné conseillé aujourd'hui : la seule combinaison à cote ≈ 3 avec les compétitions majeures (Inter, Juventus, Atlético, Real Sociedad : 2,92) reposait sur l'Atlético, privé de 4 attaquants et sur 2 défaites, et sur une Real Sociedad sur 4 défaites de suite. Sans elles, Inter × Juventus (1,57) est trop court pour un combiné. La page FDJ n'était pas accessible ce matin : les cotes sont celles relevées le 12/12 à 14h50, à revérifier au guichet.",
+      "odds_updated_at": "2026-12-13T14:50:08+01:00",
+      "result_note": "Pas de combiné conseillé"
+    },
+    {
+      "date": "2026-12-12",
+      "generated_at": "2026-12-12T11:03:34+01:00",
+      "status": "lost",
+      "pari": {
+        "legs": [
+          {
+            "competition": "Ligue 1",
+            "form": "PSG : V-V-V-N-V (10 victoires de suite en L1, 1-1 à Aston Villa en C1) ; Paris FC : V-V-V-D-N (0-1 à Brest, 0-0 vs Le Mans)",
+            "label": "Victoire Paris SG",
+            "match": "Paris SG - Paris FC",
+            "note": "Paris FC muet sur ses 2 derniers matchs ; PSG a joué la C1 mardi",
+            "num": "103",
+            "odds": 1.35,
+            "pick": "1",
+            "prob": 0.66,
+            "time": "12/12 17h10"
+          }
+        ],
+        "odds": 1.35,
+        "prob": 0.66,
+        "status": "won",
+        "why": "Le PSG, leader (32 pts, 10 victoires de suite en Ligue 1), reçoit un Paris FC 3e mais muet lors de ses 2 derniers matchs et irrégulier à l'extérieur (2V-1N-3D). Cote FDJ 1,35 (≈ 67 % implicite), estimation 66 %. Principal risque : le Paris FC a battu le PSG 2 fois sur les 3 derbys de 2025-26 et le PSG sort d'un match de C1 mardi. Aucun pari n'est sûr.",
+        "result_note": "PSG 2-0 Paris FC ✓"
+      },
+      "combo": {
+        "odds": 2.91,
+        "prob": 0.169,
+        "legs": [
+          {
+            "match": "Paris SG - Paris FC",
+            "competition": "Ligue 1",
+            "num": "103",
+            "time": "12/12 17h10",
+            "pick": "1",
+            "label": "Victoire Paris SG",
+            "odds": 1.35,
+            "prob": 0.66,
+            "form": "PSG : V-V-V-N-V (10 victoires de suite en L1, 1-1 à Aston Villa en C1) ; Paris FC : V-V-V-D-N (0-1 à Brest, 0-0 vs Le Mans)",
+            "note": "Paris FC muet sur ses 2 derniers matchs ; PSG a joué la C1 mardi"
+          },
+          {
+            "match": "Dortmund - Augsbourg",
+            "competition": "Bundesliga",
+            "num": "172",
+            "time": "12/12 15h25",
+            "pick": "1",
+            "label": "Victoire Dortmund",
+            "odds": 1.38,
+            "prob": 0.59,
+            "form": "Dortmund : D-L-L-W-W (dont 2-1 vs Inter en C1) ; Augsbourg : 4 victoires de suite",
+            "note": "Dortmund : nombreuses absences (Kobel, Can, Sabitzer, Anton, Beier…)"
+          },
+          {
+            "match": "Stuttgart - Union Berlin",
+            "competition": "Bundesliga",
+            "num": "174",
+            "time": "12/12 15h25",
+            "pick": "1",
+            "label": "Victoire Stuttgart",
+            "odds": 1.26,
+            "prob": 0.64,
+            "form": "Stuttgart : D-D-V-N-D (défaites à Elversberg et vs Lille) ; Union : 5 défaites de suite",
+            "note": "Union : 6 absents ; Stuttgart a encaissé dans 11 de ses 12 derniers matchs à domicile"
+          },
+          {
+            "match": "Atlético Madrid - Valence",
+            "competition": "Liga",
+            "num": "125",
+            "time": "13/12 13h55",
+            "pick": "1",
+            "label": "Victoire Atlético Madrid",
+            "odds": 1.24,
+            "prob": 0.68,
+            "form": "Atlético : 3e, 34 pts (11V-1N-4D) ; Valence : 15e, 16 pts, invaincu en 4 matchs de Liga",
+            "note": "Atlético sans Lookman, Sørloth, Romero ; Coupe du Roi 3 jours après (rotation)"
+          }
+        ]
+      },
+      "combo2": null,
+      "alternatives": [],
+      "notes": "Page FDJ point de vente inaccessible ce matin : cotes et N° relevés le 11/12 à 18h49, à vérifier au point de vente. Une seule combinaison respecte les règles après exclusion du Betis (8 absents) : PSG, Dortmund, Stuttgart, Atlético (cote 2,91, ≈ 17 %) ; Dortmund (nombreux absents) et Stuttgart (2 défaites de suite) en sont les maillons faibles. Pas de combiné n°2 : il ne reste pas assez de favoris des compétitions majeures hors des matchs du n°1.",
+      "odds_updated_at": "2026-12-12T14:50:35+01:00",
+      "result_note": "PSG 2-0 Paris FC ✓, Dortmund 4-2 Augsbourg ✓, Stuttgart 2-1 Union Berlin ✓, Atlético 2-2 Valence ✗"
+    },
+    {
+      "date": "2026-12-11",
+      "generated_at": "2026-12-11T11:03:08+01:00",
+      "status": "lost",
+      "pari": {
+        "legs": [
+          {
+            "competition": "Ligue 1",
+            "form": "PSG : 10 V de suite en L1, 1-1 à Aston Villa (C1) ; Paris FC : D 0-1 Brest, N 0-0 Le Mans",
+            "label": "Victoire Paris SG",
+            "match": "Paris SG - Paris FC",
+            "note": "PSG sans Kvaratskhelia, Doué (blessés) ; Paris FC 3e mais muet sur ses 2 derniers matchs",
+            "num": "103",
+            "odds": 1.35,
+            "pick": "1",
+            "prob": 0.66,
+            "time": "12/12 17h10"
+          }
+        ],
+        "odds": 1.35,
+        "prob": 0.66,
+        "status": "won",
+        "why": "Le PSG, leader avec 10 victoires de suite en Ligue 1, reçoit un Paris FC muet lors de ses deux derniers matchs (0-1 à Brest, 0-0 contre Le Mans) ; les autres bookmakers le cotent 1,38 à 1,45. Principal risque : absences de Kvaratskhelia et Doué, fatigue après Aston Villa (C1) et un Paris FC 3e qui a battu le PSG 2 fois sur 3 la saison dernière. Aucun match du jour même n'entrait dans la fourchette de cote ; cote FDJ relevée le 10/12, à vérifier au point de vente.",
+        "result_note": "PSG 2-0 Paris FC ✓"
+      },
+      "combo": {
+        "odds": 3.05,
+        "prob": 0.175,
+        "legs": [
+          {
+            "match": "Paris SG - Paris FC",
+            "competition": "Ligue 1",
+            "num": "103",
+            "time": "12/12 17h10",
+            "pick": "1",
+            "label": "Victoire Paris SG",
+            "odds": 1.35,
+            "prob": 0.66,
+            "form": "PSG : 10 V de suite en L1, 1-1 à Aston Villa (C1) ; Paris FC : D 0-1 Brest, N 0-0 Le Mans",
+            "note": "PSG sans Kvaratskhelia, Doué (blessés) ; Paris FC 3e mais muet sur ses 2 derniers matchs"
+          },
+          {
+            "match": "Dortmund - Augsbourg",
+            "competition": "Bundesliga",
+            "num": "172",
+            "time": "12/12 15h25",
+            "pick": "1",
+            "label": "Victoire Dortmund",
+            "odds": 1.38,
+            "prob": 0.61,
+            "form": "BVB (L1) : V-N-V-V-D-V, 1-0 Schalke, 2-1 Inter (C1) ; Augsbourg : 4 V de suite dont 2-0 Cologne",
+            "note": "BVB sans Kobel ni Emre Can ; Augsbourg en série de 4 victoires"
+          },
+          {
+            "match": "Stuttgart - Union Berlin",
+            "competition": "Bundesliga",
+            "num": "174",
+            "time": "12/12 15h25",
+            "pick": "1",
+            "label": "Victoire Stuttgart",
+            "odds": 1.26,
+            "prob": 0.65,
+            "form": "Stuttgart : 4-2 Leverkusen, 1-0 Brême, 0-0 Schalke, 2-2 Francfort, 2-5 Elversberg ; Union : 1-1, 0-2, 1-5, 1-2, 1-2",
+            "note": "Stuttgart sans Chabot, 2 défaites de suite en C1 ; Union 8 matchs sans victoire, 6 absents"
+          },
+          {
+            "match": "Betis Séville - Racing Santander",
+            "competition": "Liga",
+            "num": "124",
+            "time": "12/12 20h55",
+            "pick": "1",
+            "label": "Victoire Betis",
+            "odds": 1.3,
+            "prob": 0.67,
+            "form": "Betis : V-D-V-V-N (0-0 Côme jeudi) ; Racing : V-V-V-D-D (1-2 La Corogne)",
+            "note": "Betis 4e (30 pts) vs Racing 10e (20 pts, 33 buts encaissés)"
+          }
+        ]
+      },
+      "combo2": null,
+      "alternatives": [],
+      "odds_updated_at": "2026-12-11T18:49:20+01:00",
+      "notes": "Page FDJ point de vente inaccessible aujourd'hui : les cotes et N° sont ceux relevés le 10/12 à 14h49, à vérifier au point de vente. Une seule combinaison respecte les règles (4 favoris, 12/12) : sa probabilité estimée reste faible (≈ 17 %). Aucun combiné n°2 possible sans match commun. Principal risque : fatigue européenne de Dortmund, Stuttgart et du Betis.",
+      "result_note": "PSG 2-0 Paris FC ✓, Dortmund 4-2 Augsbourg ✓, Stuttgart 2-1 Union Berlin ✓, Betis 1-1 Racing Santander ✗"
+    },
+    {
+      "date": "2026-12-10",
+      "generated_at": "2026-12-10T11:10:19+01:00",
+      "status": "won",
+      "pari": {
+        "legs": [
+          {
+            "competition": "Europa League",
+            "form": "Ararat : N-V-D-V-D (0-0 Pyunik, 4-0, 0-2 Salzbourg) ; NEC : V-D-V-D-V (3-0 Sparta)",
+            "label": "Victoire NEC Nimègue",
+            "match": "Ararat Armenia - NEC Nimègue",
+            "note": "Ararat dernier d'EL (0 pt, 4-16) ; NEC 8e (10 pts) doit gagner pour le top 8",
+            "num": "62",
+            "odds": 1.39,
+            "pick": "2",
+            "prob": 0.674,
+            "time": "10/12 18h40"
+          }
+        ],
+        "odds": 1.39,
+        "prob": 0.674,
+        "status": "won",
+        "why": "NEC (8e d'EL, 10 pts) a besoin de gagner chez la lanterne rouge Ararat (0 pt, 16 buts encaissés en 5 matchs). bet365 et Betcity cotent NEC entre 1,41 et 1,45, ce qui va dans le même sens que la FDJ. Principal risque : NEC est irrégulier (2 défaites sur ses 5 derniers matchs).",
+        "result_note": "Ararat Armenia 2-3 NEC Nimègue ✓"
+      },
+      "combo": {
+        "odds": 2.93,
+        "prob": 0.231,
+        "legs": [
+          {
+            "match": "Ararat Armenia - NEC Nimègue",
+            "competition": "Europa League",
+            "num": "62",
+            "time": "10/12 18h40",
+            "pick": "2",
+            "label": "Victoire NEC Nimègue",
+            "odds": 1.39,
+            "prob": 0.674,
+            "form": "Ararat : N-V-D-V-D (0-0 Pyunik, 4-0, 0-2 Salzbourg) ; NEC : V-D-V-D-V (3-0 Sparta)",
+            "note": "Ararat dernier d'EL (0 pt, 4-16) ; NEC 8e (10 pts) doit gagner pour le top 8"
+          },
+          {
+            "match": "Lincoln FC - Midtjylland",
+            "competition": "Conference League",
+            "num": "75",
+            "time": "10/12 18h40",
+            "pick": "2",
+            "label": "Victoire Midtjylland",
+            "odds": 1.21,
+            "prob": 0.739,
+            "form": "Lincoln : D-V-D-D en C4 ; Midtjylland : V-N-V-V-N (9 bp/3 bc)",
+            "note": "Midtjylland 25e (4 pts), match vital pour les barrages"
+          },
+          {
+            "match": "AZ Alkmaar - Sturm Graz",
+            "competition": "Europa League",
+            "num": "64",
+            "time": "10/12 18h40",
+            "pick": "1",
+            "label": "Victoire AZ Alkmaar",
+            "odds": 1.32,
+            "prob": 0.676,
+            "form": "AZ : D-N-V-V-V (15 bp/9 bc) ; Sturm : V-D-D-D-D (6 bp/10 bc)",
+            "note": "Sturm 0,2 pt/match à l'extérieur ; AZ 10e (9 pts) vise le top 8"
+          },
+          {
+            "match": "Iberia 1999 - Etoile Rouge",
+            "competition": "Conference League",
+            "num": "77",
+            "time": "10/12 18h40",
+            "pick": "2",
+            "label": "Victoire Etoile Rouge",
+            "odds": 1.32,
+            "prob": 0.687,
+            "form": "Iberia : D-N-V-V-N (4 bp/7 bc) ; Etoile Rouge : V-V-V-N-V (10 bp/1 bc)",
+            "note": "Iberia vient de perdre le titre géorgien"
+          }
+        ]
+      },
+      "combo2": {
+        "legs": [
+          {
+            "competition": "Europa League",
+            "form": "Leverkusen : V-D(a.p.)-V-V-V, 15 bp/6 bc ; Besiktas : V-N-V-V-V, 16 bp/6 bc",
+            "label": "Victoire Leverkusen",
+            "match": "Leverkusen - Besiktas",
+            "note": "Leverkusen sans Andrich, déplacement à Brême dimanche ; Besiktas sans Vlahovic, Murillo, Agbadou (selon buli-tipphilfe)",
+            "num": "54",
+            "odds": 1.35,
+            "pick": "1",
+            "prob": 0.634,
+            "time": "10/12 20h55"
+          },
+          {
+            "competition": "Conference League",
+            "form": "Hearts : données contradictoires selon les sources ; Borac : V-N-V-D-V",
+            "label": "Victoire Hearts",
+            "match": "Hearts - Borac Banja Luka",
+            "note": "Hearts 33e (1 pt, 3 défaites européennes d'affilée) ; Borac 26e (3 pts)",
+            "num": "68",
+            "odds": 1.36,
+            "pick": "1",
+            "prob": 0.629,
+            "time": "10/12 20h55"
+          },
+          {
+            "competition": "Europa League",
+            "form": "Beer Sheva : V-N-D-D-D (3 bp/8 bc) ; Juventus : V-V-D-V-V (14 bp/5 bc)",
+            "label": "Victoire Juventus Turin",
+            "match": "Hapoël Beer Sheva - Juventus Turin",
+            "note": "Terrain neutre (Bucarest) ; Juve sans Yildiz, K. Thuram, Locatelli, Cabal",
+            "num": "61",
+            "odds": 1.21,
+            "pick": "2",
+            "prob": 0.727,
+            "time": "10/12 18h40"
+          },
+          {
+            "competition": "Conference League",
+            "form": "Trabzonspor : V-V-V-V-D, 9 victoires de rang en Süper Lig ; Jablonec : V-V-V-D-D",
+            "label": "Victoire Trabzonspor",
+            "match": "Trabzonspor - FK Jablonec",
+            "note": "Trabzonspor sans Djú (5 buts en C4) et 4 autres blessés, déplacement à Fenerbahçe dimanche",
+            "num": "72",
+            "odds": 1.32,
+            "pick": "1",
+            "prob": 0.637,
+            "time": "10/12 18h40"
+          }
+        ],
+        "odds": 2.93,
+        "prob": 0.185,
+        "status": "won",
+        "result_note": "Leverkusen 4-0 Besiktas ✓, Hearts 1-0 Borac ✓, Beer Sheva 1-5 Juventus ✓, Trabzonspor 2-0 Jablonec ✓"
+      },
+      "alternatives": [
+        {
+          "odds": 2.77,
+          "prob": 0.228,
+          "legs": [
+            {
+              "match": "Ararat Armenia - NEC Nimègue",
+              "competition": "Europa League",
+              "num": "62",
+              "time": "10/12 18h40",
+              "pick": "2",
+              "label": "Victoire NEC Nimègue",
+              "odds": 1.39,
+              "prob": 0.674,
+              "form": "Ararat : N-V-D-V-D (0-0 Pyunik, 4-0, 0-2 Salzbourg) ; NEC : V-D-V-D-V (3-0 Sparta)",
+              "note": "Ararat dernier d'EL (0 pt, 4-16) ; NEC 8e (10 pts) doit gagner pour le top 8"
+            },
+            {
+              "match": "Hearts - Borac Banja Luka",
+              "competition": "Conference League",
+              "num": "68",
+              "time": "10/12 20h55",
+              "pick": "1",
+              "label": "Victoire Hearts",
+              "odds": 1.36,
+              "prob": 0.629,
+              "form": "Hearts : données contradictoires selon les sources ; Borac : V-N-V-D-V",
+              "note": "Hearts 33e (1 pt, 3 défaites européennes d'affilée) ; Borac 26e (3 pts)"
+            },
+            {
+              "match": "Hapoël Beer Sheva - Juventus Turin",
+              "competition": "Europa League",
+              "num": "61",
+              "time": "10/12 18h40",
+              "pick": "2",
+              "label": "Victoire Juventus Turin",
+              "odds": 1.21,
+              "prob": 0.727,
+              "form": "Beer Sheva : V-N-D-D-D (3 bp/8 bc) ; Juventus : V-V-D-V-V (14 bp/5 bc)",
+              "note": "Terrain neutre (Bucarest) ; Juve sans Yildiz, K. Thuram, Locatelli, Cabal"
+            },
+            {
+              "match": "Lincoln FC - Midtjylland",
+              "competition": "Conference League",
+              "num": "75",
+              "time": "10/12 18h40",
+              "pick": "2",
+              "label": "Victoire Midtjylland",
+              "odds": 1.21,
+              "prob": 0.739,
+              "form": "Lincoln : D-V-D-D en C4 ; Midtjylland : V-N-V-V-N (9 bp/3 bc)",
+              "note": "Midtjylland 25e (4 pts), match vital pour les barrages"
+            }
+          ]
+        },
+        {
+          "odds": 2.93,
+          "prob": 0.228,
+          "legs": [
+            {
+              "match": "Ararat Armenia - NEC Nimègue",
+              "competition": "Europa League",
+              "num": "62",
+              "time": "10/12 18h40",
+              "pick": "2",
+              "label": "Victoire NEC Nimègue",
+              "odds": 1.39,
+              "prob": 0.674,
+              "form": "Ararat : N-V-D-V-D (0-0 Pyunik, 4-0, 0-2 Salzbourg) ; NEC : V-D-V-D-V (3-0 Sparta)",
+              "note": "Ararat dernier d'EL (0 pt, 4-16) ; NEC 8e (10 pts) doit gagner pour le top 8"
+            },
+            {
+              "match": "Hapoël Beer Sheva - Juventus Turin",
+              "competition": "Europa League",
+              "num": "61",
+              "time": "10/12 18h40",
+              "pick": "2",
+              "label": "Victoire Juventus Turin",
+              "odds": 1.21,
+              "prob": 0.727,
+              "form": "Beer Sheva : V-N-D-D-D (3 bp/8 bc) ; Juventus : V-V-D-V-V (14 bp/5 bc)",
+              "note": "Terrain neutre (Bucarest) ; Juve sans Yildiz, K. Thuram, Locatelli, Cabal"
+            },
+            {
+              "match": "AZ Alkmaar - Sturm Graz",
+              "competition": "Europa League",
+              "num": "64",
+              "time": "10/12 18h40",
+              "pick": "1",
+              "label": "Victoire AZ Alkmaar",
+              "odds": 1.32,
+              "prob": 0.676,
+              "form": "AZ : D-N-V-V-V (15 bp/9 bc) ; Sturm : V-D-D-D-D (6 bp/10 bc)",
+              "note": "Sturm 0,2 pt/match à l'extérieur ; AZ 10e (9 pts) vise le top 8"
+            },
+            {
+              "match": "Iberia 1999 - Etoile Rouge",
+              "competition": "Conference League",
+              "num": "77",
+              "time": "10/12 18h40",
+              "pick": "2",
+              "label": "Victoire Etoile Rouge",
+              "odds": 1.32,
+              "prob": 0.687,
+              "form": "Iberia : D-N-V-V-N (4 bp/7 bc) ; Etoile Rouge : V-V-V-N-V (10 bp/1 bc)",
+              "note": "Iberia vient de perdre le titre géorgien"
+            }
+          ]
+        }
+      ],
+      "notes": "Les combinés se limitent aux matchs d'Europa League et de Conference League de ce soir, car le reste des grands championnats commence après la fenêtre de 48 h. Le n°1 réunit les 4 sélections à la meilleure probabilité estimée. Le n°2 n'a aucun match en commun avec lui : il est un peu moins probable, à cause de Trabzonspor (5 absents) et de Hearts (forme incertaine). Getafe, Brighton et l'Atalanta sont écartés : crise offensive, adversaire leader, absences.",
+      "odds_updated_at": "2026-12-10T14:49:49+01:00",
+      "result_note": "Ararat 2-3 NEC ✓, Lincoln 0-4 Midtjylland ✓, AZ 1-0 Sturm Graz ✓, Iberia 1999 0-1 Etoile Rouge ✓"
+    },
+    {
+      "date": "2026-12-09",
+      "generated_at": "2026-12-09T10:52:20+01:00",
+      "status": "lost",
+      "pari": {
+        "legs": [
+          {
+            "competition": "Ligue des champions",
+            "form": "Liverpool : V-V-N-V-D (dernier : 0-3 à Chelsea) ; Porto : invaincu sur 5 (V-N-V-V-N)",
+            "label": "Victoire Liverpool",
+            "match": "Liverpool - FC Porto",
+            "note": "Liverpool sans Gakpo, Gravenberch, Ekitike, Leoni ; Porto sans Smalling, V. Sousa",
+            "num": "12",
+            "odds": 1.41,
+            "pick": "1",
+            "prob": 0.62,
+            "time": "09/12 20h55"
+          }
+        ],
+        "odds": 1.41,
+        "prob": 0.62,
+        "status": "lost",
+        "why": "Liverpool a gagné 16 de ses 17 derniers matchs européens à Anfield et Porto n'a jamais gagné en Angleterre (7 V, 3 N en 10 confrontations). Principal risque : Liverpool privé de Gakpo, Gravenberch et Ekitike, sort d'un 0-3 à Chelsea face à un Porto invaincu sur 5.",
+        "result_note": "Liverpool 1-2 Porto ✗"
+      },
+      "combo": {
+        "odds": 2.92,
+        "prob": 0.234,
+        "legs": [
+          {
+            "match": "Liverpool - FC Porto",
+            "competition": "Ligue des champions",
+            "num": "12",
+            "time": "09/12 20h55",
+            "pick": "1",
+            "label": "Victoire Liverpool",
+            "odds": 1.41,
+            "prob": 0.62,
+            "form": "Liverpool : V-V-N-V-D (dernier : 0-3 à Chelsea) ; Porto : invaincu sur 5 (V-N-V-V-N)",
+            "note": "Liverpool sans Gakpo, Gravenberch, Ekitike, Leoni ; Porto sans Smalling, V. Sousa"
+          },
+          {
+            "match": "Leverkusen - Besiktas",
+            "competition": "Europa League",
+            "num": "54",
+            "time": "10/12 20h55",
+            "pick": "1",
+            "label": "Victoire Leverkusen",
+            "odds": 1.42,
+            "prob": 0.63,
+            "form": "Leverkusen : 4 V sur 5 (2-1 à Dortmund, 2-0 à Zagreb, 3-1 Gladbach, 4-5 a.p. Leipzig en Coupe) ; Besiktas : 4 V sur 5 (6-2 Samsunspor, 1-1 Galatasaray)",
+            "note": "Leverkusen sans Andrich ; Vlahovic remplacé par précaution"
+          },
+          {
+            "match": "NK Celje - Olympiakos",
+            "competition": "Europa League",
+            "num": "59",
+            "time": "10/12 18h40",
+            "pick": "2",
+            "label": "Victoire Olympiakos",
+            "odds": 1.46,
+            "prob": 0.6,
+            "form": "Non trouvé (aucune source de forme détaillée accessible)",
+            "note": "Données de forme introuvables : probabilité = probabilité implicite"
+          }
+        ]
+      },
+      "combo2": null,
+      "alternatives": [
+        {
+          "odds": 3.44,
+          "prob": 0.183,
+          "legs": [
+            {
+              "match": "Liverpool - FC Porto",
+              "competition": "Ligue des champions",
+              "num": "12",
+              "time": "09/12 20h55",
+              "pick": "1",
+              "label": "Victoire Liverpool",
+              "odds": 1.41,
+              "prob": 0.62,
+              "form": "Liverpool : V-V-N-V-D (dernier : 0-3 à Chelsea) ; Porto : invaincu sur 5 (V-N-V-V-N)",
+              "note": "Liverpool sans Gakpo, Gravenberch, Ekitike, Leoni ; Porto sans Smalling, V. Sousa"
+            },
+            {
+              "match": "Leverkusen - Besiktas",
+              "competition": "Europa League",
+              "num": "54",
+              "time": "10/12 20h55",
+              "pick": "1",
+              "label": "Victoire Leverkusen",
+              "odds": 1.42,
+              "prob": 0.63,
+              "form": "Leverkusen : 4 V sur 5 (2-1 à Dortmund, 2-0 à Zagreb, 3-1 Gladbach, 4-5 a.p. Leipzig en Coupe) ; Besiktas : 4 V sur 5 (6-2 Samsunspor, 1-1 Galatasaray)",
+              "note": "Leverkusen sans Andrich ; Vlahovic remplacé par précaution"
+            },
+            {
+              "match": "AZ Alkmaar - Sturm Graz",
+              "competition": "Europa League",
+              "num": "64",
+              "time": "10/12 18h40",
+              "pick": "1",
+              "label": "Victoire AZ Alkmaar",
+              "odds": 1.32,
+              "prob": 0.67,
+              "form": "AZ : 1-2 PSV, 1-1 Zwolle, 4-2 au Sparta Prague ; Sturm : 1-0 Austria Vienne, 1-2 WSG Tirol, 1-3 à Hoffenheim",
+              "note": "AZ 10e (9 pts, 11-6) ; Sturm 31e (4 pts, 4-9)"
+            },
+            {
+              "match": "Ararat Armenia - NEC Nimègue",
+              "competition": "Europa League",
+              "num": "62",
+              "time": "10/12 18h40",
+              "pick": "2",
+              "label": "Victoire NEC Nimègue",
+              "odds": 1.3,
+              "prob": 0.7,
+              "form": "Ararat : 5 défaites de rang en EL (0-2 Salzbourg, 2-3 Torreense, 0-4 AZ, 1-3 Jagiellonia) ; NEC : 3-0 au Sparta Rotterdam, 0-1 Twente, 3-1 Rennes",
+              "note": "Ararat dernier (0 pt, 4-16) ; NEC 8e (10 pts)"
+            }
+          ]
+        }
+      ],
+      "notes": "Combiné n°1 : Liverpool (ce soir), Leverkusen et Olympiakos (jeudi), cote 2,92 ; la sélection Olympiakos repose seulement sur la probabilité implicite, faute de données de forme trouvées. Pas de combiné n°2 : une fois Hearts, Brighton, Trabzonspor et Juventus écartés, aucune combinaison sans match commun n'atteint la cote de 2,75. L'alternative à 4 matchs (avec AZ et NEC) est plus risquée.",
+      "result_note": "Liverpool 1-2 Porto ✗, Leverkusen 4-0 Besiktas ✓, Celje 1-1 Olympiakos ✗"
+    },
+    {
+      "alternatives": [],
+      "combo": null,
+      "combo2": null,
+      "date": "2026-12-08",
+      "generated_at": "2026-12-08T16:33:12+00:00",
+      "notes": "Toujours pas de combiné conseillé (relevé de 17h30) : dans les 48 h, seules quatre sélections des compétitions majeures dépassent 60 % entre 1,12 et 2,10 (Villarreal 1,12, Bayern 1,13, Roma 1,45, Liverpool 1,41) et même les quatre ensemble ne font que 2,59, sous le minimum de 2,75. L'Europa League et la Conference League (10/12 à 18h40) restent hors de la fenêtre de 48 h. Vous pouvez régler la cote et la probabilité minimum dans la page pour générer un combiné à partir des matchs relevés.",
+      "odds_updated_at": "2026-12-08T16:33:12+00:00",
+      "pari": {
+        "legs": [
+          {
+            "competition": "Ligue des champions",
+            "form": "Roma : DVNVV ; Sporting : VDNVV",
+            "label": "Victoire AS Rome",
+            "match": "AS Rome - Sporting",
+            "note": "Roma sans Pellegrini, Wesley ni Rensch ; 5 victoires de suite à domicile",
+            "num": "81",
+            "odds": 1.45,
+            "pick": "1",
+            "prob": 0.62,
+            "time": "08/12 20h55"
+          }
+        ],
+        "odds": 1.45,
+        "prob": 0.62,
+        "status": "lost",
+        "why": "La Roma a gagné ses 5 derniers matchs à domicile (3 buts marqués en moyenne) et doit gagner pour revenir dans le top 24, alors que le Sporting a perdu 2-0 à Porto et joue sans Ioannidis. Principal risque : un Sporting solide à l'extérieur (4 matchs sans défaite sur 5) et une Roma privée de Pellegrini et Wesley. Cote remontée à 1,45 à 17h30 (proba implicite 62 %) : la Roma n'a gagné qu'un de ses 5 matchs de Ligue des champions (25e), d'où une estimation ramenée à 62 %.",
+        "result_note": "AS Rome 0-0 Sporting ✗"
+      },
+      "status": "void",
+      "_id": "2026-12-08"
+    },
+    {
+      "_id": "2026-12-07",
+      "alternatives": [],
+      "combo": null,
+      "combo2": null,
+      "date": "2026-12-07",
+      "generated_at": "2026-12-07T15:55:00+01:00",
+      "notes": "Pas de combiné : seules deux sélections des compétitions majeures à jouer dans les 48 h remplissent les critères (Séville 1,37 et AS Rome 1,38), et leur produit (1,89) reste loin de la fourchette 2,75-3,45. Les matchs de C1 du 9/12 sont hors de la fenêtre de 48 h. Matchs du jour commencés avant 15h55 non relevés. Pas de combiné n°2 non plus : sans autre sélection éligible que Séville et l'AS Rome, aucune combinaison distincte n'atteint 2,75.",
+      "pari": {
+        "legs": [
+          {
+            "competition": "LaLiga",
+            "form": "Séville : N N V (L) puis V 8-1 (Coupe) ; Malaga : D D D D (L)",
+            "label": "Victoire Séville",
+            "match": "Séville FC - Malaga",
+            "note": "Malaga lanterne rouge (0 victoire en 14 journées), sans Dotor, Garrido, Lobete, Ochoa",
+            "num": "181",
+            "odds": 1.37,
+            "pick": "1",
+            "prob": 0.69,
+            "time": "07/12 20h55"
+          }
+        ],
+        "odds": 1.37,
+        "prob": 0.69,
+        "result_note": "Séville 6-1 Malaga ✓",
+        "status": "won",
+        "why": "Séville (5e) reçoit Malaga, dernier sans victoire en 14 journées, sur 4 défaites de suite et privé de 4 joueurs. Séville a battu Malaga lors de ses 4 dernières réceptions. Principal risque : Séville n'a gagné qu'un de ses 3 derniers matchs de Liga à domicile, et la cote FDJ est inférieure à la cote juste estimée (≈ 1,45)."
+      },
+      "status": "void",
+      "result_note": "Pas de combiné ce jour-là"
+    },
+    {
+      "_id": "2026-11-28",
+      "alternatives": [],
+      "combo": null,
+      "date": "2026-11-28",
+      "generated_at": "2026-11-28T10:51:38+01:00",
+      "notes": "Pas de combiné aujourd'hui : la page FDJ ne montre ce matin que 16 matchs (tous validés avant 12h, liste probablement tronquée), dont 5 encore ouverts. Une seule issue dépasse 60 % de probabilité (Dynamo Kiev, 72,9 %), mais à 1,09, sous la cote minimum de 1,12 : aucune combinaison possible. Pari du jour : Zorya à 1,52, la cote la plus proche de 1,50 avec la meilleure espérance estimée.",
+      "odds_updated_at": "2026-11-28T14:44:34+01:00",
+      "pari": {
+        "legs": [
+          {
+            "competition": "D1 Ukraine",
+            "form": "Obolon : D 2-4, V 3-1 (amical), N 3-3, D 0-2, D 0-3 ; Zorya : D 0-1, D 1-3 (amical), D 1-2, V, N 1-1",
+            "label": "Victoire Zorya Lugansk",
+            "match": "Obolon Kiev - Zorya Lugansk",
+            "note": "Obolon sans victoire en 4 matchs de championnat, match délocalisé à Kovalivka",
+            "num": "238",
+            "odds": 1.52,
+            "pick": "2",
+            "prob": 0.55,
+            "time": "28/11 11h55"
+          }
+        ],
+        "odds": 1.52,
+        "prob": 0.55,
+        "result_note": "Obolon Kiev 0-0 Zorya Lugansk ✗",
+        "status": "lost",
+        "why": "Obolon n'a pas gagné depuis 4 matchs de championnat (0,7 but marqué et 2,1 encaissés par match sur 10) et n'a jamais battu Zorya en 6 duels de Premier League (3 victoires Zorya, 3 nuls) ; son match à domicile est déplacé à Kovalivka. Probabilité implicite FDJ 51,8 %, estimée à 55 %. Principal risque : Zorya reste sur 2 défaites en championnat (0-1 à Karpaty, 1-2 contre LNZ) et le dernier duel a fini 3-3."
+      },
+      "result_note": "Pas de combiné ce jour-là",
+      "status": "void"
+    },
+    {
+      "_id": "2026-11-27",
+      "alternatives": [],
+      "combo": null,
+      "date": "2026-11-27",
+      "generated_at": "2026-11-27T10:53:34+01:00",
+      "notes": "Pas de combiné aujourd'hui : seules 3 sélections FDJ dépassent 60 % de probabilité (Hapoel TA 1,25, Batumi 1,28, IMT 1,30) et leur produit maximum (2,08) n'atteint pas 2,75. Le programme FDJ du jour ne compte que des championnats secondaires, avec des marges d'environ 26 % : aucun value bet. Le pari du jour (Cluj à 1,36) reste exposé au bon bilan de Sepsi dans les confrontations directes.",
+      "odds_updated_at": "2026-11-27T18:44:22+01:00",
+      "pari": {
+        "legs": [
+          {
+            "competition": "D1 Roumanie",
+            "form": "Cluj : VNVVV ; Sepsi : DVDND",
+            "label": "Victoire Universitatea Cluj",
+            "match": "Universitatea Cluj - ACS Sepsi",
+            "note": "Sepsi : 0,9 but marqué / 2,1 encaissés par match sur 10 matchs",
+            "num": "652",
+            "odds": 1.36,
+            "pick": "1",
+            "prob": 0.62,
+            "time": "27/11 16h25"
+          }
+        ],
+        "odds": 1.36,
+        "prob": 0.62,
+        "result_note": "Universitatea Cluj 0-1 Sepsi ✗ (but de Doru Andrei 60e)",
+        "status": "lost",
+        "why": "Universitatea Cluj reste sur 7 victoires en 10 matchs (2,3 buts/match) et reçoit Sepsi, qui a perdu 6 de ses 10 derniers matchs et n'a gagné aucun de ses derniers déplacements (2,1 buts encaissés/match). Probabilité implicite FDJ 58,4 %, estimée à 62 %. Principal risque : Sepsi n'a perdu qu'1 des 5 derniers duels contre Cluj (dont 1-0 en juillet). La cote de 1,36 est sous l'objectif de 1,50 : aucune autre sélection proche de 1,50 n'atteint une probabilité comparable."
+      },
+      "result_note": "Pas de combiné ce jour-là",
+      "status": "void"
+    },
+    {
+      "_id": "2026-11-26",
+      "alternatives": [],
+      "combo": null,
+      "date": "2026-11-26",
+      "generated_at": "2026-11-26T09:51:53.625184+00:00",
+      "notes": "Pas de combiné aujourd'hui : la seule combinaison dans la fourchette de cote 2,75-3,45 passait par Getafe, écarté après analyse. Sans Getafe, les favoris à plus de 60 % (Besiktas 1,12, OM 1,27, USG 1,24, Benfica 1,32) donnent au maximum une cote de 2,33. Tous les matchs se jouent à 18h45 ; marges FDJ élevées (environ 17 %), aucune value détectée.",
+      "odds_updated_at": "2026-11-26T18:44:23+01:00",
+      "pari": {
+        "legs": [
+          {
+            "competition": "Europa League",
+            "form": "Zagreb : VDVVV ; Leverkusen : DVDVV",
+            "label": "Victoire Leverkusen",
+            "match": "Dinamo Zagreb - Leverkusen",
+            "note": "Leverkusen sans Boniface, Terrier, Oermann ; Tella, Kofane, Diaby, Maza incertains",
+            "num": "62",
+            "odds": 1.52,
+            "pick": "2",
+            "prob": 0.58,
+            "time": "26/11 18h40"
+          }
+        ],
+        "odds": 1.52,
+        "prob": 0.58,
+        "result_note": "Dinamo Zagreb 0-2 Leverkusen ✓",
+        "status": "won",
+        "why": "Leverkusen (5e de Bundesliga) reste sur 2 victoires (4-0 contre Paderborn, 2-1 à Köln) et affiche 2,4 pts/match à l'extérieur ; la proba implicite FDJ est de 56 %, le modèle xGenius donne 64 %. Principal risque : Dinamo très solide à domicile (2,4 pts/match) et une liste d'absents/incertains longue côté Leverkusen, avec rotation possible avant la Bundesliga."
+      },
+      "result_note": "Pas de combiné ce jour-là",
+      "status": "void"
+    },
+    {
+      "_id": "2026-11-25",
+      "alternatives": [],
+      "combo": null,
+      "date": "2026-11-25",
+      "generated_at": "2026-11-25T11:05:00+01:00",
+      "notes": "Pas de combiné aujourd'hui : seules 2 sélections (Kharkiv à 1,28, Olimpi Rustavi à 1,23) atteignent 60 % de probabilité, et leur produit (1,57) ne permet aucune combinaison entre 2,75 et 3,45. La page FDJ n'affiche que 15 matchs jusqu'à 19h55 (les affiches de LDC de 20h55 n'y figurent pas). Les marges FDJ (16 à 27 %) empêchent tout value bet sur le 1N2.",
+      "odds_updated_at": "2026-11-25T18:44:04+01:00",
+      "pari": {
+        "legs": [
+          {
+            "competition": "D1 Serbie",
+            "form": "Radnicki Nis : 2V 3D sur 5 (5-7) ; Zeleznicar : 4V 1N (12-4)",
+            "label": "Victoire Zeleznicar Pancevo",
+            "match": "Radnicki Nis - FK Zeleznicar",
+            "note": "Zeleznicar 3e (32 pts), Radnicki 13e (11 pts)",
+            "num": "857",
+            "odds": 1.58,
+            "pick": "2",
+            "prob": 0.55,
+            "time": "25/11 12h55"
+          }
+        ],
+        "odds": 1.58,
+        "prob": 0.55,
+        "result_note": "Radnicki Nis 0-2 Zeleznicar ✓",
+        "status": "won",
+        "why": "Zeleznicar Pancevo (3e, 32 pts, 4V 1N sur ses 5 derniers, 4V 1N à l'extérieur) affronte Radnicki Nis, 13e avec 10 défaites en 15 matchs et 0,73 but marqué par match. Cote FDJ 1,58 (marge du marché élevée, ~26 %), donc pas de value. Principal risque : bilan H2H équilibré (2V-1N-2V sur 5) et match à l'extérieur."
+      },
+      "result_note": "Pas de combiné ce jour-là",
+      "status": "void"
+    },
+    {
+      "_id": "2026-11-24",
+      "alternatives": [
+        {
+          "legs": [
+            {
+              "competition": "Ligue des champions",
+              "form": "Bodø : D V D V V (dernier : 3-4 à Naples) ; LASK : V V V V V selon Football Whispers (Sports Mole cite une défaite 1-3 vs Salzbourg)",
+              "label": "Victoire Bodø/Glimt",
+              "match": "Bodø/Glimt - Lask Linz",
+              "note": "Bodø sans Evjen (croisés) ; LASK sur 9 matchs à 3 buts ou plus",
+              "num": "28",
+              "odds": 1.36,
+              "pick": "1",
+              "prob": 0.59,
+              "time": "24/11 18h40"
+            },
+            {
+              "competition": "Ligue des champions",
+              "form": "Leipzig : V 5-1, (amical 4-5), V 5-2, D 2-3, V 2-0 ; Lens : N 1-1, D 1-2, D 1-9, D 0-1, V 2-1",
+              "label": "Victoire Leipzig",
+              "match": "RB Leipzig - Lens",
+              "note": "Lens a encaissé 16 buts en 4 matchs de C1 ; Édouard et Ivanović probablement absents",
+              "num": "3",
+              "odds": 1.26,
+              "pick": "1",
+              "prob": 0.7,
+              "time": "24/11 20h55"
+            },
+            {
+              "competition": "Ligue des champions",
+              "form": "Arsenal (10 derniers) : VVVNVNVVVN, dernier 2-2 Newcastle ; Dortmund : DLDWWWDWWW, dernier 1-0 Gladbach",
+              "label": "Victoire Arsenal",
+              "match": "Arsenal - Dortmund",
+              "note": "Arsenal sans Saka ni Zubimendi ; Dortmund privé de 6 joueurs dont Guirassy",
+              "num": "10",
+              "odds": 1.26,
+              "pick": "1",
+              "prob": 0.67,
+              "time": "24/11 20h55"
+            },
+            {
+              "competition": "Ligue des champions",
+              "form": "Inter : V 2-1 Fiorentina, V 2-0 Venise, D 1-3 Milan, V 2-0 Côme, N 4-4 Atalanta ; Stuttgart : D 2-3, V 1-0, V 4-2, V 1-0, N 0-0",
+              "label": "Victoire Inter",
+              "match": "Inter Milan - Stuttgart",
+              "note": "Inter sans Calhanoglu ; Stuttgart sans Stiller, Jaquez, Sauer",
+              "num": "15",
+              "odds": 1.3,
+              "pick": "1",
+              "prob": 0.64,
+              "time": "25/11 20h55"
+            }
+          ],
+          "odds": 2.81,
+          "prob": 0.177
+        },
+        {
+          "legs": [
+            {
+              "competition": "Ligue des champions",
+              "form": "Bodø : D V D V V (dernier : 3-4 à Naples) ; LASK : V V V V V selon Football Whispers (Sports Mole cite une défaite 1-3 vs Salzbourg)",
+              "label": "Victoire Bodø/Glimt",
+              "match": "Bodø/Glimt - Lask Linz",
+              "note": "Bodø sans Evjen (croisés) ; LASK sur 9 matchs à 3 buts ou plus",
+              "num": "28",
+              "odds": 1.36,
+              "pick": "1",
+              "prob": 0.59,
+              "time": "24/11 18h40"
+            },
+            {
+              "competition": "Ligue des champions",
+              "form": "Arsenal (10 derniers) : VVVNVNVVVN, dernier 2-2 Newcastle ; Dortmund : DLDWWWDWWW, dernier 1-0 Gladbach",
+              "label": "Victoire Arsenal",
+              "match": "Arsenal - Dortmund",
+              "note": "Arsenal sans Saka ni Zubimendi ; Dortmund privé de 6 joueurs dont Guirassy",
+              "num": "10",
+              "odds": 1.26,
+              "pick": "1",
+              "prob": 0.67,
+              "time": "24/11 20h55"
+            },
+            {
+              "competition": "Ligue des champions",
+              "form": "Inter : V 2-1 Fiorentina, V 2-0 Venise, D 1-3 Milan, V 2-0 Côme, N 4-4 Atalanta ; Stuttgart : D 2-3, V 1-0, V 4-2, V 1-0, N 0-0",
+              "label": "Victoire Inter",
+              "match": "Inter Milan - Stuttgart",
+              "note": "Inter sans Calhanoglu ; Stuttgart sans Stiller, Jaquez, Sauer",
+              "num": "15",
+              "odds": 1.3,
+              "pick": "1",
+              "prob": 0.64,
+              "time": "25/11 20h55"
+            },
+            {
+              "competition": "Ligue des champions",
+              "form": "PSG : 12 victoires de suite (dernière 3-2 à Nice) ; Rome : V 5-1 à Parme, invaincue en Serie A (9V-3N)",
+              "label": "Victoire PSG",
+              "match": "Paris SG - AS Rome",
+              "note": "PSG sans Doué (croisés) ni Kvaratskhelia",
+              "num": "1",
+              "odds": 1.26,
+              "pick": "1",
+              "prob": 0.7,
+              "time": "25/11 20h55"
+            }
+          ],
+          "odds": 2.81,
+          "prob": 0.177
+        }
+      ],
+      "combo": {
+        "legs": [
+          {
+            "competition": "Ligue des champions",
+            "form": "Bodø : D V D V V (dernier : 3-4 à Naples) ; LASK : V V V V V selon Football Whispers (Sports Mole cite une défaite 1-3 vs Salzbourg)",
+            "label": "Victoire Bodø/Glimt",
+            "match": "Bodø/Glimt - Lask Linz",
+            "note": "Bodø sans Evjen (croisés) ; LASK sur 9 matchs à 3 buts ou plus",
+            "num": "28",
+            "odds": 1.36,
+            "pick": "1",
+            "prob": 0.59,
+            "time": "24/11 18h40"
+          },
+          {
+            "competition": "Ligue des champions",
+            "form": "Leipzig : V 5-1, (amical 4-5), V 5-2, D 2-3, V 2-0 ; Lens : N 1-1, D 1-2, D 1-9, D 0-1, V 2-1",
+            "label": "Victoire Leipzig",
+            "match": "RB Leipzig - Lens",
+            "note": "Lens a encaissé 16 buts en 4 matchs de C1 ; Édouard et Ivanović probablement absents",
+            "num": "3",
+            "odds": 1.26,
+            "pick": "1",
+            "prob": 0.7,
+            "time": "24/11 20h55"
+          },
+          {
+            "competition": "Ligue des champions",
+            "form": "Inter : V 2-1 Fiorentina, V 2-0 Venise, D 1-3 Milan, V 2-0 Côme, N 4-4 Atalanta ; Stuttgart : D 2-3, V 1-0, V 4-2, V 1-0, N 0-0",
+            "label": "Victoire Inter",
+            "match": "Inter Milan - Stuttgart",
+            "note": "Inter sans Calhanoglu ; Stuttgart sans Stiller, Jaquez, Sauer",
+            "num": "15",
+            "odds": 1.3,
+            "pick": "1",
+            "prob": 0.64,
+            "time": "25/11 20h55"
+          },
+          {
+            "competition": "Ligue des champions",
+            "form": "PSG : 12 victoires de suite (dernière 3-2 à Nice) ; Rome : V 5-1 à Parme, invaincue en Serie A (9V-3N)",
+            "label": "Victoire PSG",
+            "match": "Paris SG - AS Rome",
+            "note": "PSG sans Doué (croisés) ni Kvaratskhelia",
+            "num": "1",
+            "odds": 1.26,
+            "pick": "1",
+            "prob": 0.7,
+            "time": "25/11 20h55"
+          }
+        ],
+        "odds": 2.81,
+        "prob": 0.185
+      },
+      "date": "2026-11-24",
+      "generated_at": "2026-11-24T10:52:56+01:00",
+      "notes": "Combiné de 4 favoris de Ligue des champions (cote 2,81) : c'est la combinaison la plus probable parmi les matchs analysés, mais sa probabilité estimée reste faible (≈ 18 %). Deux sélections se jouent mercredi 25/11 (Inter, PSG) : le combiné ne sera réglé que jeudi. Risques principaux : l'attaque peu prolifique de Bodø, l'Inter privé de Calhanoglu. Aucun value bet détecté : toutes les cotes FDJ des favoris sont inférieures à leur cote juste estimée.",
+      "odds_updated_at": "2026-11-24T18:45:07+01:00",
+      "pari": {
+        "legs": [
+          {
+            "competition": "Ligue des champions",
+            "form": "Bodø : D V D V V (dernier : 3-4 à Naples) ; LASK : V V V V V selon Football Whispers (Sports Mole cite une défaite 1-3 vs Salzbourg)",
+            "label": "Victoire Bodø/Glimt",
+            "match": "Bodø/Glimt - Lask Linz",
+            "note": "Bodø sans Evjen (croisés) ; LASK sur 9 matchs à 3 buts ou plus",
+            "num": "28",
+            "odds": 1.36,
+            "pick": "1",
+            "prob": 0.59,
+            "time": "24/11 18h40"
+          }
+        ],
+        "odds": 1.36,
+        "prob": 0.59,
+        "result_note": "Bodø/Glimt 1-0 LASK ✓",
+        "status": "won",
+        "why": "Bodø/Glimt est invaincu à domicile en C1 cette saison (1-0 contre Dortmund, 0-0 contre Lille) et n'a perdu qu'un match sur ses 15 derniers. C'est le meilleur candidat du jour dans la fourchette (probabilité estimée 59 %). Principal risque : LASK, sur une série de 9 matchs à 3 buts ou plus, alors que Bodø n'a marqué que 4 buts en C1 ; Sports Mole prédit un nul 1-1."
+      },
+      "result_note": "Bodø/Glimt 1-0 LASK ✓, Leipzig 3-1 Lens ✓, Inter 2-0 Stuttgart ✓, PSG 2-2 Rome ✗",
+      "status": "lost"
+    },
+    {
+      "_id": "2026-11-23",
+      "alternatives": [],
+      "combo": null,
+      "date": "2026-11-23",
+      "generated_at": "2026-11-23T10:51:24+01:00",
+      "notes": "Pas de combiné aujourd'hui : une seule sélection (Nantes à 1,40) atteint 60 % de probabilité implicite avec une cote entre 1,12 et 2,10, donc aucune combinaison de 2 à 4 matchs n'est possible. La liste FDJ lue semble incomplète (« Afficher plus »), et deux matchs ont été écartés pour cotes illisibles.",
+      "odds_updated_at": "2026-11-23T18:44:33+01:00",
+      "pari": {
+        "legs": [
+          {
+            "competition": "D1 Slovénie",
+            "form": "Koper : D V V V D (3-3, 5-0, 4-0, 2-1, 1-1) ; Aluminij : détail récent non trouvé",
+            "label": "Victoire Koper",
+            "match": "FC Koper - Aluminij",
+            "note": "Koper leader de Prva Liga (29 pts en 15 matchs) ; 5 victoires sur les 6 derniers face-à-face",
+            "num": "291",
+            "odds": 1.35,
+            "pick": "1",
+            "prob": 0.61,
+            "time": "23/11 17h25"
+          }
+        ],
+        "odds": 1.35,
+        "prob": 0.61,
+        "result_note": "Koper 2-0 Aluminij ✓",
+        "status": "won",
+        "why": "Koper, leader de Prva Liga (29 pts, 8V-5N-2D), reçoit Aluminij qu'il a battu 5 fois lors des 6 derniers face-à-face, dont 4-1 et 1-0 à domicile. Probabilité estimée 61 % contre 64 % pour Nantes avant analyse, mais Nantes n'a gagné qu'1 match sur 6 à domicile. Principal risque : Koper a concédé 2 nuls lors de ses 5 derniers matchs et le lieu du match est indiqué de façon contradictoire selon les sources."
+      },
+      "result_note": "Pas de combiné ce jour-là",
+      "status": "void"
+    },
+    {
+      "_id": "2026-11-22",
+      "alternatives": [],
+      "combo": null,
+      "date": "2026-11-22",
+      "generated_at": "2026-11-22T10:51:51+01:00",
+      "notes": "Pas de combiné ce matin : seules deux sélections dépassent 60 % (Dynamo Kiev 1,14 et Juventus 1,25), et leur produit (1,43) n'atteint pas la cote de 2,75. La page FDJ n'affichait que des matchs validés au plus tard à 13h25, d'où une liste réduite. Alternatives proches du pari du jour : Hertha à 1,36 (57 %) et Dynamo + Juventus à 1,43 (47 %).",
+      "odds_updated_at": "2026-11-22T20:41:41+01:00",
+      "pari": {
+        "legs": [
+          {
+            "competition": "D1 Azerbaïdjan",
+            "form": "Araz : dernier, 4 pts (détail des 5 derniers non trouvé) ; Neftçi : 2e, 24 pts (détail non trouvé)",
+            "label": "Victoire Neftçi",
+            "match": "Araz Nakhchivan - Neftçi PFK",
+            "note": "Écart de 20 points au classement ; Breno Almeyda 9 buts pour Neftçi",
+            "num": "165",
+            "odds": 1.45,
+            "pick": "2",
+            "prob": 0.57,
+            "time": "22/11 11h25"
+          }
+        ],
+        "odds": 1.45,
+        "prob": 0.57,
+        "result_note": "Araz 1-3 Neftçi ✓",
+        "status": "won",
+        "why": "Neftçi, 2e avec 24 points, affronte le dernier Araz-Naxçıvan (4 points). À probabilité estimée égale avec Hertha (57 %), sa cote de 1,45 est la plus proche de 1,50. Principal risque : la forme récente et les absences n'ont pas été trouvées. Match à 11h30, validation à 11h25."
+      },
+      "result_note": "Pas de combiné ce jour-là",
+      "status": "void"
+    },
+    {
+      "_id": "2026-11-21",
+      "alternatives": [],
+      "combo": null,
+      "date": "2026-11-21",
+      "generated_at": "2026-11-21T10:51:20+01:00",
+      "notes": "Pas de combiné : seules 2 issues (Man City 1.25 et Southampton 1.23) atteignent 60 % de probabilité implicite, pour une cote totale de 1.54, loin de la fourchette 2.75–3.45. La page FDJ ne proposait que 17 matchs, tous ce samedi avant 13h40. Aucun value bet : les marges FDJ (13 à 26 %) laissent toutes les cotes sous 1/probabilité estimée.",
+      "odds_updated_at": "2026-11-21T18:44:59+01:00",
+      "pari": {
+        "legs": [
+          {
+            "competition": "D1 Bosnie",
+            "form": "BSK : VNNVN (dont coupe 3-3) ; Zrinjski : NVVVV",
+            "label": "Victoire Zrinjski Mostar",
+            "match": "BSK Banja Luka - Zrinjski Mostar",
+            "note": "Zrinjski leader (34 pts, 31-7), 5V-1D à l'extérieur",
+            "num": "212",
+            "odds": 1.38,
+            "pick": "2",
+            "prob": 0.615,
+            "time": "21/11 12h55"
+          }
+        ],
+        "odds": 1.38,
+        "prob": 0.615,
+        "result_note": "BSK Banja Luka 1-2 Zrinjski Mostar ✓",
+        "status": "won",
+        "why": "Zrinjski, leader (11V-1N-1D, 31-7) et 5V-1D à l'extérieur (19-4), n'a encaissé qu'un but en 5 matchs, face à un BSK 5e qui encaisse à chaque match. Meilleure probabilité estimée des candidats (61,5 %), devant Wolfsburg (60 %). Risque : championnat moins documenté (absents non trouvés) et cote sans value."
+      },
+      "result_note": "Pas de combiné ce jour-là",
+      "status": "void"
+    },
+    {
+      "_id": "2026-11-20",
+      "alternatives": [],
+      "combo": null,
+      "date": "2026-11-20",
+      "generated_at": "2026-11-20T10:52:57+01:00",
+      "notes": "Aucun combiné conforme : la FDJ n'affiche ce matin que 18 matchs (tous avant 18h, liste probablement tronquée), et une fois les 3 matchs japonais clos à 10h55 retirés, les sélections restantes à 60 % et plus (Shakhtar 1.12, Shabab 1.26, Sabah 1.26, Ind. Del Valle 1.32) ne donnent au mieux qu'une cote de 2,35. Les marges FDJ (25 à 27 %) suppriment toute value sur les favoris analysés. Pari du jour : Botosani, seul candidat solide entre 1,35 et 1,65.",
+      "odds_updated_at": "2026-11-20T18:44:07+01:00",
+      "pari": {
+        "legs": [
+          {
+            "competition": "D1 Roumanie",
+            "form": "Botosani : NDDDV ; Voluntari : DDDDD",
+            "label": "Victoire Botosani",
+            "match": "FC Botosani - FC Voluntari",
+            "note": "Voluntari : 7 défaites de suite, 0 point en 7 déplacements",
+            "num": "933",
+            "odds": 1.46,
+            "pick": "1",
+            "prob": 0.58,
+            "time": "20/11 16h25"
+          }
+        ],
+        "odds": 1.46,
+        "prob": 0.58,
+        "result_note": "Botosani 3-3 Voluntari ✗",
+        "status": "lost",
+        "why": "Sélection seule la plus probable selon l'analyse parmi les cotes entre 1,35 et 1,65. Voluntari (15e) reste sur 7 défaites de suite et n'a pris aucun point en 7 déplacements ; Botosani n'a perdu qu'1 de ses 10 derniers matchs à domicile. Risque : Botosani n'a gagné qu'1 de ses 5 derniers matchs et les duels récents finissent souvent en nul (5 sur 10)."
+      },
+      "result_note": "Pas de combiné ce jour-là",
+      "status": "void"
+    },
+    {
+      "_id": "2026-11-19",
+      "alternatives": [],
+      "combo": null,
+      "date": "2026-11-19",
+      "generated_at": "2026-11-19T10:51:19+01:00",
+      "notes": "Aucun combiné conforme aujourd'hui : sur 17 matchs cotés, une seule sélection atteint 60 % de probabilité réelle avec une cote entre 1,12 et 2,10 (MC Alger 1,28, 62 %), donc aucune combinaison de 2 à 4 matchs n'est possible. Les marges FDJ sont très élevées (15 à 27 %), ce qui supprime toute value sur les favoris analysés (Lyon F, Vasco, Kashima, Kashiwa). Les favoris les plus nets (Al Wasl 1,02, Al Ain 1,04, Bayern F 1,03) sont hors fourchette de cote.",
+      "odds_updated_at": "2026-11-19T18:44:29+01:00",
+      "pari": {
+        "legs": [
+          {
+            "competition": "D1 Brésil",
+            "form": "Vasco : VVDVD ; Internacional : VDVDN",
+            "label": "Victoire Vasco",
+            "match": "Vasco De Gama - Internacional",
+            "note": "Inter privé d'Alan Patrick, Sanabria, Rochet et Maripán (suspendu)",
+            "num": "196",
+            "odds": 1.38,
+            "pick": "1",
+            "prob": 0.605,
+            "time": "19/11 23h25"
+          }
+        ],
+        "odds": 1.38,
+        "prob": 0.605,
+        "result_note": "Vasco 2-1 Internacional ✓",
+        "status": "won",
+        "why": "Sélection la plus probable encore ouverte ce soir parmi les matchs analysés (cote la plus proche de 1,50). Vasco a pris 27 pts en 17 matchs à domicile ; l'Internacional, 16e, n'a pris qu'1 point lors de ses 4 derniers déplacements et compte 7 blessés + 1 suspendu. Risque : l'Inter a gagné 6 des 9 derniers duels."
+      },
+      "result_note": "Pas de combiné ce jour-là",
+      "status": "void"
+    },
+    {
+      "_id": "2026-11-18",
+      "alternatives": [],
+      "combo": null,
+      "date": "2026-11-18",
+      "generated_at": "2026-11-18T10:52:19+01:00",
+      "notes": "Aucun combiné conforme aujourd'hui : seules 5 sélections atteignent 60 % de probabilité réelle avec une cote entre 1,12 et 2,10 (City F 1,17, Chelsea F 1,24, Juventus F 1,17, Remo 1,30, MC Alger 1,25), et leur meilleure combinaison à 4 ne dépasse pas une cote de 2,36. Les marges FDJ du jour sont très élevées (14 à 27 %), ce qui supprime toute value sur les favoris analysés. Flamengo (1,08) et Real Madrid F (1,11) sont les favoris les plus solides, mais hors fourchette de cote.",
+      "odds_updated_at": "2026-11-18T18:44:45+01:00",
+      "result_note": "Aucun combiné proposé ce jour (pas de combinaison conforme).",
+      "status": "void"
+    },
+    {
+      "_id": "2026-11-17",
+      "alternatives": [],
+      "combo": null,
+      "date": "2026-11-17",
+      "generated_at": "2026-11-17T10:49:43+01:00",
+      "markets_updated_at": "2026-11-17T20:12:54+01:00",
+      "notes": "Seules 3 sélections remplissent les critères (Dominique 1,23 ; Portugal 1,33 au pays de Galles ; Salvador 1,17). Même toutes les trois combinées, la cote totale n'atteint que 1,91, loin de la fourchette 2,75–3,45 : aucun combiné conforme n'existe aujourd'hui, donc pas de combiné proposé. Journée internationale dominée par des matchs serrés de Ligue des nations où aucun favori ne dépasse 60 % de probabilité réelle.",
+      "odds_updated_at": "2026-11-17T21:27:03+01:00",
+      "result_note": "Aucun combiné proposé ce jour (pas de combinaison conforme).",
+      "status": "void"
+    }
+  ]
+}
