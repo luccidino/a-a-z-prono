@@ -1,5 +1,5 @@
 {
-  "exported_at": "2026-12-24T14:49:38+01:00",
+  "exported_at": "2026-12-24T18:50:11+01:00",
   "days": [
     {
       "date": "2026-12-24",
@@ -43,7 +43,7 @@
           "p1": 0.5906,
           "p2": 0.1938,
           "pN": 0.2156,
-          "q1": 0.5401,
+          "q1": 0.5402,
           "q2": 0.21,
           "qN": 0.2498,
           "time": "24/12 13h45"
@@ -709,7 +709,7 @@
         }
       ],
       "notes": "Pas de combiné du jour : aucun match des 8 compétitions majeures ne se joue dans les 48 prochaines heures (la Premier League reprend le 26/12 à 13h25, la Serie A le 02/01). Les matchs de Premier League et de Serie A relevés sont dans « matches » pour composer un combiné vous-même. Le pari du jour (Arsenal à Crystal Palace) est la sélection la plus probable du relevé ; son résultat ne sera connu que le 27/12 au soir.",
-      "odds_updated_at": "2026-12-24T14:49:38+01:00"
+      "odds_updated_at": "2026-12-24T18:49:34+01:00"
     },
     {
       "date": "2026-12-23",
