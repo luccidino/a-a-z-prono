@@ -1,29 +1,739 @@
 {
-  "exported_at": "2026-12-23T18:49:34+01:00",
+  "exported_at": "2026-12-24T11:10:50+01:00",
   "days": [
     {
-      "date": "2026-12-23",
-      "generated_at": "2026-12-23T11:04:52+01:00",
+      "date": "2026-12-24",
+      "generated_at": "2026-12-24T11:10:00+01:00",
       "status": "pending",
       "pari": {
         "odds": 1.4,
-        "prob": 0.64,
+        "prob": 0.69,
         "status": "pending",
+        "why": "Arsenal, leader de Premier League (37 pts, 11 victoires et 1 défaite en 16 matchs, 14 buts encaissés), se déplace chez Crystal Palace, 18e, qui a encaissé 38 buts et 17 en 7 matchs à domicile, avec 6 joueurs absents. Les modèles donnent 69 à 71 % à Arsenal, au-dessus des 65 % implicites de la cote FDJ. Principaux risques : Palace marque souvent (22 buts, nul 3-3 à Villa et 2-2 à Sunderland) et Arsenal a fait 3 nuls sur ses 5 derniers matchs ; le résultat ne sera connu que le 27/12 au soir.",
         "legs": [
           {
-            "match": "Ajman - Al Wasl",
-            "competition": "D1 Emirats AU",
-            "num": "621",
-            "time": "23/12 16h30",
+            "match": "Crystal Palace - Arsenal",
+            "competition": "Premier League",
+            "num": "122",
+            "time": "27/12 19h55",
             "pick": "2",
-            "label": "Victoire Al Wasl",
+            "label": "Victoire Arsenal",
             "odds": 1.4,
-            "prob": 0.64,
+            "prob": 0.69,
+            "form": "Palace : DDNVN ; Arsenal : NNNVV",
+            "note": "Palace 18e avec 6 absents (Sarr, Mitchell, Doucouré, Timber…) ; Saka incertain"
+          }
+        ]
+      },
+      "combo": null,
+      "combo2": null,
+      "alternatives": [],
+      "matches": [
+        {
+          "match": "Al Nasr (EAU) - Khor Fakkan",
+          "competition": "D1 Emirats AU",
+          "major": false,
+          "num": "93",
+          "time": "24/12 13h45",
+          "o1": 1.46,
+          "oN": 4.0,
+          "o2": 4.45,
+          "p1": 0.591,
+          "pN": 0.216,
+          "p2": 0.194,
+          "margin": 0.16,
+          "q1": 0.54,
+          "qN": 0.25,
+          "q2": 0.21,
+          "form": "Al Nasr : DVDDD ; Khor Fakkan : VVNND",
+          "note": "Al Nasr sans victoire depuis le 8/11 ; 3 derniers H2H nuls"
+        },
+        {
+          "match": "Sharjah - Al Ain",
+          "competition": "D1 Emirats AU",
+          "major": false,
+          "num": "92",
+          "time": "24/12 16h30",
+          "o1": 3.4,
+          "oN": 3.45,
+          "o2": 1.74,
+          "p1": 0.254,
+          "pN": 0.25,
+          "p2": 0.496,
+          "margin": 0.159
+        },
+        {
+          "match": "Raja Casablanca - Wydad",
+          "competition": "D1 Maroc",
+          "major": false,
+          "num": "746",
+          "time": "24/12 18h55",
+          "o1": 2.85,
+          "oN": 2.75,
+          "o2": 2.3,
+          "p1": 0.305,
+          "pN": 0.316,
+          "p2": 0.378,
+          "margin": 0.149
+        },
+        {
+          "match": "Al Jazira - Al Dhafra",
+          "competition": "D1 Emirats AU",
+          "major": false,
+          "num": "434",
+          "time": "25/12 13h45",
+          "o1": 1.14,
+          "oN": 5.6,
+          "o2": 8.6,
+          "p1": 0.748,
+          "pN": 0.152,
+          "p2": 0.099,
+          "margin": 0.172
+        },
+        {
+          "match": "Shabab Al Ahli - Al Wahda",
+          "competition": "D1 Emirats AU",
+          "major": false,
+          "num": "435",
+          "time": "25/12 16h30",
+          "o1": 1.82,
+          "oN": 3.4,
+          "o2": 3.05,
+          "p1": 0.469,
+          "pN": 0.251,
+          "p2": 0.28,
+          "margin": 0.171
+        },
+        {
+          "match": "Kawkab - FUS Rabat",
+          "competition": "D1 Maroc",
+          "major": false,
+          "num": "820",
+          "time": "25/12 16h55",
+          "o1": 2.35,
+          "oN": 2.65,
+          "o2": 2.8,
+          "p1": 0.367,
+          "pN": 0.325,
+          "p2": 0.308,
+          "margin": 0.16
+        },
+        {
+          "match": "USM Alger - MC Alger",
+          "competition": "D1 Algérie",
+          "major": false,
+          "num": "482",
+          "time": "25/12 17h55",
+          "o1": 2.3,
+          "oN": 2.7,
+          "o2": 2.75,
+          "p1": 0.372,
+          "pN": 0.317,
+          "p2": 0.311,
+          "margin": 0.169
+        },
+        {
+          "match": "West. Sydney - Newcastle Utd",
+          "competition": "D1 Australie",
+          "major": false,
+          "num": "357",
+          "time": "26/12 09h35",
+          "o1": 1.49,
+          "oN": 4.2,
+          "o2": 4.0,
+          "p1": 0.579,
+          "pN": 0.205,
+          "p2": 0.216,
+          "margin": 0.159
+        },
+        {
+          "match": "Barry Town FC - Penybont FC",
+          "competition": "D1 P.deGalles",
+          "major": false,
+          "num": "527",
+          "time": "26/12 12h55",
+          "o1": 3.55,
+          "oN": 3.45,
+          "o2": 1.62,
+          "p1": 0.237,
+          "pN": 0.244,
+          "p2": 0.519,
+          "margin": 0.189
+        },
+        {
+          "match": "Club Bruges - Charleroi",
+          "competition": "D1 Belgique",
+          "major": false,
+          "num": "596",
+          "time": "26/12 13h25",
+          "o1": 1.28,
+          "oN": 4.65,
+          "o2": 5.7,
+          "p1": 0.667,
+          "pN": 0.184,
+          "p2": 0.15,
+          "margin": 0.172
+        },
+        {
+          "match": "Aston Villa - Leeds Utd",
+          "competition": "Premier League",
+          "major": true,
+          "num": "109",
+          "time": "26/12 13h25",
+          "o1": 2.1,
+          "oN": 3.3,
+          "o2": 3.1,
+          "p1": 0.432,
+          "pN": 0.275,
+          "p2": 0.293,
+          "margin": 0.102
+        },
+        {
+          "match": "Bolton - Burnley",
+          "competition": "Championship",
+          "major": false,
+          "num": "574",
+          "time": "26/12 13h25",
+          "o1": 2.0,
+          "oN": 3.45,
+          "o2": 2.8,
+          "p1": 0.436,
+          "pN": 0.253,
+          "p2": 0.311,
+          "margin": 0.147
+        },
+        {
+          "match": "Sheffield Utd - Middlesbrough",
+          "competition": "Championship",
+          "major": false,
+          "num": "575",
+          "time": "26/12 13h25",
+          "o1": 3.0,
+          "oN": 3.25,
+          "o2": 1.96,
+          "p1": 0.29,
+          "pN": 0.267,
+          "p2": 0.443,
+          "margin": 0.151
+        },
+        {
+          "match": "Trefelin BGC - Briton Ferry L",
+          "competition": "D1 P.deGalles",
+          "major": false,
+          "num": "526",
+          "time": "26/12 13h40",
+          "o1": 3.7,
+          "oN": 3.5,
+          "o2": 1.58,
+          "p1": 0.227,
+          "pN": 0.24,
+          "p2": 0.532,
+          "margin": 0.189
+        },
+        {
+          "match": "Cambrian Utd - Cardiff",
+          "competition": "D1 P.deGalles",
+          "major": false,
+          "num": "525",
+          "time": "26/12 15h25",
+          "o1": 2.85,
+          "oN": 3.35,
+          "o2": 1.85,
+          "p1": 0.295,
+          "pN": 0.251,
+          "p2": 0.454,
+          "margin": 0.19
+        },
+        {
+          "match": "Connah's Quay - The New Saints",
+          "competition": "D1 P.deGalles",
+          "major": false,
+          "num": "524",
+          "time": "26/12 15h25",
+          "o1": 4.7,
+          "oN": 3.7,
+          "o2": 1.41,
+          "p1": 0.178,
+          "pN": 0.227,
+          "p2": 0.595,
+          "margin": 0.192
+        },
+        {
+          "match": "Llandudno FC - Colwyn Bay",
+          "competition": "D1 P.deGalles",
+          "major": false,
+          "num": "529",
+          "time": "26/12 15h25",
+          "o1": 3.9,
+          "oN": 3.5,
+          "o2": 1.54,
+          "p1": 0.215,
+          "pN": 0.24,
+          "p2": 0.545,
+          "margin": 0.191
+        },
+        {
+          "match": "Haverfordwest - Ammanford",
+          "competition": "D1 P.deGalles",
+          "major": false,
+          "num": "528",
+          "time": "26/12 15h25",
+          "o1": 1.21,
+          "oN": 4.55,
+          "o2": 7.0,
+          "p1": 0.695,
+          "pN": 0.185,
+          "p2": 0.12,
+          "margin": 0.189
+        },
+        {
+          "match": "Holywell Town - Flint Town",
+          "competition": "D1 P.deGalles",
+          "major": false,
+          "num": "523",
+          "time": "26/12 15h25",
+          "o1": 3.6,
+          "oN": 3.7,
+          "o2": 1.56,
+          "p1": 0.234,
+          "pN": 0.227,
+          "p2": 0.539,
+          "margin": 0.189
+        },
+        {
+          "match": "Caernarfon - Airbus FC",
+          "competition": "D1 P.deGalles",
+          "major": false,
+          "num": "522",
+          "time": "26/12 15h25",
+          "o1": 1.36,
+          "oN": 4.1,
+          "o2": 4.75,
+          "p1": 0.618,
+          "pN": 0.205,
+          "p2": 0.177,
+          "margin": 0.19
+        },
+        {
+          "match": "Everton - Sunderland",
+          "competition": "Premier League",
+          "major": true,
+          "num": "125",
+          "time": "26/12 15h55",
+          "o1": 1.78,
+          "oN": 3.3,
+          "o2": 4.1,
+          "p1": 0.507,
+          "pN": 0.273,
+          "p2": 0.22,
+          "margin": 0.109
+        },
+        {
+          "match": "Fulham - Brighton Hove",
+          "competition": "Premier League",
+          "major": true,
+          "num": "110",
+          "time": "26/12 15h55",
+          "o1": 3.7,
+          "oN": 3.4,
+          "o2": 1.82,
+          "p1": 0.243,
+          "pN": 0.264,
+          "p2": 0.493,
+          "margin": 0.114
+        },
+        {
+          "match": "Tottenham - Bournemouth",
+          "competition": "Premier League",
+          "major": true,
+          "num": "112",
+          "time": "26/12 15h55",
+          "o1": 2.1,
+          "oN": 3.4,
+          "o2": 2.95,
+          "p1": 0.429,
+          "pN": 0.265,
+          "p2": 0.306,
+          "margin": 0.109
+        },
+        {
+          "match": "Ipswich - Brentford",
+          "competition": "Premier League",
+          "major": true,
+          "num": "111",
+          "time": "26/12 15h55",
+          "o1": 4.4,
+          "oN": 3.9,
+          "o2": 1.6,
+          "p1": 0.205,
+          "pN": 0.231,
+          "p2": 0.564,
+          "margin": 0.109
+        },
+        {
+          "match": "Hull City - Liverpool",
+          "competition": "Premier League",
+          "major": true,
+          "num": "113",
+          "time": "26/12 18h25",
+          "o1": 5.2,
+          "oN": 4.4,
+          "o2": 1.49,
+          "p1": 0.176,
+          "pN": 0.208,
+          "p2": 0.615,
+          "margin": 0.091,
+          "q1": 0.21,
+          "qN": 0.225,
+          "q2": 0.565,
+          "form": "Hull : VNVVD ; Liverpool : NVDNV",
+          "note": "Liverpool sans Ekitiké, Gravenberch, Endo, Bradley, Araujo (suspendu) ; Van Dijk incertain"
+        },
+        {
+          "match": "Newcastle - Man. City",
+          "competition": "Premier League",
+          "major": true,
+          "num": "119",
+          "time": "26/12 20h55",
+          "o1": 3.6,
+          "oN": 3.9,
+          "o2": 1.78,
+          "p1": 0.253,
+          "pN": 0.234,
+          "p2": 0.513,
+          "margin": 0.096
+        },
+        {
+          "match": "Coventry - Chelsea",
+          "competition": "Premier League",
+          "major": true,
+          "num": "120",
+          "time": "27/12 14h55",
+          "o1": 4.5,
+          "oN": 4.15,
+          "o2": 1.58,
+          "p1": 0.203,
+          "pN": 0.22,
+          "p2": 0.577,
+          "margin": 0.096
+        },
+        {
+          "match": "Man. United - Nottingham F.",
+          "competition": "Premier League",
+          "major": true,
+          "num": "121",
+          "time": "27/12 17h25",
+          "o1": 2.0,
+          "oN": 3.5,
+          "o2": 3.1,
+          "p1": 0.451,
+          "pN": 0.258,
+          "p2": 0.291,
+          "margin": 0.108
+        },
+        {
+          "match": "Crystal Palace - Arsenal",
+          "competition": "Premier League",
+          "major": true,
+          "num": "122",
+          "time": "27/12 19h55",
+          "o1": 6.0,
+          "oN": 4.7,
+          "o2": 1.4,
+          "p1": 0.152,
+          "pN": 0.195,
+          "p2": 0.653,
+          "margin": 0.094,
+          "q1": 0.13,
+          "qN": 0.18,
+          "q2": 0.69,
+          "form": "Palace : DDNVN ; Arsenal : NNNVV",
+          "note": "Palace 18e avec 6 absents (Sarr, Mitchell, Doucouré, Timber…) ; Saka incertain"
+        },
+        {
+          "match": "Cagliari - Genoa",
+          "competition": "Serie A",
+          "major": true,
+          "num": "310",
+          "time": "02/01 12h25",
+          "o1": 2.45,
+          "oN": 2.85,
+          "o2": 2.65,
+          "p1": 0.359,
+          "pN": 0.309,
+          "p2": 0.332,
+          "margin": 0.136
+        },
+        {
+          "match": "Fiorentina - Lazio Rome",
+          "competition": "Serie A",
+          "major": true,
+          "num": "309",
+          "time": "02/01 14h55",
+          "o1": 3.2,
+          "oN": 3.7,
+          "o2": 1.85,
+          "p1": 0.278,
+          "pN": 0.241,
+          "p2": 0.481,
+          "margin": 0.123
+        },
+        {
+          "match": "Torino - Venezia FC",
+          "competition": "Serie A",
+          "major": true,
+          "num": "308",
+          "time": "02/01 14h55",
+          "o1": 2.05,
+          "oN": 3.2,
+          "o2": 3.0,
+          "p1": 0.43,
+          "pN": 0.276,
+          "p2": 0.294,
+          "margin": 0.134
+        },
+        {
+          "match": "AS Rome - Frosinone",
+          "competition": "Serie A",
+          "major": true,
+          "num": "307",
+          "time": "02/01 17h55",
+          "o1": 1.3,
+          "oN": 5.4,
+          "o2": 5.7,
+          "p1": 0.681,
+          "pN": 0.164,
+          "p2": 0.155,
+          "margin": 0.13
+        },
+        {
+          "match": "AC Monza - Milan AC",
+          "competition": "Serie A",
+          "major": true,
+          "num": "306",
+          "time": "02/01 20h40",
+          "o1": 4.4,
+          "oN": 3.6,
+          "o2": 1.6,
+          "p1": 0.201,
+          "pN": 0.246,
+          "p2": 0.553,
+          "margin": 0.13
+        },
+        {
+          "match": "Inter Milan - Sassuolo",
+          "competition": "Serie A",
+          "major": true,
+          "num": "305",
+          "time": "03/01 12h25",
+          "o1": 1.16,
+          "oN": 6.3,
+          "o2": 9.5,
+          "p1": 0.766,
+          "pN": 0.141,
+          "p2": 0.093,
+          "margin": 0.126
+        },
+        {
+          "match": "Udinese - Atalanta",
+          "competition": "Serie A",
+          "major": true,
+          "num": "303",
+          "time": "03/01 14h55",
+          "o1": 3.1,
+          "oN": 3.5,
+          "o2": 1.9,
+          "p1": 0.284,
+          "pN": 0.252,
+          "p2": 0.464,
+          "margin": 0.135
+        },
+        {
+          "match": "Como 1907 - Lecce",
+          "competition": "Serie A",
+          "major": true,
+          "num": "304",
+          "time": "03/01 14h55",
+          "o1": 1.21,
+          "oN": 5.4,
+          "o2": 8.4,
+          "p1": 0.731,
+          "pN": 0.164,
+          "p2": 0.105,
+          "margin": 0.131
+        },
+        {
+          "match": "Parme - Naples",
+          "competition": "Serie A",
+          "major": true,
+          "num": "302",
+          "time": "03/01 17h55",
+          "o1": 6.5,
+          "oN": 4.6,
+          "o2": 1.32,
+          "p1": 0.136,
+          "pN": 0.193,
+          "p2": 0.671,
+          "margin": 0.129
+        },
+        {
+          "match": "Bologne - Juventus Turin",
+          "competition": "Serie A",
+          "major": true,
+          "num": "301",
+          "time": "03/01 20h40",
+          "o1": 3.4,
+          "oN": 3.1,
+          "o2": 1.92,
+          "p1": 0.259,
+          "pN": 0.284,
+          "p2": 0.458,
+          "margin": 0.138
+        }
+      ],
+      "analyses": [
+        {
+          "match": "Crystal Palace - Arsenal",
+          "sport": "Football",
+          "competition": "Premier League",
+          "num": "122",
+          "time": "27/12 19h55",
+          "verdict": "Arsenal, leader avec 6 points d'avance, est nettement favori contre une équipe de Palace 18e (38 buts encaissés) et privée de 6 joueurs. La cote FDJ de 1,40 est un peu sous la moyenne des bookmakers (≈ 1,45) : pas de value, mais la sélection la plus probable du relevé.",
+          "sections": {
+            "forme": "• Crystal Palace (5 derniers) : 2-3 contre Hull (D), 2-1 à Chelsea (D), 3-3 à Aston Villa (N), 2-1 contre Man United (V), 2-2 à Sunderland (N) → 1V 2N 2D, 10 buts marqués, 11 encaissés\n• Arsenal (5 derniers) : 2-2 contre Man City (N), 1-1 à Brentford (N), 1-1 à Tottenham (N), 4-1 contre Bournemouth (V), 3-2 contre Man United (V) → 2V 3N, 11 buts marqués, 7 encaissés",
+            "h2h": "• non trouvé (confrontations de la saison 2026-27 non détaillées dans les sources consultées)",
+            "dom_ext": "• Palace à domicile : 17 buts encaissés en 7 matchs (2,4 par match)\n• Arsenal à l'extérieur : bilan détaillé non trouvé ; 1 seule défaite en 16 matchs de championnat",
+            "enjeux": "• Arsenal 1er (37 pts, +14), 6 points d'avance : enchaînement Palace (27/12), Fulham (30/12), Ipswich (02/01)\n• Palace 18e (12 pts, −16), relégable : besoin de points, mais 3e match en 7 jours après Bournemouth le 30/12\n• Absents Palace : Riad, Ahanor, Timber, Sarr, Mitchell, Doucouré ; incertains : Benítez, Mateta, Canvot\n• Arsenal : Saka incertain, retour annoncé pour ce match",
+            "stats": "• xG attendus du match (modèle FootballDream) : Palace 0,92 – Arsenal 2,46\n• Arsenal : 28 buts marqués, 14 encaissés ; Palace : 22 marqués, 38 encaissés\n• Havertz 6 buts (11 tirs cadrés sur 22) ; Mateta 5 buts en 493 min (Squawka)\n• Possession : non trouvé",
+            "cotes": "• FDJ : 1 → 6,00 ; N → 4,70 ; 2 → 1,40 (marge 9,4 %)\n• Probabilités implicites FDJ : 15,2 % / 19,5 % / 65,3 %\n• bet365 (Squawka) : Arsenal −223 ≈ 1,45 (69 %) ; plus de 2,5 buts −175 ≈ 1,57 ; les deux équipes marquent −134 ≈ 1,75\n• Modèle FootballDream : 12 % / 17 % / 71 %",
+            "ecarts": "• Proba estimée : Palace 13 % (−2,2 : 6 absents, 38 buts encaissés), nul 18 % (−1,5), Arsenal 69 % (+3,7 : écart de 25 points au classement, xG 2,46 contre 0,92)\n• Arsenal : 1/0,69 = 1,45 > 1,40 → légère surcote, pas de value\n• Palace : 1/0,13 = 7,69 > 6,00 → surcote ; nul : 1/0,18 = 5,56 > 4,70 → surcote"
+          },
+          "value_bets": [],
+          "sources": [
+            {
+              "title": "Squawka – Crystal Palace vs Arsenal, preview 27/12/26",
+              "url": "https://www.squawka.com/ca/news/premier-league/match-preview-crystal-palace-vs-arsenal-27-12-26-premier-league/"
+            },
+            {
+              "title": "FootballDream – Crystal Palace vs Arsenal GW17",
+              "url": "https://www.footballdream.in/blog/crystal-palace-vs-arsenal-gw17-premier-league-2026-27"
+            },
+            {
+              "title": "FDJ Parions Sport – Premier League",
+              "url": "https://www.pointdevente.parionssport.fdj.fr/paris-ouverts/football/premier-league/45457"
+            }
+          ]
+        },
+        {
+          "match": "Hull City - Liverpool",
+          "sport": "Football",
+          "competition": "Premier League",
+          "num": "113",
+          "time": "26/12 18h25",
+          "verdict": "La cote FDJ fait de Liverpool un net favori (61 %), mais les Reds se présentent avec au moins 5 absents dont Araujo suspendu et Van Dijk incertain, chez un promu solide à domicile (6 buts encaissés en 8 matchs). Sélection Liverpool écartée ; petite value sur Hull.",
+          "sections": {
+            "forme": "• Hull (5 derniers) : 3-2 à Crystal Palace (V), 1-1 contre Nottingham (N), 2-0 à Bournemouth (V), 2-0 contre Tottenham (V), 1-2 à Man City (D) → 3V 1N 1D, 9 buts marqués, 5 encaissés\n• Liverpool (5 derniers) : 1-1 à Everton (N), 2-1 contre Sunderland (V), 0-3 à Chelsea (D), 0-0 contre Leeds (N), 2-1 contre Tottenham (V) → 2V 2N 1D, 5 buts marqués, 6 encaissés",
+            "h2h": "• non trouvé (pas de confrontation récente en Premier League détaillée dans les sources)",
+            "dom_ext": "• Hull à domicile : 14 pts en 8 matchs, 12 buts marqués, 6 encaissés (3e meilleure défense à domicile)\n• Liverpool à l'extérieur : 14 pts en 7 matchs",
+            "enjeux": "• Hull 8e (24 pts), promu, vient de voir s'arrêter une série de 6 matchs sans défaite\n• Liverpool 4e (29 pts), course au top 4\n• Absents Liverpool : Ekitiké, Endo, Bradley, Gravenberch, Araujo (suspendu) ; Van Dijk et Leoni incertains\n• Absents Hull : McBurnie, Iroegbunam, Matazo, Stroud, Morita, Targett ; Giles incertain",
+            "stats": "• Hull : 22 buts marqués, 16 encaissés ; Liverpool : 23 marqués, 16 encaissés\n• xG attendus du match (modèle FootballDream) : Hull 1,08 – Liverpool 0,92\n• Isak 7 buts pour 8,16 xG ; Wirtz 3 buts, 6 passes décisives",
+            "cotes": "• FDJ : 1 → 5,20 ; N → 4,40 ; 2 → 1,49 (marge 9,1 %)\n• Probabilités implicites FDJ : 17,6 % / 20,8 % / 61,5 %\n• bet365 (Squawka) : Hull +425 ≈ 5,25 ; moins de 2,5 buts +130 ≈ 2,30\n• Modèle FootballDream : Hull 39 % / nul 31 % / Liverpool 30 %",
+            "ecarts": "• Proba estimée (ajustement plafonné à ±5 points) : Hull 21 % (+3,4 : 3e meilleure défense à domicile, xG favorable), nul 22,5 % (+1,7), Liverpool 56,5 % (−5 : 5 absents dont la charnière)\n• Liverpool : 1/0,565 = 1,77 > 1,49 → surcote, sélection écartée\n• Hull : 1/0,21 = 4,76 < 5,20 → value"
+          },
+          "value_bets": [
+            {
+              "type": "1N2",
+              "selection": "N°113 → 1 – Victoire Hull City",
+              "justification": "Hull a pris 14 pts en 8 matchs à domicile en n'encaissant que 6 buts ; Liverpool est privé d'au moins 5 joueurs (Araujo suspendu, Gravenberch, Ekitiké, Endo, Bradley) et Van Dijk est incertain ; le modèle FootballDream donne 39 % à Hull contre 17,6 % implicites FDJ. Avec une estimation prudente de 21 %, la cote de 5,20 dépasse 1/0,21 = 4,76.",
+              "cote": 5.2,
+              "prob_estimee": 0.21,
+              "risque": "Élevé"
+            }
+          ],
+          "sources": [
+            {
+              "title": "Squawka – Hull City vs Liverpool, preview 26/12/26",
+              "url": "https://www.squawka.com/ca/news/premier-league/match-preview-hull-city-vs-liverpool-26-12-26-premier-league/"
+            },
+            {
+              "title": "FootballDream – Hull City vs Liverpool GW17",
+              "url": "https://www.footballdream.in/blog/hull-city-vs-liverpool-gw17-premier-league-2026-27"
+            },
+            {
+              "title": "FDJ Parions Sport – Premier League",
+              "url": "https://www.pointdevente.parionssport.fdj.fr/paris-ouverts/football/premier-league/45457"
+            }
+          ]
+        },
+        {
+          "match": "Al Nasr (EAU) - Khor Fakkan",
+          "sport": "Football",
+          "competition": "D1 Emirats AU",
+          "num": "93",
+          "time": "24/12 13h45",
+          "verdict": "Al Nasr est favori à 59 % selon la FDJ mais reste sur 3 défaites d'affilée et n'a gagné qu'1 de ses 5 derniers matchs ; les 3 dernières confrontations se sont terminées par un nul. Sélection écartée du pari du jour malgré son horaire.",
+          "sections": {
+            "forme": "• Al Nasr (5 derniers) : 0-1 contre Bani Yas (D), 4-1 contre United FC (V), 1-2 à Bani Yas (D), 0-1 contre Shabab Al Ahli (D), 0-1 à Al Dhafra (D) → 1V 4D, 5 buts marqués, 6 encaissés\n• Khor Fakkan (5 derniers) : 3-2 contre Al Dhafra (V), 2-1 à Hatta (V), 1-1 contre Al Jazira (N), 2-2 à Sharjah (N), 4-5 contre Ajman (D) → 2V 2N 1D, 12 buts marqués, 11 encaissés",
+            "h2h": "• 22/02/2026 : Al Nasr 2-2 Khor Fakkan\n• 17/01/2026 : Khor Fakkan 0-0 Al Nasr\n• 03/05/2025 : Khor Fakkan 3-3 Al Nasr\n• 15/12/2024 : Al Nasr 3-1 Khor Fakkan\n• 13/05/2024 : Al Nasr 2-1 Khor Fakkan",
+            "dom_ext": "• Al Nasr à domicile : 3V 1N 2D\n• Khor Fakkan à l'extérieur : 1V 1N 2D",
+            "enjeux": "• Al Nasr 9e (11 pts, 13-12), Khor Fakkan 10e (9 pts, 16-24) sur 14 : match de milieu de tableau\n• Al Nasr doit stopper une série de 3 défaites\n• Absents : non trouvé",
+            "stats": "• Al Nasr : 1,3 but marqué et 1,2 encaissé par match\n• Khor Fakkan : 1,6 marqué et 2,4 encaissés par match ; 4 buts par match en moyenne dans ses rencontres (RatingBet)\n• xG : non trouvé",
+            "cotes": "• FDJ : 1 → 1,46 ; N → 4,00 ; 2 → 4,45 (marge 16 %)\n• Probabilités implicites FDJ : 59,1 % / 21,6 % / 19,4 %\n• Autre bookmaker (RatingBet) : 1,47 / 4,30 / 5,20",
+            "ecarts": "• Proba estimée : Al Nasr 54 % (−5 : 3 défaites d'affilée, 1 but en 3 matchs), nul 25 % (+3,4 : 3 H2H nuls de suite), Khor Fakkan 21 % (+1,6)\n• Al Nasr : 1/0,54 = 1,85 > 1,46 → surcote, sélection écartée\n• Nul : 1/0,25 = 4,00 = cote → pas de value"
+          },
+          "value_bets": [],
+          "sources": [
+            {
+              "title": "DailySports – Al-Nasr SC vs Khorfakkan",
+              "url": "https://dailysports.net/stat/football/al-nasr-sc-vs-khorfakkan/"
+            },
+            {
+              "title": "RatingBet – Al Nasr vs Khor Fakkan, 24/12/2026",
+              "url": "https://ratingbet.com/predictions/al-nasr-dubai-vs-khor-fakkan-prediction-teams-form-analysis-possible-lineups-on-december-24-2026/"
+            },
+            {
+              "title": "FDJ Parions Sport – Football",
+              "url": "https://www.pointdevente.parionssport.fdj.fr/paris-ouverts/football"
+            }
+          ]
+        }
+      ],
+      "excluded": [
+        {
+          "match": "Al Nasr (EAU) - Khor Fakkan",
+          "reason": "Favori en série de 3 défaites, 1 victoire en 5 matchs ; 3 derniers H2H nuls."
+        },
+        {
+          "match": "Hull City - Liverpool",
+          "reason": "Liverpool privé d'au moins 5 joueurs (Araujo suspendu, Gravenberch, Ekitiké…), Van Dijk incertain ; Hull solide à domicile."
+        }
+      ],
+      "notes": "Pas de combiné du jour : aucun match des 8 compétitions majeures ne se joue dans les 48 prochaines heures (la Premier League reprend le 26/12 à 13h25, la Serie A le 02/01). Les matchs de Premier League et de Serie A relevés sont dans « matches » pour composer un combiné vous-même. Le pari du jour (Arsenal à Crystal Palace) est la sélection la plus probable du relevé ; son résultat ne sera connu que le 27/12 au soir."
+    },
+    {
+      "date": "2026-12-23",
+      "generated_at": "2026-12-23T11:04:52+01:00",
+      "status": "void",
+      "pari": {
+        "legs": [
+          {
+            "competition": "D1 Emirats AU",
             "form": "Ajman : VNDNDD ; Al Wasl : NVVVV",
-            "note": "Al Wasl 2e (23 pts en 11 matchs, +14) ; Ajman 6e, sans victoire à domicile depuis octobre"
+            "label": "Victoire Al Wasl",
+            "match": "Ajman - Al Wasl",
+            "note": "Al Wasl 2e (23 pts en 11 matchs, +14) ; Ajman 6e, sans victoire à domicile depuis octobre",
+            "num": "621",
+            "odds": 1.4,
+            "pick": "2",
+            "prob": 0.64,
+            "time": "23/12 16h30"
           }
         ],
-        "why": "Al Wasl, 2e de la Pro League (7 victoires en 11 matchs, +14), a gagné 4 de ses 5 derniers matchs et se déplace chez Ajman, qui encaisse 2,4 buts par match et n'a plus gagné à domicile depuis octobre. C'est la sélection la plus probable du jour après analyse (64 %), devant Berkane, qui a fait 5 nuls en 8 matchs. Principal risque : la cote de 1,40 n'offre pas de value, et Ajman marque souvent (2 buts par match). Aucune compétition majeure ne joue aujourd'hui."
+        "odds": 1.4,
+        "prob": 0.64,
+        "status": "lost",
+        "why": "Al Wasl, 2e de la Pro League (7 victoires en 11 matchs, +14), a gagné 4 de ses 5 derniers matchs et se déplace chez Ajman, qui encaisse 2,4 buts par match et n'a plus gagné à domicile depuis octobre. C'est la sélection la plus probable du jour après analyse (64 %), devant Berkane, qui a fait 5 nuls en 8 matchs. Principal risque : la cote de 1,40 n'offre pas de value, et Ajman marque souvent (2 buts par match). Aucune compétition majeure ne joue aujourd'hui.",
+        "result_note": "Ajman 2-2 Al Wasl ✗"
       },
       "combo": null,
       "combo2": null,
@@ -743,7 +1453,8 @@
         }
       ],
       "notes": "Pas de combiné du jour : aucun match des 8 compétitions majeures ne se joue dans les 48 prochaines heures (trêve de Noël ; reprise de la Premier League le 26/12, de la Serie A le 02/01). Les matchs de Premier League et de Serie A relevés sont dans « matches » pour régler la page vous-même. Le pari du jour vient de la D1 des Émirats ; le principal risque est l'attaque d'Ajman, qui marque 2 buts par match.",
-      "odds_updated_at": "2026-12-23T18:49:34+01:00"
+      "odds_updated_at": "2026-12-23T18:49:34+01:00",
+      "result_note": "Pas de combiné ce jour-là"
     },
     {
       "date": "2026-12-19",
