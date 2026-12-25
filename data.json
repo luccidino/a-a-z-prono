@@ -1,5 +1,5 @@
 {
-  "exported_at": "2026-12-25T14:50:37+01:00",
+  "exported_at": "2026-12-25T18:49:31+01:00",
   "days": [
     {
       "date": "2026-12-25",
@@ -554,18 +554,18 @@
           "time": "03/01 20h40"
         },
         {
-          "match": "KV Kortrijk - Cercle Bruges",
           "competition": "D1 Belgique",
-          "num": "597",
-          "time": "26/12 15h55",
-          "o1": 2.15,
-          "oN": 3.35,
-          "o2": 2.55,
-          "p1": 0.402,
-          "pN": 0.258,
-          "p2": 0.339,
+          "major": false,
           "margin": 0.156,
-          "major": false
+          "match": "KV Kortrijk - Cercle Bruges",
+          "num": "597",
+          "o1": 2.15,
+          "o2": 2.55,
+          "oN": 3.35,
+          "p1": 0.402,
+          "p2": 0.339,
+          "pN": 0.258,
+          "time": "26/12 15h55"
         }
       ],
       "analyses": [
@@ -710,7 +710,7 @@
         }
       ],
       "notes": "Pas de combiné conseillé : le 25/12 ne compte aucun match des compétitions majeures, et dans les 48 heures seuls les matchs de Premier League du 26/12 sont disponibles ; une seule sélection (Liverpool à Hull) dépassait 60 % et elle est contredite par l'analyse. Le relevé FDJ de ce matin n'a pas pu être fait (site inaccessible depuis cette session) : les cotes utilisées sont celles du relevé FDJ du 24/12 à 18h49, à vérifier au point de vente. Le pari du jour (Arsenal à Crystal Palace, 27/12) est le même qu'hier.",
-      "odds_updated_at": "2026-12-25T14:49:40+01:00"
+      "odds_updated_at": "2026-12-25T18:49:31+01:00"
     },
     {
       "date": "2026-12-24",
