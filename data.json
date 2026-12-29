@@ -1,14 +1,898 @@
 {
-  "exported_at": "2026-12-28T17:50:13Z",
+  "exported_at": "2026-12-29T11:05:39+01:00",
   "days": [
+    {
+      "date": "2026-12-29",
+      "generated_at": "2026-12-29T11:05:16+01:00",
+      "status": "pending",
+      "pari": {
+        "odds": 1.38,
+        "prob": 0.66,
+        "status": "pending",
+        "legs": [
+          {
+            "match": "West Bromwich - Preston",
+            "competition": "Championship",
+            "num": "175",
+            "time": "29/12 20h40",
+            "pick": "1",
+            "label": "Victoire West Bromwich",
+            "odds": 1.38,
+            "prob": 0.66,
+            "form": "WBA : NVDNV (0-0, 2-0, 0-1, 1-1, 2-0) ; Preston : NNDDN (1-1, 1-1, 1-3, 0-1, 1-1)",
+            "note": "WBA 3e (43 pts), 1 seule défaite à domicile ; Preston 24e (16 pts), 1 victoire en 11 déplacements ; Nzingoula (WBA) suspendu"
+          }
+        ],
+        "why": "West Bromwich, 3e de Championship (43 pts, une seule défaite à domicile), reçoit Preston, dernier (16 pts, 1 victoire en 11 déplacements, 6 matchs sans victoire) ; WBA est invaincu depuis 8 confrontations face à Preston et les bookmakers anglais le cotent entre 1,44 et 1,46. C'est le candidat le plus probable parmi les matchs d'aujourd'hui (66 % estimés), devant City à Everton (59 %). Principaux risques : WBA n'a marqué que 5 buts en 5 matchs, joue sans Nzingoula (suspendu) ni Bany, et le modèle Foresportia ne lui donne que 47 %."
+      },
+      "combo": null,
+      "combo2": null,
+      "alternatives": [],
+      "matches": [
+        {
+          "match": "Hull City - Leeds Utd",
+          "competition": "Premier League",
+          "major": true,
+          "num": "447",
+          "time": "29/12 20h25",
+          "o1": 4.4,
+          "oN": 3.5,
+          "o2": 1.74,
+          "p1": 0.209,
+          "pN": 0.263,
+          "p2": 0.528,
+          "margin": 0.088
+        },
+        {
+          "match": "Tottenham - Brighton Hove",
+          "competition": "Premier League",
+          "major": true,
+          "num": "448",
+          "time": "29/12 20h25",
+          "o1": 3.25,
+          "oN": 3.5,
+          "o2": 2.15,
+          "p1": 0.291,
+          "pN": 0.27,
+          "p2": 0.439,
+          "margin": 0.059
+        },
+        {
+          "match": "Birmingham - Cardiff",
+          "competition": "Championship",
+          "major": false,
+          "num": "176",
+          "time": "29/12 20h55",
+          "o1": 1.72,
+          "oN": 3.9,
+          "o2": 3.3,
+          "p1": 0.51,
+          "pN": 0.225,
+          "p2": 0.266,
+          "margin": 0.141
+        },
+        {
+          "match": "Southampton - West Ham",
+          "competition": "Championship",
+          "major": false,
+          "num": "177",
+          "time": "29/12 21h10",
+          "o1": 2.35,
+          "oN": 3.4,
+          "o2": 2.35,
+          "p1": 0.372,
+          "pN": 0.257,
+          "p2": 0.372,
+          "margin": 0.145
+        },
+        {
+          "match": "Everton - Man. City",
+          "competition": "Premier League",
+          "major": true,
+          "num": "454",
+          "time": "29/12 21h10",
+          "o1": 5.2,
+          "oN": 4.4,
+          "o2": 1.57,
+          "p1": 0.182,
+          "pN": 0.215,
+          "p2": 0.603,
+          "margin": 0.057,
+          "q1": 0.19,
+          "qN": 0.22,
+          "q2": 0.59,
+          "form": "Everton : DDNDD (0-2, 1-2, 2-2, 1-2, 1-1) ; City : VNNVV (2-0, 1-1, 3-3, 2-1, 2-1)",
+          "note": "Everton sans victoire en 7 matchs de PL, Norgaard absent ; City : seul Kovacic blessé"
+        },
+        {
+          "match": "Benfica - Sporting",
+          "competition": "Liga Portugal",
+          "major": false,
+          "num": "504",
+          "time": "29/12 21h40",
+          "o1": 1.63,
+          "oN": 3.7,
+          "o2": 4.1,
+          "p1": 0.544,
+          "pN": 0.24,
+          "p2": 0.216,
+          "margin": 0.128
+        },
+        {
+          "match": "Casa Pia - Famalicao",
+          "competition": "Liga Portugal",
+          "major": false,
+          "num": "505",
+          "time": "29/12 19h40",
+          "o1": 2.65,
+          "oN": 3.1,
+          "o2": 2.35,
+          "p1": 0.335,
+          "pN": 0.287,
+          "p2": 0.378,
+          "margin": 0.125
+        },
+        {
+          "match": "Wrexham - Blackburn",
+          "competition": "Championship",
+          "major": false,
+          "num": "167",
+          "time": "29/12 18h55",
+          "o1": 1.7,
+          "oN": 3.2,
+          "o2": 4.1,
+          "p1": 0.514,
+          "pN": 0.273,
+          "p2": 0.213,
+          "margin": 0.145
+        },
+        {
+          "match": "Bristol City - Stoke City",
+          "competition": "Championship",
+          "major": false,
+          "num": "168",
+          "time": "29/12 20h40",
+          "o1": 2.85,
+          "oN": 3.1,
+          "o2": 2.15,
+          "p1": 0.308,
+          "pN": 0.283,
+          "p2": 0.409,
+          "margin": 0.139
+        },
+        {
+          "match": "Burnley - Lincoln",
+          "competition": "Championship",
+          "major": false,
+          "num": "169",
+          "time": "29/12 20h40",
+          "o1": 2.05,
+          "oN": 3.2,
+          "o2": 3.0,
+          "p1": 0.43,
+          "pN": 0.276,
+          "p2": 0.294,
+          "margin": 0.134
+        },
+        {
+          "match": "Derby - Sheffield Utd",
+          "competition": "Championship",
+          "major": false,
+          "num": "170",
+          "time": "29/12 20h40",
+          "o1": 3.1,
+          "oN": 3.1,
+          "o2": 2.0,
+          "p1": 0.282,
+          "pN": 0.282,
+          "p2": 0.437,
+          "margin": 0.145
+        },
+        {
+          "match": "Middlesbrough - Bolton",
+          "competition": "Championship",
+          "major": false,
+          "num": "171",
+          "time": "29/12 20h40",
+          "o1": 1.31,
+          "oN": 4.7,
+          "o2": 6.0,
+          "p1": 0.668,
+          "pN": 0.186,
+          "p2": 0.146,
+          "margin": 0.143,
+          "q1": 0.62,
+          "qN": 0.21,
+          "q2": 0.17,
+          "form": "Middlesbrough : NVVVD (1-1, 2-0, 3-1, 1-0, 0-1) ; Bolton : VVVDV (3-1, 2-1, 1-0, 2-3, 2-1)",
+          "note": "Middlesbrough sans Lankshear (4 buts en 5 matchs sans lui) ; Bolton 15 pts sur ses 6 derniers matchs"
+        },
+        {
+          "match": "Millwall - Portsmouth",
+          "competition": "Championship",
+          "major": false,
+          "num": "172",
+          "time": "29/12 20h40",
+          "o1": 1.86,
+          "oN": 3.1,
+          "o2": 3.6,
+          "p1": 0.472,
+          "pN": 0.283,
+          "p2": 0.244,
+          "margin": 0.138
+        },
+        {
+          "match": "Norwich - Charlton",
+          "competition": "Championship",
+          "major": false,
+          "num": "173",
+          "time": "29/12 20h40",
+          "o1": 1.47,
+          "oN": 4.0,
+          "o2": 4.8,
+          "p1": 0.597,
+          "pN": 0.22,
+          "p2": 0.183,
+          "margin": 0.139
+        },
+        {
+          "match": "Watford - Wolverhampton",
+          "competition": "Championship",
+          "major": false,
+          "num": "174",
+          "time": "29/12 20h40",
+          "o1": 4.4,
+          "oN": 3.7,
+          "o2": 1.55,
+          "p1": 0.199,
+          "pN": 0.237,
+          "p2": 0.565,
+          "margin": 0.143
+        },
+        {
+          "match": "West Bromwich - Preston",
+          "competition": "Championship",
+          "major": false,
+          "num": "175",
+          "time": "29/12 20h40",
+          "o1": 1.38,
+          "oN": 4.1,
+          "o2": 5.8,
+          "p1": 0.635,
+          "pN": 0.214,
+          "p2": 0.151,
+          "margin": 0.141,
+          "q1": 0.66,
+          "qN": 0.21,
+          "q2": 0.13,
+          "form": "WBA : NVDNV (0-0, 2-0, 0-1, 1-1, 2-0) ; Preston : NNDDN (1-1, 1-1, 1-3, 0-1, 1-1)",
+          "note": "WBA 3e (43 pts), 1 seule défaite à domicile ; Preston 24e (16 pts), 1 victoire en 11 déplacements ; Nzingoula (WBA) suspendu"
+        },
+        {
+          "match": "Swansea - Queens Park R.",
+          "competition": "Championship",
+          "major": false,
+          "num": "654",
+          "time": "29/12 20h40",
+          "o1": 1.88,
+          "oN": 3.4,
+          "o2": 3.1,
+          "p1": 0.463,
+          "pN": 0.256,
+          "p2": 0.281,
+          "margin": 0.149
+        },
+        {
+          "match": "Penafiel - Amarante FC",
+          "competition": "D2 Portugal",
+          "major": false,
+          "num": "283",
+          "time": "29/12 18h55",
+          "o1": 2.05,
+          "oN": 3.1,
+          "o2": 3.0,
+          "p1": 0.427,
+          "pN": 0.282,
+          "p2": 0.291,
+          "margin": 0.144
+        },
+        {
+          "match": "Coventry - Brentford",
+          "competition": "Premier League",
+          "major": true,
+          "num": "456",
+          "time": "30/12 20h25",
+          "o1": 4.0,
+          "oN": 3.8,
+          "o2": 1.7,
+          "p1": 0.227,
+          "pN": 0.239,
+          "p2": 0.534,
+          "margin": 0.101
+        },
+        {
+          "match": "Crystal Palace - Bournemouth",
+          "competition": "Premier League",
+          "major": true,
+          "num": "453",
+          "time": "30/12 20h25",
+          "o1": 3.3,
+          "oN": 3.6,
+          "o2": 1.92,
+          "p1": 0.275,
+          "pN": 0.252,
+          "p2": 0.473,
+          "margin": 0.102
+        },
+        {
+          "match": "Fulham - Arsenal",
+          "competition": "Premier League",
+          "major": true,
+          "num": "451",
+          "time": "30/12 20h25",
+          "o1": 5.8,
+          "oN": 4.3,
+          "o2": 1.44,
+          "p1": 0.157,
+          "pN": 0.212,
+          "p2": 0.632,
+          "margin": 0.099,
+          "q1": 0.16,
+          "qN": 0.22,
+          "q2": 0.62,
+          "form": "Fulham : DDDNN (0-4, 0-3, 0-2, 2-2, 1-1) ; Arsenal : NVVNN (1-1, 3-2, 4-1, 1-1, 1-1)",
+          "note": "Fulham sans Robinson ni Charles (suspendus) ; Arsenal sans Saka (incertain), 4 nuls de suite à l'extérieur"
+        },
+        {
+          "match": "Man. United - Sunderland",
+          "competition": "Premier League",
+          "major": true,
+          "num": "452",
+          "time": "30/12 20h25",
+          "o1": 1.51,
+          "oN": 4.1,
+          "o2": 5.1,
+          "p1": 0.601,
+          "pN": 0.221,
+          "p2": 0.178,
+          "margin": 0.102,
+          "q1": 0.56,
+          "qN": 0.24,
+          "q2": 0.2,
+          "form": "Man United : VDDVD (2-0 vs Forest le 27/12) ; Sunderland : VNVDV (2-0 à Everton le 26/12)",
+          "note": "Man United 17e (14 pts) sans Yoro, Baleba, Ugarte, Sesko ; Sunderland 15e (17 pts) sans Angulo (suspendu), Brobbey, Talbi"
+        },
+        {
+          "match": "Newcastle - Nottingham F.",
+          "competition": "Premier League",
+          "major": true,
+          "num": "455",
+          "time": "30/12 20h25",
+          "o1": 2.0,
+          "oN": 3.4,
+          "o2": 3.3,
+          "p1": 0.456,
+          "pN": 0.268,
+          "p2": 0.276,
+          "margin": 0.097
+        },
+        {
+          "match": "Aston Villa - Liverpool",
+          "competition": "Premier League",
+          "major": true,
+          "num": "449",
+          "time": "30/12 21h10",
+          "o1": 2.5,
+          "oN": 3.7,
+          "o2": 2.3,
+          "p1": 0.362,
+          "pN": 0.245,
+          "p2": 0.393,
+          "margin": 0.105
+        },
+        {
+          "match": "Ipswich - Chelsea",
+          "competition": "Premier League",
+          "major": true,
+          "num": "450",
+          "time": "30/12 21h10",
+          "o1": 4.4,
+          "oN": 4.2,
+          "o2": 1.57,
+          "p1": 0.206,
+          "pN": 0.216,
+          "p2": 0.578,
+          "margin": 0.102,
+          "q1": 0.2,
+          "qN": 0.22,
+          "q2": 0.58,
+          "form": "Ipswich : NDDDD (0-0, 0-4, 0-3, 1-2, 0-2) ; Chelsea : VDNVV (3-1, 0-2, 3-3, 3-0, 2-1)",
+          "note": "Chelsea sans James, Hato, Anselmino, Emegha, Colwill (suspendu) ; Ipswich 1 but marqué en 5 matchs"
+        },
+        {
+          "match": "Estoril Praia - Alverca FC",
+          "competition": "Liga Portugal",
+          "major": false,
+          "num": "994",
+          "time": "30/12 21h10",
+          "o1": 2.35,
+          "oN": 3.2,
+          "o2": 2.55,
+          "p1": 0.377,
+          "pN": 0.277,
+          "p2": 0.347,
+          "margin": 0.13
+        },
+        {
+          "match": "Benfica B - Sporting B",
+          "competition": "D2 Portugal",
+          "major": false,
+          "num": "648",
+          "time": "30/12 18h55",
+          "o1": 2.1,
+          "oN": 3.2,
+          "o2": 2.65,
+          "p1": 0.408,
+          "pN": 0.268,
+          "p2": 0.324,
+          "margin": 0.166
+        },
+        {
+          "match": "Feirense - CD Tondela",
+          "competition": "D2 Portugal",
+          "major": false,
+          "num": "649",
+          "time": "30/12 18h55",
+          "o1": 4.0,
+          "oN": 3.2,
+          "o2": 1.69,
+          "p1": 0.217,
+          "pN": 0.271,
+          "p2": 0.513,
+          "margin": 0.154
+        },
+        {
+          "match": "Lusitania - Uniao Leiria",
+          "competition": "D2 Portugal",
+          "major": false,
+          "num": "650",
+          "time": "30/12 21h10",
+          "o1": 2.05,
+          "oN": 3.2,
+          "o2": 2.75,
+          "p1": 0.419,
+          "pN": 0.268,
+          "p2": 0.312,
+          "margin": 0.164
+        },
+        {
+          "match": "Brisbane Roar - Perth Glory",
+          "competition": "D1 Australie",
+          "major": false,
+          "num": "663",
+          "time": "30/12 09h35",
+          "o1": 1.81,
+          "oN": 3.45,
+          "o2": 3.45,
+          "p1": 0.488,
+          "pN": 0.256,
+          "p2": 0.256,
+          "margin": 0.132
+        },
+        {
+          "match": "Aberdeen - Motherwell",
+          "competition": "D1 Ecosse",
+          "major": false,
+          "num": "635",
+          "time": "30/12 20h40",
+          "o1": 1.92,
+          "oN": 3.4,
+          "o2": 2.9,
+          "p1": 0.449,
+          "pN": 0.254,
+          "p2": 0.297,
+          "margin": 0.16
+        },
+        {
+          "match": "Dundee Utd - Celtic",
+          "competition": "D1 Ecosse",
+          "major": false,
+          "num": "636",
+          "time": "30/12 20h40",
+          "o1": 4.7,
+          "oN": 4.4,
+          "o2": 1.38,
+          "p1": 0.183,
+          "pN": 0.195,
+          "p2": 0.622,
+          "margin": 0.165,
+          "q1": 0.16,
+          "qN": 0.19,
+          "q2": 0.65,
+          "form": "Dundee Utd : VDDNN (4-0, 0-2, 0-4, 1-1, 1-1) ; Celtic : VVVVV (3-0, 2-1, 5-1, 1-0, 3-1)",
+          "note": "Celtic 2e (44 pts), 7 victoires en 9 déplacements ; Dundee Utd 4e (29 pts), 16 buts encaissés à domicile"
+        },
+        {
+          "match": "Hibernian - St Mirren",
+          "competition": "D1 Ecosse",
+          "major": false,
+          "num": "637",
+          "time": "30/12 20h40",
+          "o1": 1.56,
+          "oN": 3.6,
+          "o2": 4.1,
+          "p1": 0.551,
+          "pN": 0.239,
+          "p2": 0.21,
+          "margin": 0.163
+        },
+        {
+          "match": "Kilmarnock - Falkirk",
+          "competition": "D1 Ecosse",
+          "major": false,
+          "num": "638",
+          "time": "30/12 20h40",
+          "o1": 1.9,
+          "oN": 3.4,
+          "o2": 2.9,
+          "p1": 0.452,
+          "pN": 0.252,
+          "p2": 0.296,
+          "margin": 0.165
+        },
+        {
+          "match": "Rangers - Dundee FC",
+          "competition": "D1 Ecosse",
+          "major": false,
+          "num": "639",
+          "time": "30/12 20h40",
+          "o1": 1.08,
+          "oN": 6.8,
+          "o2": 12.0,
+          "p1": 0.801,
+          "pN": 0.127,
+          "p2": 0.072,
+          "margin": 0.156
+        },
+        {
+          "match": "St Johnstone - Hearts",
+          "competition": "D1 Ecosse",
+          "major": false,
+          "num": "640",
+          "time": "30/12 20h40",
+          "o1": 4.6,
+          "oN": 4.0,
+          "o2": 1.44,
+          "p1": 0.187,
+          "pN": 0.215,
+          "p2": 0.598,
+          "margin": 0.162
+        },
+        {
+          "match": "Al Ettifaq - Al Feiha",
+          "competition": "D1 Ar.Saoudite",
+          "major": false,
+          "num": "657",
+          "time": "31/12 14h05",
+          "o1": 1.72,
+          "oN": 3.4,
+          "o2": 3.4,
+          "p1": 0.497,
+          "pN": 0.251,
+          "p2": 0.251,
+          "margin": 0.17
+        },
+        {
+          "match": "Al Kholood - Al Hazem",
+          "competition": "D1 Ar.Saoudite",
+          "major": false,
+          "num": "659",
+          "time": "31/12 16h05",
+          "o1": 1.82,
+          "oN": 3.35,
+          "o2": 3.1,
+          "p1": 0.469,
+          "pN": 0.255,
+          "p2": 0.276,
+          "margin": 0.171
+        },
+        {
+          "match": "Al Ittihad FC - Al Taawon",
+          "competition": "D1 Ar.Saoudite",
+          "major": false,
+          "num": "658",
+          "time": "31/12 17h55",
+          "o1": 1.41,
+          "oN": 3.95,
+          "o2": 4.8,
+          "p1": 0.606,
+          "pN": 0.216,
+          "p2": 0.178,
+          "margin": 0.171
+        },
+        {
+          "match": "Central Coast - Melbourne City",
+          "competition": "D1 Australie",
+          "major": false,
+          "num": "633",
+          "time": "31/12 08h55",
+          "o1": 4.45,
+          "oN": 3.65,
+          "o2": 1.56,
+          "p1": 0.197,
+          "pN": 0.24,
+          "p2": 0.562,
+          "margin": 0.14
+        },
+        {
+          "match": "Auckland FC - Adelaide FC",
+          "competition": "D1 Australie",
+          "major": false,
+          "num": "634",
+          "time": "31/12 23h55",
+          "o1": 1.81,
+          "oN": 3.8,
+          "o2": 3.0,
+          "p1": 0.481,
+          "pN": 0.229,
+          "p2": 0.29,
+          "margin": 0.149
+        },
+        {
+          "match": "Leeds Utd - Everton",
+          "competition": "Premier League",
+          "major": true,
+          "num": "148",
+          "time": "01/01 20h55",
+          "o1": 1.82,
+          "oN": 3.3,
+          "o2": 4.0,
+          "p1": 0.498,
+          "pN": 0.275,
+          "p2": 0.227,
+          "margin": 0.102
+        }
+      ],
+      "analyses": [
+        {
+          "match": "West Bromwich - Preston",
+          "sport": "Football",
+          "competition": "Championship",
+          "num": "175",
+          "time": "29/12 20h40",
+          "verdict": "West Bromwich, 3e et très solide à domicile, reçoit le dernier du championnat, qui n'a gagné qu'une fois à l'extérieur : favori logique (66 % estimés), mais la cote FDJ de 1,38 est plus basse que chez les bookmakers anglais et n'offre pas de value.",
+          "sections": {
+            "forme": "• WBA (5 derniers) : 0-0 à Lincoln, 2-0 vs Sheffield Utd, 0-1 à Stoke, 1-1 vs Cardiff, 2-0 à Portsmouth → 2V 2N 1D, 5 buts marqués, 2 encaissés\n• Preston (5 derniers) : 1-1 vs Derby, 1-1 à Swansea, 1-3 vs Middlesbrough, 0-1 vs Portsmouth, 1-1 à Burnley → 0V 3N 2D, 4 marqués, 7 encaissés ; 6 matchs sans victoire",
+            "h2h": "• 24/10/2026 : Preston 1-1 WBA\n• 18/04/2026 : Preston 0-2 WBA\n• 18/10/2025 : WBA 2-1 Preston\n• 01/01/2025 : WBA 3-1 Preston\n• 30/11/2024 : Preston 1-1 WBA\n• WBA invaincu depuis 8 confrontations",
+            "dom_ext": "• WBA à domicile : 1 seule défaite cette saison (Birmingham, octobre), 6 matchs sans défaite à The Hawthorns depuis\n• Preston à l'extérieur : 1 victoire en 11 déplacements, mais 4 matchs sans défaite (1V 3N) hors de ses bases",
+            "enjeux": "• WBA 3e (43 pts en 23 matchs), à 2 pts du leader Middlesbrough : course à la montée directe\n• Preston 24e (16 pts), à 4 pts du maintien\n• WBA : Nzingoula suspendu, Bany blessé, Price incertain ; Townsend, Collyer, Pereira de retour en janvier\n• Preston : Hughes incertain (genou) ; McCann et Erabi de retour",
+            "stats": "• Buts : WBA 34 marqués / 20 encaissés ; Preston 23 / 39 (Toffeeweb)\n• Buts attendus du modèle Foresportia : WBA 1,44 – Preston 0,91 ; Elo 1571 vs 1361\n• Modèle Foresportia : 47,4 % / 30,6 % / 22,1 % (stabilité faible)\n• xG réels : non trouvé",
+            "cotes": "• FDJ : 1 = 1.38 (63.5 %) ; N = 4.10 (21.4 %) ; 2 = 5.80 (15.1 %) ; marge 14.1 %\n• Smarkets : 1,46 / 4,80 / 8,80 (≈ 68 % / 21 % / 11 %) ; Coral : WBA 1,44",
+            "ecarts": "• Probabilités estimées : 1 = 66 % ; N = 21 % ; 2 = 13 %\n• Ajustement +2,5 pts pour WBA : marché anglais à 68 %, Preston 1 victoire en 11 déplacements, h2h favorable ; limité par l'attaque peu prolifique (1 but/match sur 5 matchs) et le modèle Foresportia à 47 %\n• 1 : cote 1.38 vs cote juste 1.52 → surcote\n• N : cote 4.10 vs cote juste 4.76 → surcote\n• 2 : cote 5.80 vs cote juste 7.69 → surcote\n• Pas de value : la FDJ paie moins que la cote juste"
+          },
+          "value_bets": [],
+          "sources": [
+            {
+              "title": "Sports Mole – West Brom vs Preston : prediction, team news, lineups",
+              "url": "https://www.sportsmole.co.uk/football/west-brom-albion/preview/west-brom-vs-preston-prediction-team-news-lineups_611914.html"
+            },
+            {
+              "title": "Toffeeweb – West Brom v Preston : preview, betting tips and best odds",
+              "url": "https://www.toffeeweb.com/west-bromwich-albion-v-preston-north-end-betting-tips-championship-29-12/"
+            },
+            {
+              "title": "Foresportia – West Bromwich Albion vs Preston prediction",
+              "url": "https://www.foresportia.com/en/prediction/championship/west-bromwich-albion-preston-north-end-2026-12-29/"
+            }
+          ]
+        },
+        {
+          "match": "Everton - Man. City",
+          "sport": "Football",
+          "competition": "Premier League",
+          "num": "454",
+          "time": "29/12 21h10",
+          "verdict": "City, vainqueur à Newcastle, affronte un Everton sans victoire depuis 7 matchs de Premier League et qui encaisse deux buts à chaque match : 59 % estimés, pas de value à 1,57.",
+          "sections": {
+            "forme": "• Everton (5 derniers) : 0-2 vs Sunderland (26/12), 1-2 à Nottingham, 1-2 à Brighton, 2-2 vs Fulham, 1-2 à Aston Villa → 0V 1N 4D, 5 marqués, 10 encaissés\n• City (5 derniers) : 2-1 à Newcastle (26/12), 2-1 vs Hull, 3-3 vs Chelsea, 1-1 à Brentford, 2-0 vs Leeds → 3V 2N, 10 marqués, 6 encaissés",
+            "h2h": "• Non trouvé dans les sources consultées aujourd'hui",
+            "dom_ext": "• Everton à domicile : 1-1 vs Liverpool, 2-2 vs Fulham, 0-2 vs Sunderland\n• City à l'extérieur : 4 victoires sur ses 8 derniers déplacements (2-2 à Arsenal, 1-1 à Brentford, 2-1 à Newcastle)",
+            "enjeux": "• City 2e (37 pts en 18 matchs), à 4 pts d'Arsenal\n• Everton 14e (18 pts), à 5 pts de la relégation\n• Everton : Norgaard absent jusqu'au printemps, Grealish inéligible (prêté par City) ; Garner : retour de suspension selon Sports Mole, absent selon Squawka\n• City : seul Kovacic blessé ; Donnarumma (4 erreurs menant à un but) pourrait céder sa place",
+            "stats": "• Haaland 16 buts (30 tirs cadrés), 47 % des buts de City ; Barry 7 buts mais 22 grosses occasions manquées (Sports Mole)\n• Everton a encaissé 2 buts lors de chacun de ses 5 derniers matchs\n• Modèle Squawka : City 49 %\n• xG : non trouvé",
+            "cotes": "• FDJ : 1 = 5.20 (18.2 %) ; N = 4.40 (21.5 %) ; 2 = 1.57 (60.3 %) ; marge 5.7 %\n• bet365 : City -163 (≈ 1,61, ≈ 62 % brut)",
+            "ecarts": "• Probabilités estimées : 1 = 19 % ; N = 22 % ; 2 = 59 %\n• Ajustement -1 pt pour City : modèle Squawka à 49 %, seulement 4 victoires sur 8 déplacements ; en partie compensé par la série d'Everton (0 victoire en 7)\n• 1 : cote 5.20 vs cote juste 5.26 → surcote\n• N : cote 4.40 vs cote juste 4.55 → surcote\n• 2 : cote 1.57 vs cote juste 1.69 → surcote\n• Pas de value"
+          },
+          "value_bets": [],
+          "sources": [
+            {
+              "title": "Sports Mole – Everton vs Man City : prediction, team news, lineups",
+              "url": "https://www.sportsmole.co.uk/football/everton/title-race/preview/everton-vs-man-city-prediction-team-news-lineups_611903.html"
+            },
+            {
+              "title": "Squawka – Match preview Everton vs Manchester City",
+              "url": "https://www.squawka.com/ca/news/premier-league/match-preview-everton-vs-manchester-city-29-12-26-premier-league/"
+            }
+          ]
+        },
+        {
+          "match": "Fulham - Arsenal",
+          "sport": "Football",
+          "competition": "Premier League",
+          "num": "451",
+          "time": "30/12 20h25",
+          "verdict": "Le leader affronte un Fulham décimé et sur trois défaites sans marquer, mais Arsenal reste sur quatre nuls de suite à l'extérieur : 62 % estimés, pas de value à 1,44.",
+          "sections": {
+            "forme": "• Fulham (5 derniers) : 0-4 vs Brighton, 0-3 à Leeds, 0-2 vs Brentford, 2-2 à Everton, 1-1 à Tottenham → 0V 2N 3D, 3 marqués, 12 encaissés\n• Arsenal (5 derniers) : 1-1 à Crystal Palace (27/12), 3-2 vs Man United, 4-1 vs Bournemouth, 1-1 à Tottenham, 1-1 à Brentford → 2V 3N, 10 marqués, 6 encaissés",
+            "h2h": "• Non trouvé dans les sources consultées aujourd'hui",
+            "dom_ext": "• Fulham à domicile : 0-4 vs Brighton, 0-2 vs Brentford lors des 2 dernières réceptions\n• Arsenal à l'extérieur : 4 nuls lors des 4 derniers déplacements",
+            "enjeux": "• Arsenal 1er avec 4 pts d'avance : course au titre\n• Fulham 18e (13 pts), en zone de relégation\n• Fulham : Robinson et Charles suspendus ; Sessegnon, Bobb, King, Lecomte absents\n• Arsenal : Saka gros doute (cuisse), Kepa indisponible (raisons familiales) ; aucun suspendu ; 3 jours de repos après Palace",
+            "stats": "• Havertz 7 buts (14 tirs cadrés) ; Muniz 4 buts pour Fulham ; Iwobi 29 occasions créées (Squawka)\n• Modèle Squawka : Arsenal 59 %\n• xG : non trouvé",
+            "cotes": "• FDJ : 1 = 5.80 (15.7 %) ; N = 4.30 (21.2 %) ; 2 = 1.44 (63.2 %) ; marge 9.9 %\n• bet365 : Arsenal -209 (≈ 1,48)",
+            "ecarts": "• Probabilités estimées : 1 = 16 % ; N = 22 % ; 2 = 62 %\n• Ajustement -1 pt pour Arsenal : 4 nuls de suite à l'extérieur, modèle à 59 % ; compensé en partie par les 6 absents de Fulham\n• 1 : cote 5.80 vs cote juste 6.25 → surcote\n• N : cote 4.30 vs cote juste 4.55 → surcote\n• 2 : cote 1.44 vs cote juste 1.61 → surcote\n• Pas de value"
+          },
+          "value_bets": [],
+          "sources": [
+            {
+              "title": "Squawka – Match preview Fulham vs Arsenal",
+              "url": "https://www.squawka.com/ca/news/premier-league/match-preview-fulham-vs-arsenal-30-12-26-premier-league/"
+            },
+            {
+              "title": "Sports Mole – Arsenal injury & suspension list vs Fulham",
+              "url": "https://www.sportsmole.co.uk/football/arsenal/injury-news/injuries-and-suspensions/saka-recovery-update-arsenal-injury-suspension-list-vs-fulham_611924.html"
+            }
+          ]
+        },
+        {
+          "match": "Man. United - Sunderland",
+          "sport": "Football",
+          "competition": "Premier League",
+          "num": "452",
+          "time": "30/12 20h25",
+          "verdict": "Man United, 17e, sort d'une victoire 2-0 contre Forest mais reste privé de quatre titulaires ; la cote de 1,51 le surestime (56 % estimés) et Sunderland, malgré l'absence d'Angulo, offre une légère value théorique.",
+          "sections": {
+            "forme": "• Man United : 2-0 vs Nottingham Forest (27/12), première clean sheet de la saison ; 3e victoire en PL\n• Sunderland : 2-0 à Everton (26/12), après 2-2 vs Crystal Palace\n• Scores détaillés des 5 derniers matchs : données contradictoires selon les sources",
+            "h2h": "• Man United a battu Sunderland lors des 4 dernières réceptions, sans encaisser lors des 3 dernières (Kickoff)\n• Scores détaillés : non trouvé",
+            "dom_ext": "• Man United à domicile : 3V 2N 3D\n• Sunderland à l'extérieur : 2V 2N 5D, 1,1 but marqué et 1,7 encaissé par match",
+            "enjeux": "• Man United 17e (14 pts), juste au-dessus de la zone rouge ; Sunderland 15e (17 pts) : duel pour le maintien\n• Man United : Yoro, Baleba, Ugarte, Sesko absents ; Lisandro Martínez gros doute ; Dorgu et De Ligt légers doutes\n• Sunderland : Angulo suspendu (5e jaune), Brobbey et Talbi blessés ; Isidor juste apte pour le banc",
+            "stats": "• Buts prévus (Kickoff) : Man United 1,9 – Sunderland 1,4\n• bet365 via Kickoff : 49 % / 23 % / 28 %\n• Man United : 35 buts encaissés en 16 matchs avant le 27/12 (Footballdream)",
+            "cotes": "• FDJ : 1 = 1.51 (60.1 %) ; N = 4.10 (22.1 %) ; 2 = 5.10 (17.8 %) ; marge 10.2 %\n• bet365 : 4/7 (1,57) / 10/3 (4,33) / 9/2 (5,50)",
+            "ecarts": "• Probabilités estimées : 1 = 56 % ; N = 24 % ; 2 = 20 %\n• Ajustement -4 pts pour Man United : quatre absents en défense et au milieu, modèle à 49 % ; Sunderland +2 pts malgré l'absence d'Angulo (victoire 2-0 à Everton)\n• 1 : cote 1.51 vs cote juste 1.79 → surcote\n• N : cote 4.10 vs cote juste 4.17 → surcote\n• 2 : cote 5.10 vs cote juste 5.00 → value\n• Value théorique sur la victoire de Sunderland (5,10 > 5,00), faible"
+          },
+          "value_bets": [
+            {
+              "type": "1N2",
+              "selection": "N°452 → 2 – Victoire Sunderland",
+              "justification": "Probabilité estimée 20 % (bet365 à 28 % selon Kickoff, Man United 17e sans Yoro, Baleba, Ugarte, Sesko) contre 17,8 % implicite : 5,10 × 0,20 = 1,02. Value très mince, Sunderland étant privé d'Angulo, Brobbey et Talbi.",
+              "cote": 5.1,
+              "prob_estimee": 0.2,
+              "risque": "Élevé"
+            }
+          ],
+          "sources": [
+            {
+              "title": "Sports Mole – Man United injury & suspension list vs Sunderland",
+              "url": "https://www.sportsmole.co.uk/football/man-utd/injury-news/injuries-and-suspensions/dorgu-doubt-sesko-latest-man-united-injury-suspension-list-vs-sunderland_611919.html"
+            },
+            {
+              "title": "Sports Mole – Sunderland suspension hands Man Utd early boost",
+              "url": "https://www.sportsmole.co.uk/football/man-utd/news/sunderland-suspension-hands-man-utd-early-boost_611841.html"
+            },
+            {
+              "title": "Sky Sports – Man United 2-0 Nottingham Forest",
+              "url": "https://www.skysports.com/football/manchester-united-vs-nottingham-forest/report/6687971766930714232"
+            },
+            {
+              "title": "Kickoff – Man United vs Sunderland prediction",
+              "url": "https://www.kickoff.co.uk/english-premier-league-predictions-stats-odds/man-united-vs-sunderland/"
+            }
+          ]
+        },
+        {
+          "match": "Ipswich - Chelsea",
+          "sport": "Football",
+          "competition": "Premier League",
+          "num": "450",
+          "time": "30/12 21h10",
+          "verdict": "Chelsea, vainqueur 3-1 à Coventry, affronte un Ipswich qui n'a marqué qu'un but en cinq matchs, mais doit composer avec cinq absents : 58 % estimés, pas de value à 1,57.",
+          "sections": {
+            "forme": "• Ipswich : 0-0 vs Brentford (26/12), 0-4 à Brighton, 0-3 vs Newcastle, 1-2 à Leeds, 0-2 à Coventry → 0V 1N 4D, 1 marqué, 11 encaissés\n• Chelsea : 3-1 à Coventry (27/12), 0-2 vs Aston Villa, 3-3 à Man City, 3-0 vs Liverpool, 2-1 vs Crystal Palace → 3V 1N 1D, 11 marqués, 8 encaissés",
+            "h2h": "• Non trouvé dans les sources consultées aujourd'hui",
+            "dom_ext": "• Ipswich à domicile : 0-0 vs Brentford, 0-3 vs Newcastle lors des 2 dernières réceptions\n• Chelsea à l'extérieur : 3-1 à Coventry, 3-3 à Man City",
+            "enjeux": "• Ipswich 18e (13 pts), relégable ; Chelsea 8e (26 pts)\n• Chelsea : Reece James, Hato, Anselmino, Emegha absents ; Colwill suspendu\n• Ipswich : Palacios blessé ; Correia et Furlong incertains",
+            "stats": "• Buts : Ipswich 18 marqués / 35 encaissés ; Chelsea 33 / 30 (Squawka)\n• João Pedro 8 buts en 615 min ; Enciso 23 occasions créées\n• Score projeté du modèle Squawka : 1-2",
+            "cotes": "• FDJ : 1 = 4.40 (20.6 %) ; N = 4.20 (21.6 %) ; 2 = 1.57 (57.8 %) ; marge 10.2 %\n• bet365 : Chelsea -154 (≈ 1,65)",
+            "ecarts": "• Probabilités estimées : 1 = 20 % ; N = 22 % ; 2 = 58 %\n• Ajustement 0 pt : forme d'Ipswich (1 but en 5 matchs) compensée par les 5 absents de Chelsea\n• 1 : cote 4.40 vs cote juste 5.00 → surcote\n• N : cote 4.20 vs cote juste 4.55 → surcote\n• 2 : cote 1.57 vs cote juste 1.72 → surcote\n• Pas de value"
+          },
+          "value_bets": [],
+          "sources": [
+            {
+              "title": "Squawka – Match preview Ipswich Town vs Chelsea",
+              "url": "https://www.squawka.com/ca/news/premier-league/match-preview-ipswich-town-vs-chelsea-30-12-26-premier-league/"
+            }
+          ]
+        },
+        {
+          "match": "Dundee Utd - Celtic",
+          "sport": "Football",
+          "competition": "D1 Ecosse",
+          "num": "636",
+          "time": "30/12 20h40",
+          "verdict": "Celtic, sur cinq victoires de suite et 7 succès en 9 déplacements, va à Tannadice où il domine historiquement : 65 % estimés, mais la cote de 1,38 reste sous la cote juste.",
+          "sections": {
+            "forme": "• Dundee Utd : 4-0 à Kilmarnock, 0-2 vs Dundee, 0-4 à Hearts, 1-1 vs Rangers, 1-1 à St Mirren → 1V 2N 2D, 6 marqués, 8 encaissés\n• Celtic : 3-0 vs Aberdeen, 2-1 vs Falkirk, 5-1 à Kilmarnock, 1-0 vs Dundee, 3-1 vs Hearts → 5V, 14 marqués, 3 encaissés",
+            "h2h": "• À Tannadice depuis 2013 : Celtic 10V, 3N, Dundee Utd 3V (36 buts à 9)\n• À Celtic Park depuis 2014 : Celtic 10V, 2N",
+            "dom_ext": "• Dundee Utd à domicile : 3V 3N 3D, 10 marqués, 16 encaissés\n• Celtic à l'extérieur : 7V 0N 2D en 9 matchs, ≈ 2,1 buts marqués par match",
+            "enjeux": "• Celtic 2e (44 pts, +28) ; Dundee Utd 4e (29 pts)\n• Dundee Utd n'a battu aucune des équipes classées au-dessus de lui (0 sur 4)\n• Blessés : non trouvé",
+            "stats": "• Buts prévus (Kickoff) : Dundee Utd 1,1 – Celtic 2,1\n• Durán 13 buts pour Celtic, Sapsford 6 pour Dundee Utd\n• Kickoff : Celtic 60 %",
+            "cotes": "• FDJ : 1 = 4.70 (18.3 %) ; N = 4.40 (19.5 %) ; 2 = 1.38 (62.2 %) ; marge 16.5 %\n• bet365 : Celtic ≈ 1/2 (1,50)",
+            "ecarts": "• Probabilités estimées : 1 = 16 % ; N = 19 % ; 2 = 65 %\n• Ajustement +3 pts pour Celtic : 5 victoires de suite, 7 sur 9 à l'extérieur, 16 buts encaissés par Dundee Utd à domicile\n• 1 : cote 4.70 vs cote juste 6.25 → surcote\n• N : cote 4.40 vs cote juste 5.26 → surcote\n• 2 : cote 1.38 vs cote juste 1.54 → surcote\n• Pas de value"
+          },
+          "value_bets": [],
+          "sources": [
+            {
+              "title": "Kickoff – Dundee Utd vs Celtic prediction",
+              "url": "https://www.kickoff.co.uk/scottish-premier-league-predictions-stats-odds/dundee-utd-vs-celtic/"
+            }
+          ]
+        },
+        {
+          "match": "Middlesbrough - Bolton",
+          "sport": "Football",
+          "competition": "Championship",
+          "num": "171",
+          "time": "29/12 20h40",
+          "verdict": "Le leader reçoit un Bolton en grande forme alors qu'il est privé de son buteur Lankshear : la cote de 1,31 surestime Middlesbrough (62 % estimés).",
+          "sections": {
+            "forme": "• Middlesbrough : 1-1 vs Derby, 2-0 à West Ham, 3-1 à Preston, 1-0 vs Portsmouth, 0-1 à Sheffield Utd → 3V 1N 1D\n• Bolton : 3-1 vs Blackburn, 2-1 à Swansea, 1-0 vs Wrexham, 2-3 à Watford, 2-1 vs Burnley → 4V 1D",
+            "h2h": "• 23/10/2026 : Bolton 1-5 Middlesbrough\n• Autres confrontations : non trouvé",
+            "dom_ext": "• Middlesbrough à domicile : 8V en 11 matchs, 3D\n• Bolton à l'extérieur : 17 pts en 11 matchs (6e bilan), 3V sur ses 5 derniers déplacements",
+            "enjeux": "• Middlesbrough en tête (course à la montée) ; Bolton 13e\n• Middlesbrough : Lankshear absent, Peart-Harris et Pukstas pas encore prêts, Strelec en négociation de transfert\n• Bolton : McAtee toujours absent",
+            "stats": "• Middlesbrough : 4 buts en 5 matchs sans Lankshear ; 10 pts sur les 6 derniers matchs\n• Bolton : 15 pts sur les 6 derniers matchs, 5 victoires depuis le 28/11\n• xG : non trouvé",
+            "cotes": "• FDJ : 1 = 1.31 (66.8 %) ; N = 4.70 (18.6 %) ; 2 = 6.00 (14.6 %) ; marge 14.3 %\n• Autres bookmakers : non trouvé",
+            "ecarts": "• Probabilités estimées : 1 = 62 % ; N = 21 % ; 2 = 17 %\n• Ajustement -4,8 pts pour Middlesbrough : Lankshear absent, Bolton 15 pts sur 6 matchs ; +2,4 pts pour Bolton\n• 1 : cote 1.31 vs cote juste 1.61 → surcote\n• N : cote 4.70 vs cote juste 4.76 → surcote\n• 2 : cote 6.00 vs cote juste 5.88 → value\n• Value théorique sur Bolton (6,00 > 5,88), faible"
+          },
+          "value_bets": [
+            {
+              "type": "1N2",
+              "selection": "N°171 → 2 – Victoire Bolton",
+              "justification": "Probabilité estimée 17 % contre 14,6 % implicite : Bolton a pris 15 pts sur ses 6 derniers matchs et 17 pts en 11 déplacements ; Middlesbrough n'a marqué que 4 buts en 5 matchs sans Lankshear. 6,00 × 0,17 = 1,02.",
+              "cote": 6.0,
+              "prob_estimee": 0.17,
+              "risque": "Élevé"
+            }
+          ],
+          "sources": [
+            {
+              "title": "Sports Mole – Middlesbrough vs Bolton : prediction, team news, lineups",
+              "url": "https://www.sportsmole.co.uk/football/middlesbrough/preview/middlesbrough-vs-bolton-prediction-team-news-lineups_611869.html"
+            }
+          ]
+        }
+      ],
+      "excluded": [
+        {
+          "match": "Man. United - Sunderland",
+          "reason": "Victoire Man United (1,51) retirée des combinés : probabilité estimée ramenée à 56 % (17e, quatre absents, modèles bet365/Footballdream à 47-49 %), sous le seuil de 60 %. Sans elle, aucune combinaison de Premier League n'atteint la cote de 2,75 (Arsenal × City = 2,26)."
+        },
+        {
+          "match": "Middlesbrough - Bolton",
+          "reason": "Victoire Middlesbrough à 1,31 : hors fourchette du pari du jour (1,35-1,65) et hors compétitions majeures ; Lankshear absent."
+        },
+        {
+          "match": "Melbourne Vic - Wellington",
+          "reason": "Fin de validation dépassée (29/12 09h40) : non relevé."
+        }
+      ],
+      "notes": "Aucun combiné conseillé aujourd'hui : la Premier League est la seule compétition majeure jouée d'ici le 30/12 (Liga, Serie A et Ligue 1 reprennent début janvier, Bundesliga en trêve). Seules trois issues y dépassent 60 % (Arsenal 1,44, Man United 1,51, City 1,57) et leur seule combinaison à cote ≈ 3 (3,41) dépend de Man United, ramené à 56 % après analyse (17e, quatre absents) : elle tomberait à ≈ 21 % de réussite, non retenue. Le pari du jour est West Bromwich en Championship pour être réglé dès demain ; deux value bets très minces (Sunderland 5,10, Bolton 6,00) sont signalés à risque élevé."
+    },
     {
       "date": "2026-12-28",
       "generated_at": "2026-12-28T10:05:09+00:00",
-      "status": "pending",
+      "status": "void",
       "pari": {
         "odds": 1.62,
         "prob": 0.56,
-        "status": "pending",
+        "status": "won",
         "legs": [
           {
             "match": "CS Maritimo - Braga",
@@ -23,7 +907,8 @@
             "note": "Braga sans Carvalho (suspendu), Niakaté, Lagerbielke, Barisic ; Maritimo 17e, 8 défaites en 10 matchs"
           }
         ],
-        "why": "Braga, 5e de Liga Portugal (24 pts), affronte à Madère Maritimo, 17e (9 pts, 14 buts marqués, 29 encaissés), qui a perdu 8 de ses 10 derniers matchs de championnat sans en gagner aucun ; les bookmakers anglais cotent Braga entre 1,62 et 1,67. C'est le seul match d'aujourd'hui entre 1,35 et 1,65 : Arsenal à Fulham (1,43, 61 % estimés) est un peu plus probable mais ne se joue que le 30/12, et c'est déjà Arsenal qui avait été retenu pour les 24, 25 et 27/12. Principaux risques : Braga n'a gagné que 2 de ses 10 derniers déplacements (4 nuls, 4 défaites) et joue sans Carvalho (suspendu) ni trois défenseurs."
+        "why": "Braga, 5e de Liga Portugal (24 pts), affronte à Madère Maritimo, 17e (9 pts, 14 buts marqués, 29 encaissés), qui a perdu 8 de ses 10 derniers matchs de championnat sans en gagner aucun ; les bookmakers anglais cotent Braga entre 1,62 et 1,67. C'est le seul match d'aujourd'hui entre 1,35 et 1,65 : Arsenal à Fulham (1,43, 61 % estimés) est un peu plus probable mais ne se joue que le 30/12, et c'est déjà Arsenal qui avait été retenu pour les 24, 25 et 27/12. Principaux risques : Braga n'a gagné que 2 de ses 10 derniers déplacements (4 nuls, 4 défaites) et joue sans Carvalho (suspendu) ni trois défenseurs.",
+        "result_note": "Maritimo 0-2 Braga ✓"
       },
       "combo": null,
       "combo2": null,
@@ -1795,668 +2680,6 @@
       "combo": null,
       "combo2": null,
       "alternatives": [],
-      "matches": [
-        {
-          "competition": "D1 P.deGalles",
-          "major": false,
-          "margin": 0.171,
-          "match": "Barry Town FC - Penybont FC",
-          "num": "527",
-          "o1": 3.9,
-          "o2": 1.59,
-          "oN": 3.5,
-          "p1": 0.219,
-          "p2": 0.537,
-          "pN": 0.244,
-          "time": "26/12 12h55"
-        },
-        {
-          "competition": "D1 Belgique",
-          "form": "Bruges : DWLWD, 4 défaites de suite toutes compétitions selon Kohnen ; Charleroi : WDDLL, 2 pts sur 12",
-          "major": false,
-          "margin": 0.141,
-          "match": "Club Bruges - Charleroi",
-          "note": "Bruges sans Diakhon (écarté) ; Charleroi sans Nzita",
-          "num": "596",
-          "o1": 1.26,
-          "o2": 6.6,
-          "oN": 5.1,
-          "p1": 0.695,
-          "p2": 0.133,
-          "pN": 0.172,
-          "q1": 0.665,
-          "q2": 0.146,
-          "qN": 0.189,
-          "time": "26/12 13h25"
-        },
-        {
-          "competition": "Premier League",
-          "major": true,
-          "margin": 0.103,
-          "match": "Aston Villa - Leeds Utd",
-          "num": "109",
-          "o1": 2.05,
-          "o2": 3.2,
-          "oN": 3.3,
-          "p1": 0.442,
-          "p2": 0.283,
-          "pN": 0.275,
-          "time": "26/12 13h25"
-        },
-        {
-          "competition": "Championship",
-          "major": false,
-          "margin": 0.133,
-          "match": "Bolton - Burnley",
-          "num": "574",
-          "o1": 2.2,
-          "o2": 2.6,
-          "oN": 3.4,
-          "p1": 0.401,
-          "p2": 0.339,
-          "pN": 0.26,
-          "time": "26/12 13h25"
-        },
-        {
-          "competition": "Championship",
-          "major": false,
-          "margin": 0.136,
-          "match": "Sheffield Utd - Middlesbrough",
-          "num": "575",
-          "o1": 3.05,
-          "o2": 2.0,
-          "oN": 3.25,
-          "p1": 0.289,
-          "p2": 0.44,
-          "pN": 0.271,
-          "time": "26/12 13h25"
-        },
-        {
-          "competition": "D1 P.deGalles",
-          "major": false,
-          "margin": 0.171,
-          "match": "Trefelin BGC - Briton Ferry L",
-          "num": "526",
-          "o1": 4.2,
-          "o2": 1.51,
-          "oN": 3.7,
-          "p1": 0.203,
-          "p2": 0.566,
-          "pN": 0.231,
-          "time": "26/12 13h40"
-        },
-        {
-          "competition": "D1 P.deGalles",
-          "major": false,
-          "margin": 0.167,
-          "match": "Cambrian Utd - Cardiff",
-          "num": "525",
-          "o1": 2.85,
-          "o2": 2.05,
-          "oN": 3.05,
-          "p1": 0.301,
-          "p2": 0.418,
-          "pN": 0.281,
-          "time": "26/12 15h25"
-        },
-        {
-          "competition": "D1 P.deGalles",
-          "major": false,
-          "margin": 0.171,
-          "match": "Connah's Quay - The New Saints",
-          "num": "524",
-          "o1": 4.65,
-          "o2": 1.45,
-          "oN": 3.75,
-          "p1": 0.184,
-          "p2": 0.589,
-          "pN": 0.228,
-          "time": "26/12 15h25"
-        },
-        {
-          "competition": "D1 P.deGalles",
-          "major": false,
-          "margin": 0.171,
-          "match": "Llandudno FC - Colwyn Bay",
-          "num": "529",
-          "o1": 4.4,
-          "o2": 1.56,
-          "oN": 3.3,
-          "p1": 0.194,
-          "p2": 0.547,
-          "pN": 0.259,
-          "time": "26/12 15h25"
-        },
-        {
-          "competition": "D1 P.deGalles",
-          "major": false,
-          "margin": 0.171,
-          "match": "Haverfordwest - Ammanford",
-          "num": "528",
-          "o1": 1.23,
-          "o2": 7.1,
-          "oN": 4.6,
-          "p1": 0.694,
-          "p2": 0.12,
-          "pN": 0.186,
-          "time": "26/12 15h25"
-        },
-        {
-          "competition": "D1 P.deGalles",
-          "major": false,
-          "margin": 0.169,
-          "match": "Holywell Town - Flint Town",
-          "num": "523",
-          "o1": 3.95,
-          "o2": 1.55,
-          "oN": 3.7,
-          "p1": 0.217,
-          "p2": 0.552,
-          "pN": 0.231,
-          "time": "26/12 15h25"
-        },
-        {
-          "competition": "D1 P.deGalles",
-          "major": false,
-          "margin": 0.171,
-          "match": "Caernarfon - Airbus FC",
-          "num": "522",
-          "o1": 1.35,
-          "o2": 5.0,
-          "oN": 4.35,
-          "p1": 0.633,
-          "p2": 0.171,
-          "pN": 0.196,
-          "time": "26/12 15h25"
-        },
-        {
-          "competition": "Premier League",
-          "form": "Everton : 0 V en 6 (1-2 Villa, D Brighton, D Forest, 2-2 Fulham) ; Sunderland : 1-0 à Newcastle, 2-2 Forest, 2-2 Palace",
-          "major": true,
-          "margin": 0.1,
-          "match": "Everton - Sunderland",
-          "note": "Everton sans Garner (suspendu) ni Nørgaard",
-          "num": "125",
-          "o1": 1.85,
-          "o2": 3.9,
-          "oN": 3.3,
-          "p1": 0.491,
-          "p2": 0.233,
-          "pN": 0.275,
-          "q1": 0.447,
-          "q2": 0.262,
-          "qN": 0.29,
-          "time": "26/12 15h55"
-        },
-        {
-          "competition": "Premier League",
-          "major": true,
-          "margin": 0.101,
-          "match": "Fulham - Brighton Hove",
-          "num": "110",
-          "o1": 4.1,
-          "o2": 1.75,
-          "oN": 3.5,
-          "p1": 0.222,
-          "p2": 0.519,
-          "pN": 0.259,
-          "time": "26/12 15h55"
-        },
-        {
-          "competition": "Premier League",
-          "major": true,
-          "margin": 0.098,
-          "match": "Tottenham - Bournemouth",
-          "num": "112",
-          "o1": 2.15,
-          "o2": 2.95,
-          "oN": 3.4,
-          "p1": 0.424,
-          "p2": 0.309,
-          "pN": 0.268,
-          "time": "26/12 15h55"
-        },
-        {
-          "competition": "Premier League",
-          "form": "Ipswich : DLLLL (0-4 à Brighton) ; Brentford : WDDWL (1-4 vs Newcastle)",
-          "major": true,
-          "margin": 0.101,
-          "match": "Ipswich - Brentford",
-          "note": "Ipswich 19e (12 pts, -17) ; Brentford 6e mais sans Kelleher (suspendu), Hickey, Wilson, Collins, Henry, Schuster",
-          "num": "111",
-          "o1": 4.2,
-          "o2": 1.65,
-          "oN": 3.9,
-          "p1": 0.216,
-          "p2": 0.551,
-          "pN": 0.233,
-          "q1": 0.201,
-          "q2": 0.567,
-          "qN": 0.232,
-          "time": "26/12 15h55"
-        },
-        {
-          "competition": "Premier League",
-          "form": "Hull : WDWWL (dernier : 1-2 à Man City) ; Liverpool : DWLDW (2-1 vs Tottenham, 1-1 à Everton, 0-3 à Chelsea)",
-          "major": true,
-          "margin": 0.091,
-          "match": "Hull City - Liverpool",
-          "note": "Hull sans McBurnie (7 buts) et 6 autres ; Liverpool sans Araújo (suspendu), Gravenberch, Ekitiké, Bradley, Endo ; Van Dijk incertain",
-          "num": "113",
-          "o1": 5.2,
-          "o2": 1.49,
-          "oN": 4.4,
-          "p1": 0.176,
-          "p2": 0.615,
-          "pN": 0.208,
-          "q1": 0.19,
-          "q2": 0.59,
-          "qN": 0.22,
-          "time": "26/12 18h25"
-        },
-        {
-          "competition": "Premier League",
-          "form": "Newcastle : 4 V en 5 (4-1 à Brentford) ; City : 2-1 vs Hull, 0 V en 4 déplacements",
-          "major": true,
-          "margin": 0.096,
-          "match": "Newcastle - Man. City",
-          "note": "Wissa suspendu, Burn et Botman incertains côté Newcastle ; City au complet",
-          "num": "119",
-          "o1": 3.6,
-          "o2": 1.78,
-          "oN": 3.9,
-          "p1": 0.253,
-          "p2": 0.513,
-          "pN": 0.234,
-          "q1": 0.27,
-          "q2": 0.48,
-          "qN": 0.25,
-          "time": "26/12 20h55"
-        },
-        {
-          "competition": "Premier League",
-          "major": true,
-          "margin": 0.096,
-          "match": "Coventry - Chelsea",
-          "num": "120",
-          "o1": 4.5,
-          "o2": 1.58,
-          "oN": 4.15,
-          "p1": 0.203,
-          "p2": 0.577,
-          "pN": 0.22,
-          "time": "27/12 14h55"
-        },
-        {
-          "competition": "Premier League",
-          "major": true,
-          "margin": 0.108,
-          "match": "Man. United - Nottingham F.",
-          "num": "121",
-          "o1": 2,
-          "o2": 3.1,
-          "oN": 3.5,
-          "p1": 0.451,
-          "p2": 0.291,
-          "pN": 0.258,
-          "time": "27/12 17h25"
-        },
-        {
-          "competition": "Premier League",
-          "major": true,
-          "margin": 0.094,
-          "match": "Crystal Palace - Arsenal",
-          "num": "122",
-          "o1": 6,
-          "o2": 1.4,
-          "oN": 4.7,
-          "p1": 0.152,
-          "p2": 0.653,
-          "pN": 0.195,
-          "time": "27/12 19h55"
-        },
-        {
-          "competition": "Serie A",
-          "major": true,
-          "margin": 0.136,
-          "match": "Cagliari - Genoa",
-          "num": "310",
-          "o1": 2.45,
-          "o2": 2.65,
-          "oN": 2.85,
-          "p1": 0.359,
-          "p2": 0.332,
-          "pN": 0.309,
-          "time": "02/01 12h25"
-        },
-        {
-          "competition": "Serie A",
-          "major": true,
-          "margin": 0.123,
-          "match": "Fiorentina - Lazio Rome",
-          "num": "309",
-          "o1": 3.2,
-          "o2": 1.85,
-          "oN": 3.7,
-          "p1": 0.278,
-          "p2": 0.481,
-          "pN": 0.241,
-          "time": "02/01 14h55"
-        },
-        {
-          "competition": "Serie A",
-          "major": true,
-          "margin": 0.134,
-          "match": "Torino - Venezia FC",
-          "num": "308",
-          "o1": 2.05,
-          "o2": 3,
-          "oN": 3.2,
-          "p1": 0.43,
-          "p2": 0.294,
-          "pN": 0.276,
-          "time": "02/01 14h55"
-        },
-        {
-          "competition": "Serie A",
-          "major": true,
-          "margin": 0.13,
-          "match": "AS Rome - Frosinone",
-          "num": "307",
-          "o1": 1.3,
-          "o2": 5.7,
-          "oN": 5.4,
-          "p1": 0.681,
-          "p2": 0.155,
-          "pN": 0.164,
-          "time": "02/01 17h55"
-        },
-        {
-          "competition": "Serie A",
-          "major": true,
-          "margin": 0.13,
-          "match": "AC Monza - Milan AC",
-          "num": "306",
-          "o1": 4.4,
-          "o2": 1.6,
-          "oN": 3.6,
-          "p1": 0.201,
-          "p2": 0.553,
-          "pN": 0.246,
-          "time": "02/01 20h40"
-        },
-        {
-          "competition": "Serie A",
-          "major": true,
-          "margin": 0.126,
-          "match": "Inter Milan - Sassuolo",
-          "num": "305",
-          "o1": 1.16,
-          "o2": 9.5,
-          "oN": 6.3,
-          "p1": 0.766,
-          "p2": 0.093,
-          "pN": 0.141,
-          "time": "03/01 12h25"
-        },
-        {
-          "competition": "Serie A",
-          "major": true,
-          "margin": 0.135,
-          "match": "Udinese - Atalanta",
-          "num": "303",
-          "o1": 3.1,
-          "o2": 1.9,
-          "oN": 3.5,
-          "p1": 0.284,
-          "p2": 0.464,
-          "pN": 0.252,
-          "time": "03/01 14h55"
-        },
-        {
-          "competition": "Serie A",
-          "major": true,
-          "margin": 0.131,
-          "match": "Como 1907 - Lecce",
-          "num": "304",
-          "o1": 1.21,
-          "o2": 8.4,
-          "oN": 5.4,
-          "p1": 0.731,
-          "p2": 0.105,
-          "pN": 0.164,
-          "time": "03/01 14h55"
-        },
-        {
-          "competition": "Serie A",
-          "major": true,
-          "margin": 0.129,
-          "match": "Parme - Naples",
-          "num": "302",
-          "o1": 6.5,
-          "o2": 1.32,
-          "oN": 4.6,
-          "p1": 0.136,
-          "p2": 0.671,
-          "pN": 0.193,
-          "time": "03/01 17h55"
-        },
-        {
-          "competition": "Serie A",
-          "major": true,
-          "margin": 0.138,
-          "match": "Bologne - Juventus Turin",
-          "num": "301",
-          "o1": 3.4,
-          "o2": 1.92,
-          "oN": 3.1,
-          "p1": 0.259,
-          "p2": 0.458,
-          "pN": 0.284,
-          "time": "03/01 20h40"
-        },
-        {
-          "competition": "D1 Belgique",
-          "major": false,
-          "margin": 0.138,
-          "match": "KV Kortrijk - Cercle Bruges",
-          "num": "597",
-          "o1": 2.5,
-          "o2": 2.3,
-          "oN": 3.3,
-          "p1": 0.352,
-          "p2": 0.382,
-          "pN": 0.266,
-          "time": "26/12 15h55"
-        },
-        {
-          "match": "Falkirk - Dundee Utd",
-          "competition": "D1 Ecosse",
-          "major": false,
-          "num": "606",
-          "o1": 2.45,
-          "oN": 3.5,
-          "o2": 2.25,
-          "p1": 0.359,
-          "pN": 0.251,
-          "p2": 0.39,
-          "margin": 0.138,
-          "time": "26/12 15h55"
-        }
-      ],
-      "analyses": [
-        {
-          "match": "Hull City - Liverpool",
-          "sport": "Football",
-          "competition": "Premier League",
-          "num": "113",
-          "time": "26/12 18h25",
-          "verdict": "Liverpool est favori chez un Hull diminué, mais les absences des deux côtés et l'écart entre le marché (62-65 %) et Opta (43 %) appellent à la prudence.",
-          "sections": {
-            "forme": "• Hull : WDWWL ; dernier match perdu 1-2 à Man City (doublé de Haaland), fin d'une série de 5-6 matchs sans défaite\n• Liverpool : DWLDW ; 2-1 contre Tottenham (doublé de Gakpo), 1-1 à Everton, 0-3 à Chelsea le 5/12\n• Scores complets des 5 derniers matchs : non trouvé",
-            "h2h": "• Derniers duels en PL (2014-2017) : Hull 2-0 Liverpool (02/2017), Liverpool 5-1 Hull (09/2016), Hull 1-0 Liverpool (04/2015), 0-0 (10/2014), Liverpool 2-0 Hull (01/2014)\n• Hull a battu Liverpool lors de ses 3 derniers matchs à domicile en PL ; Liverpool n'y a marqué qu'une fois en 4 déplacements",
-            "dom_ext": "• Hull à domicile : D-D-V-D-V sur les 5 derniers (1,80 pt/match)\n• Liverpool à l'extérieur : V-V-N-D sur les 4 derniers (1,75 pt/match) ; 1 seule défaite à l'extérieur cette saison",
-            "enjeux": "• Liverpool 4e (29 pts), à la lutte pour le top 4 ; Hull 9e (24 pts), promu surprenant\n• Hull : McBurnie (7 buts), Targett, Stroud, Morita, Iroegbunam, Matazo absents ; Coyle (commotion) et Giles incertains\n• Liverpool : Araújo suspendu ; Gravenberch, Ekitiké, Bradley, Endo, Leoni blessés ; Van Dijk, Szoboszlai, Barcola, Muñoz incertains\n• Liverpool a gagné ses 8 derniers matchs de PL un 26 décembre",
-            "stats": "• Opta : Hull 31,7 % / nul 25,3 % / Liverpool 43,0 %\n• Liverpool invaincu en 21 matchs de PL face aux promus (16 V, 5 N)\n• Hull n'a jamais encaissé plus de 2 buts dans un match cette saison ; 81 % d'arrêts pour Tzolakis (The Analyst)\n• xG : non trouvé",
-            "cotes": "• FDJ (relevé du 24/12) : 1 = 5,20 ; N = 4,40 ; 2 = 1,49 ; marge 9,1 %\n• Probabilités implicites FDJ : 17,6 % / 20,8 % / 61,5 %\n• Bookmakers anglais : Hull 5/1 à 21/4, nul 10/3 à 7/2, Liverpool 8/15 à 12/25 (≈ 65-67 %)",
-            "ecarts": "• Estimation : Hull 19 % / nul 22 % / Liverpool 59 %\n• Liverpool -2,5 pts : absences en défense (Araújo, Van Dijk incertain) et modèle Opta très en dessous du marché\n• Liverpool à 1,49 : 1/0,59 = 1,69 → pas de value (surcote)\n• Nul à 4,40 : 1/0,22 = 4,55 → pas de value"
-          },
-          "value_bets": [],
-          "sources": [
-            {
-              "title": "The Analyst – Hull City v Liverpool prediction",
-              "url": "https://theanalyst.com/articles/hull-city-liverpool-prediction-premier-league-preview-12-2026"
-            },
-            {
-              "title": "Football365 – Hull vs Liverpool prediction",
-              "url": "https://www.football365.com/match-preview/hull-vs-liverpool-prediction-mcburnie-absence-throws-up-big-value-scorer-bet"
-            },
-            {
-              "title": "FootballPredictions – Hull City vs Liverpool",
-              "url": "https://footballpredictions.com/footballpredictions/premierleaguepredictions/hull-city-vs-liverpool-prediction-26-12-2026/"
-            },
-            {
-              "title": "The Stats Zone – Hull vs Liverpool preview",
-              "url": "https://www.thestatszone.com/hull-vs-liverpool-preview-team-news-prediction-254392"
-            }
-          ]
-        },
-        {
-          "match": "Ipswich - Brentford",
-          "sport": "Football",
-          "competition": "Premier League",
-          "num": "111",
-          "time": "26/12 15h55",
-          "verdict": "Brentford est logiquement favori face à la lanterne rouge en série de défaites, mais arrive très diminué (6 absents dont son gardien Kelleher).",
-          "sections": {
-            "forme": "• Ipswich : DLLLL ; défaite 0-4 à Brighton le 20/12\n• Brentford : WDDWL ; défaite 1-4 contre Newcastle le 19/12\n• Autres scores : non trouvé",
-            "h2h": "• Confrontations récentes : non trouvé",
-            "dom_ext": "• Ipswich : 8 pts à domicile cette saison\n• Brentford : 10 pts à l'extérieur",
-            "enjeux": "• Ipswich 19e (12 pts, -17), en danger pour le maintien\n• Brentford 6e (25 pts, +12), à la lutte pour l'Europe\n• Brentford sans Kelleher (suspendu jusqu'au 30/12), Hickey, Wilson, Collins, Henry, Schuster ; Furo incertain\n• Ipswich sans Palacios ni Furlong",
-            "stats": "• Buts : Ipswich 18 marqués / 35 encaissés ; Brentford 29 / 17\n• Modèle footballdream : 12 % / 17 % / 71 %, xG attendus 0,90 – 2,43\n• BTTS 54 %, +2,5 buts 65 % (footballdream)",
-            "cotes": "• FDJ (24/12) : 4,40 / 3,90 / 1,60 ; marge 10,9 %\n• Implicites : 20,5 % / 23,1 % / 56,4 %\n• Autres bookmakers : non trouvé",
-            "ecarts": "• Estimation : 19 % / 23 % / 58 %\n• +1,5 pt Brentford : Ipswich 4 défaites de suite et -17 de différence ; limité par les 6 absents de Brentford\n• Brentford à 1,60 : 1/0,58 = 1,72 → pas de value"
-          },
-          "value_bets": [],
-          "sources": [
-            {
-              "title": "Footballdream – Ipswich Town vs Brentford GW17",
-              "url": "https://www.footballdream.in/blog/ipswich-town-vs-brentford-gw17-premier-league-2026-27"
-            }
-          ]
-        },
-        {
-          "match": "Newcastle - Man. City",
-          "sport": "Football",
-          "competition": "Premier League",
-          "num": "119",
-          "time": "26/12 20h55",
-          "verdict": "City est favori sur le papier, mais Newcastle est l'équipe la plus en forme depuis la 12e journée et City n'a plus gagné en déplacement depuis 4 matchs.",
-          "sections": {
-            "forme": "• Newcastle : 12 pts sur 15 depuis la 12e journée (4 V, 1 D), 4-1 à Brentford\n• Man City : 2-1 contre Hull ; 0 victoire lors des 4 derniers déplacements (2 N, 2 D)",
-            "h2h": "• Newcastle 2-1 City à St James' Park la saison dernière (doublé de Barnes)\n• Newcastle : 1 seule victoire en 14 matchs de PL contre City (3 N, 10 D)\n• City a marqué lors de ses 35 derniers matchs de PL contre Newcastle",
-            "dom_ext": "• City : 7 de ses 9 dernières victoires à l'Etihad\n• Newcastle à domicile : non trouvé en détail",
-            "enjeux": "• Newcastle sans Wissa (suspendu) ; Burn et Botman incertains\n• City au complet ; Haaland a marqué lors de ses 5 derniers matchs de PL\n• Newcastle a perdu plus de matchs de Boxing Day que tout autre club en PL (17)",
-            "stats": "• Opta : 33,5 % / 25,6 % / 40,9 %\n• Barnes : 8 buts pour 5,2 xG\n• Possession, tirs : non trouvé",
-            "cotes": "• FDJ (24/12) : 3,60 / 3,90 / 1,78 ; marge 9,6 %\n• Implicites : 25,3 % / 23,4 % / 51,3 %",
-            "ecarts": "• Estimation : 27 % / 25 % / 48 %\n• City -3 pts : 0 victoire en 4 déplacements et Opta à 41 %\n• City à 1,78 : 1/0,48 = 2,08 → surcote ; nul à 3,90 : 1/0,25 = 4,00 → pas de value"
-          },
-          "value_bets": [],
-          "sources": [
-            {
-              "title": "The Analyst – Newcastle vs Man City prediction",
-              "url": "https://theanalyst.com/articles/newcastle-vs-man-city-prediction-premier-league-preview-12-2026"
-            }
-          ]
-        },
-        {
-          "match": "Everton - Sunderland",
-          "sport": "Football",
-          "competition": "Premier League",
-          "num": "125",
-          "time": "26/12 15h55",
-          "verdict": "Everton, sans victoire en 6 matchs de championnat et privé de Garner, est surcoté face à un Sunderland invaincu en 3 matchs.",
-          "sections": {
-            "forme": "• Everton : 0 victoire en 6 matchs de PL ; défaites 1-2 à Aston Villa, à Brighton et à Nottingham Forest, 2-2 contre Fulham ; 4-0 à Fleetwood en Carabao Cup\n• Sunderland : 1-0 à Newcastle, 2-2 contre Forest, 2-2 contre Palace ; 0-3 à Milan (Europa League), 0-1 à Palace (Carabao Cup)",
-            "h2h": "• Everton 1-3 Sunderland (17/05/2026)\n• 1-1 en FA Cup (01/2026), 1-1 à Sunderland (11/2025)\n• 5 derniers : 2 V Everton, 2 N, 1 D",
-            "dom_ext": "• Détail domicile/extérieur : non trouvé",
-            "enjeux": "• Everton 14e (18 pts), Sunderland 16e (14 pts) : duel de bas de tableau\n• Everton sans Garner (suspendu) ni Nørgaard (tendon d'Achille)\n• Sunderland joue aussi l'Europa League (rotation possible)",
-            "stats": "• Thierno Barry : 13 buts toutes compétitions en 20 matchs\n• xG : non trouvé",
-            "cotes": "• FDJ (24/12) : 1,80 / 3,30 / 4,10 ; marge 10,2 %\n• Implicites : 50,4 % / 27,5 % / 22,1 %",
-            "ecarts": "• Estimation : 46 % / 29 % / 25 %\n• Everton -4,4 pts : 6 matchs sans victoire, Garner suspendu\n• Sunderland à 4,10 : 1/0,25 = 4,00 → légère value"
-          },
-          "value_bets": [
-            {
-              "type": "1N2",
-              "selection": "N°125 → 2 – Victoire Sunderland",
-              "justification": "Everton n'a pas gagné en 6 matchs de PL (3 défaites de suite) et perd Garner ; Sunderland a gagné 3-1 à Goodison en mai et reste sur 3 matchs sans défaite en championnat. Probabilité estimée 25 % contre 22 % implicite.",
-              "cote": 4.1,
-              "prob_estimee": 0.25,
-              "risque": "Élevé"
-            }
-          ],
-          "sources": [
-            {
-              "title": "Read Everton – Toffees winless in 6 league games before Boxing Day",
-              "url": "https://readeverton.com/everton-v-sunderland-toffees-winless-in-6-league-games-before-boxing-day-visit/"
-            }
-          ]
-        },
-        {
-          "match": "Club Bruges - Charleroi",
-          "sport": "Football",
-          "competition": "D1 Belgique",
-          "num": "596",
-          "time": "26/12 13h25",
-          "verdict": "Bruges est largement favori sur l'historique, mais sort de 4 défaites de suite toutes compétitions ; cote trop basse pour être jouée.",
-          "sections": {
-            "forme": "• Bruges : DWLWD en championnat ; 4 défaites consécutives toutes compétitions selon l'entraîneur de Charleroi\n• Charleroi : WDDLL ; aucune victoire en championnat depuis le 7/11 (2 pts sur 12)",
-            "h2h": "• 27 duels : 15 V Bruges, 7 N, 5 V Charleroi\n• Dernier : Charleroi 1-2 Bruges (01/03/2026) ; Charleroi n'a plus gagné à Bruges depuis 2020",
-            "dom_ext": "• Détail : non trouvé",
-            "enjeux": "• Bruges 2e (35 pts, 37-16), Charleroi 5e (29 pts)\n• Bruges sans Diakhon (écarté) ; Charleroi sans Nzita (blessé)\n• Dernier match avant la trêve (stage de Charleroi en Turquie du 3 au 10/01)",
-            "stats": "• xG, tirs : non trouvé",
-            "cotes": "• FDJ (24/12) : 1,25 / 5,00 / 6,30 ; marge 15,9 %\n• Implicites : 69,0 % / 17,3 % / 13,7 %\n• bet365 : 1/3, 4/1, 13/2",
-            "ecarts": "• Estimation : 66 % / 19 % / 15 %\n• Bruges -3 pts : 4 défaites de suite\n• Bruges à 1,25 : 1/0,66 = 1,52 → surcote"
-          },
-          "value_bets": [],
-          "sources": [
-            {
-              "title": "FootballPredictions – Club Brugge vs Charleroi",
-              "url": "https://footballpredictions.com/footballpredictions/belgium-pro-league-predictions/club-brugge-vs-charleroi-prediction-26-12-2026/"
-            },
-            {
-              "title": "DH – Mario Kohnen espère s'offrir un beau cadeau de Noël",
-              "url": "https://www.dhnet.be/sports/football/division-1a/charleroi/2026/12/24/mario-kohnen-espere-soffrir-un-beau-cadeau-de-noel-inedit-depuis-8-ans-meme-sil-le-reconnait-on-est-un-peu-moins-frais-dans-les-tetes-UOI4TIUJINCXVDD7GZRPCTQJAQ/"
-            }
-          ]
-        }
-      ],
-      "excluded": [
-        {
-          "match": "Al Jazira - Al Dhafra",
-          "reason": "Fin de validation passée (25/12 13h45)"
-        },
-        {
-          "match": "Shabab Al Ahli - Al Wahda",
-          "reason": "Fin de validation passée (25/12 16h30)"
-        },
-        {
-          "match": "Kawkab - FUS Rabat",
-          "reason": "Fin de validation passée (25/12 16h55)"
-        },
-        {
-          "match": "USM Alger - MC Alger",
-          "reason": "Fin de validation passée (25/12 17h55)"
-        },
-        {
-          "match": "West. Sydney - Newcastle Utd",
-          "reason": "Fin de validation passée (26/12 09h35)"
-        },
-        {
-          "match": "Caernarfon - Airbus FC",
-          "reason": "Cote 1,36 incohérente avec le classement (6e et 8e à égalité, 34 pts) ; Caernarfon sans victoire en 4 matchs de championnat"
-        }
-      ],
       "notes": "Pas de combiné du jour : dans les 48 heures, seules deux sélections des compétitions majeures dépassent 60 % (Liverpool à Hull et Arsenal à Crystal Palace), pour une cote totale de 2,09, sous le minimum de 2,75. Le site FDJ point de vente n'est pas accessible depuis cette session : toutes les cotes viennent du relevé FDJ du 24/12, à vérifier au point de vente avant de jouer. Le pari du jour (Liverpool à Hull) est le plus probable des matchs d'aujourd'hui dans les compétitions majeures, mais le modèle Opta est nettement moins optimiste que le marché.",
       "odds_updated_at": "2026-12-26T14:49:37+01:00",
       "result_note": "Pas de combiné ce jour-là ; pari du jour : Hull 1-1 Liverpool ✗"
